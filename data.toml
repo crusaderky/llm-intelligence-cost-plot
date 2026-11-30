@@ -42,7 +42,7 @@ STRIX_POINT_32GB = 1170  # 32 GB unified
 RTX_3090_PC_32GB = 2284  # 24 GB VRAM + 32 GB host RAM
 RTX_5060TI_PC_64GB = 1842  # 16 GB VRAM + 64 GB host RAM
 RTX_3090_PC_128GB = 3333  # 24 GB VRAM + 128 GB host RAM
-RTX_3090_PC_192GB = 8478  # 24 GB VRAM + 192 GB host RAM
+EPYC_DDR4_PC_256GB = 7614  # 48 GB VRAM + 256 GB host RAM
 STRIX_HALO = 3099  # Bosgame, 128 GB unified
 DGX_SPARK = 5999  # Asus Ascent GX10, 128 GB unified
 GORGON_HALO = 6199  # Bosgame, 192 GB unified
@@ -253,7 +253,7 @@ aa_sticker_price = [0.3, 1.2, 0.006]
 or_slug = "deepseek/deepseek-v4.1-flash-20261017"
 or_eff_input_price = 0.009377
 or_eff_output_price = 0.6023
-hardware_bom = "RTX_3090_PC_192GB"  # UD-Q2_K_XL
+hardware_bom = "EPYC_DDR4_PC_256GB"  # UD-Q2_K_XL
 
 [[models]]
 # Degraded local model
@@ -560,7 +560,7 @@ aa_record_name = "Step 5"
 aa_derived = false
 aa_cost_per_task = [1.5029023258743952, 0.14359811690016472, 0.8865695841356798]
 aa_sticker_price = [1.0, 2.7, 0.1]
-hardware_bom = "DGX_SPARK*3+QSFP112_CABLE*3"
+hardware_bom = "EPYC_DDR4_PC_256GB"
 available_datacenter = false
 available_local = false
 estimated = false
@@ -579,7 +579,7 @@ aa_sticker_price = [1.0, 2.7, 0.1]
 or_slug = "stepfun/step-5-preview-20261008"
 or_eff_input_price = 0.1821
 or_eff_output_price = 2.7
-hardware_bom = "DGX_SPARK*3+QSFP112_CABLE*3"
+hardware_bom = "EPYC_DDR4_PC_256GB"
 
 [[models]]
 kind = "model"
@@ -1053,7 +1053,7 @@ aa_sticker_price = [0.3, 0.9, 0.06]
 or_slug = "inclusionai/ling-3.1-flash-20261002"
 or_eff_input_price = 0.02257
 or_eff_output_price = 0.2248
-hardware_bom = "DGX_SPARK*2+QSFP112_CABLE*2"
+hardware_bom = "EPYC_DDR4_PC_256GB"
 
 [[models]]
 kind = "model"

@@ -70,19 +70,22 @@ headline prices in README.md's "Larger local models" table and the integers in
 | [Corsair RM750e 750 W Gold](https://www.amazon.com/CORSAIR-RM750e-Modular-Low-Noise-12V-2x6/dp/B0DPR6X7JX) | 1 | $90 | $90 | [Amazon](https://www.amazon.com/CORSAIR-RM750e-Modular-Low-Noise-12V-2x6/dp/B0DPR6X7JX) |
 | **Build total** | | | **$3,333** | |
 
-## PC with RTX 3090 — 24 GB VRAM + 192 GB host
+## Epyc DDR4 PC — 48 GB VRAM + 256 GB host
 
 | Component | Qty | Unit price | Total | Purchase price |
 | --- | ---: | ---: | ---: | --- |
-| [AMD Ryzen 9 9900X](https://www.amazon.com/AMD-RyzenTM-9900X-24-Thread-Processor/dp/B0D6NN87T8) | 1 | $332 | $332 | [Amazon](https://www.amazon.com/AMD-RyzenTM-9900X-24-Thread-Processor/dp/B0D6NN87T8) |
-| [Gigabyte B650 Eagle AX ATX](https://www.amazon.com/GIGABYTE-B650-AX-Triple-Realtek/dp/B083TZ68H1) | 1 | $109 | $109 | [Amazon](https://www.amazon.com/GIGABYTE-B650-AX-Triple-Realtek/dp/B083TZ68H1) |
-| [Thermalright Peerless Assassin 120 SE](https://www.amazon.com/Thermalright-Peerless-SE-Aluminium-Technology/dp/B09LGY38L4) | 1 | $35 | $35 | [Amazon](https://www.amazon.com/Thermalright-Peerless-SE-Aluminium-Technology/dp/B09LGY38L4) |
-| [NEMIX 192 GB (4×48 GB) DDR5-5600](https://www.amazon.com/NEMIX-RAM-5600MHZ-PC5-44800-ME44800-48GB/dp/B0CP4CZ6TY) | 1 | $5,997 | $5,997 | [Amazon](https://www.amazon.com/NEMIX-RAM-5600MHZ-PC5-44800-ME44800-48GB/dp/B0CP4CZ6TY) |
-| [SANDISK Optimus GX PRO 8100 2 TB M.2 NVMe SSD](https://www.amazon.com/SANDISK-Optimus-8100-PCIe-NVMe/dp/B0GHYRZ1JW) | 1 | $350 | $350 | [Amazon](https://www.amazon.com/SANDISK-Optimus-8100-PCIe-NVMe/dp/B0GHYRZ1JW) |
-| [RTX 3090 24 GB, used](https://www.ebay.com/sch/i.html?_nkw=rtx+3090&LH_Sold=1&LH_Complete=1) | 1 | $1,500 | $1,500 | [eBay sold median via pcprice.watch](https://www.pcprice.watch/search/RTX3090/US/GPU) |
-| [Montech X5 ATX mid-tower](https://www.amazon.com/MONTECH-Mid-Tower-Airflow-Pre-Installed-Included/dp/B0F9B5QG9M) | 1 | $65 | $65 | [Amazon](https://www.amazon.com/MONTECH-Mid-Tower-Airflow-Pre-Installed-Included/dp/B0F9B5QG9M) |
-| [Corsair RM750e 750 W Gold](https://www.amazon.com/CORSAIR-RM750e-Modular-Low-Noise-12V-2x6/dp/B0DPR6X7JX) | 1 | $90 | $90 | [Amazon](https://www.amazon.com/CORSAIR-RM750e-Modular-Low-Noise-12V-2x6/dp/B0DPR6X7JX) |
-| **Build total** | | | **$8,478** | |
+| [Noctua NH-U14S TR4-SP3](https://www.amazon.com/Noctua-NH-U14S-TR4-SP3-Premium-Grade-Cooler/dp/B074DX2SX7) | 1 | $110 | $110 | [Amazon](https://www.amazon.com/Noctua-NH-U14S-TR4-SP3-Premium-Grade-Cooler/dp/B074DX2SX7) |
+| [Thermal Grizzly Kryonaut 1 g](https://www.amazon.com/Thermal-Grizzly-Kryonaut-Grease-Paste/dp/B011F7W3LU) | 1 | $7 | $7 | [Amazon](https://www.amazon.com/Thermal-Grizzly-Kryonaut-Grease-Paste/dp/B011F7W3LU) |
+| [AMD Epyc 7742 64/128, used](https://www.ebay.com/itm/336890358790) | 1 | $699 | $699 | [eBay](https://www.ebay.com/itm/336890358790) |
+| [Gigabyte MZ32-AR0 SP3, used](https://www.ebay.com/itm/800702830509) | 1 | $516 | $516 | [eBay](https://www.ebay.com/itm/800702830509) |
+| [SK hynix 32 GB DDR4-3200 ECC RDIMM, used](https://www.ebay.com/itm/267853152867) | 8 | $217 | $1,736 | [eBay](https://www.ebay.com/itm/267853152867) |
+| [Crucial P310 1 TB M.2 NVMe](https://www.amazon.com/Crucial-P310-2280-PCIe-Gen4/dp/B0DC8VPSHV) | 4 | $190 | $760 | [Amazon](https://www.amazon.com/Crucial-P310-2280-PCIe-Gen4/dp/B0DC8VPSHV) |
+| [GLOTRENDS PA54 quad M.2 NVMe to PCIe 5.0 x16](https://www.amazon.com/GLOTRENDS-PA54-Platform-Bifurcation-Motherboard/dp/B0FCYR9CKQ) | 1 | $80 | $80 | [Amazon](https://www.amazon.com/GLOTRENDS-PA54-Platform-Bifurcation-Motherboard/dp/B0FCYR9CKQ) |
+| [RTX 3090 24 GB, used](https://www.ebay.com/sch/i.html?_nkw=rtx+3090&LH_Sold=1&LH_Complete=1) | 2 | $1,500 | $3,000 | [eBay sold median via pcprice.watch](https://www.pcprice.watch/search/RTX3090/US/GPU) |
+| [EZDIY-FAB PCIe 4.0 x16 riser, 30 cm](https://www.amazon.com/EZDIY-FAB-Soft-PCIE-1230-Straight/dp/B09NNDC3VL) | 2 | $30 | $60 | [Amazon](https://www.amazon.com/EZDIY-FAB-Soft-PCIE-1230-Straight/dp/B09NNDC3VL) |
+| [be quiet! Dark Power Pro 13 1600 W](https://www.amazon.com/quiet-Titanium-Regulation-Individually-BN501/dp/B0C6FY4JXF) | 1 | $466 | $466 | [Amazon](https://www.amazon.com/quiet-Titanium-Regulation-Individually-BN501/dp/B0C6FY4JXF) |
+| [Phanteks Enthoo Pro 2 Server Edition, SSI-EEB](https://www.amazon.com/Phanteks-PH-ES620PC_BK02-Enthoo-Pro-Server/dp/B0CBPL895B) | 1 | $180 | $180 | [Amazon](https://www.amazon.com/Phanteks-PH-ES620PC_BK02-Enthoo-Pro-Server/dp/B0CBPL895B) |
+| **Build total** | | | **$7,614** | |
 
 ## Mac Studio M5 Ultra — 96 GB unified
 
@@ -169,13 +172,22 @@ headline prices in README.md's "Larger local models" table and the integers in
 ## Notes
 
 - The 64 GB PC uses a 2×32 GB kit: no 2×24 GB DDR4 kit is currently stocked. The 128 GB
-  AM4 PC uses 4×32 GB and the 192 GB AM5 PC uses 4×48 GB: 2×64 GB DDR4 UDIMM and
-  2×96 GB DDR5 UDIMM kits do not exist at retail.
+  AM4 PC uses 4×32 GB. The Epyc board has eight DDR4 channels, so its 256 GB comes from
+  eight matched 32 GB ECC RDIMM server pulls; 2×64 GB DDR4 UDIMM kits do not exist at
+  retail. Its price is the median of five active eBay.com Buy It Now 8×32 GB DDR4-3200
+  ECC RDIMM kit prices checked 2026-11-30: [$349](https://www.ebay.com/itm/356471209344),
+  [~$1,463 (AU$2,200.29)](https://www.ebay.com/itm/227638552762),
+  [$1,733.60](https://www.ebay.com/itm/315130099016),
+  [$2,239.91](https://www.ebay.com/itm/225310093875) and
+  [$2,942.99](https://www.ebay.com/itm/176454357607) → $1,734. The old $349 Dell pull
+  was the low outlier. The purchase link sells individual sticks at $200 with eight
+  available; the BOM uses the kit median ÷ 8, rounded to $217 per stick.
+- The Arctic Liquid Freezer III only supports AM4/AM5 and Intel LGA sockets, so the Epyc
+  build uses a TR4/SP3 tower cooler instead.
 - A DGX Spark cluster uses one QSFP112 cable per Spark. The 8-node build instead uses
   four QSFP-DD breakout cables, each carrying two Sparks to one switch port.
-- The RTX 3090 line is the trailing-30-day median of sold eBay.com listings, from
-  pcprice.watch's 515-sale tape (2026-11-22: $1,499.59, rounded to $1,500). Its query
-  excludes fan, laptop, bracket and motherboard listings; the median was cross-checked
+- The RTX 3090 line is the trailing-30-day median of sold eBay.com
+  listings, from pcprice.watch's 566-sale tape (2026-11-30: $1,523). The median was cross-checked
   against a clean-sale comp source so that parts-only, heatsink-only and "read
   description" listings do not set the price.
 - The clusters, Bosgame mini PCs and Macs are sold as complete systems; their BOM has
