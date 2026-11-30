@@ -154,7 +154,7 @@ SETTLE_MAX_PX = 200
 # Bottom of the high-intelligence plot
 HIGH_INTELLIGENCE_THRESHOLD = 31
 # Right edge of the low cost plot
-LOW_COST_THRESHOLD = 0.75
+LOW_COST_THRESHOLD = 0.60
 
 
 # Candidate label positions: (dx, dy) in points, plus alignment.
@@ -1003,7 +1003,7 @@ PLOTS = [
             (16.00, "This is getting ridiculous"),
             (34.00, "Are you still here?"),
             (44.00, "Almost there..."),
-            (54.00, "Congratulations,\nyou made it to the end!"),
+            (47.50, "Congratulations,\nyou made it to the end!"),
         ),
     ),
     PlotSpec(
