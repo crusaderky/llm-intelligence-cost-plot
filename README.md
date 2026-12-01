@@ -223,7 +223,7 @@ rapidly. Every price is the total of a component-level build in
 | 96 GB unified | Mac Studio M5 Ultra 96 GB | $5,499 | Qwen3.8-Flash (Q4 on [DwarfStar](https://dwarfstar.sh/)) |
 | 128 GB unified | Ryzen AI MAX+ (Strix Halo) mini PC<br>Mac Studio M5 Max 128 GB<br>DGX/RTX Spark mini PC<br>MacBook Pro M5 Max 128 GB | $3,099<br>$5,399<br>$5,999<br>$6,999 | Ernie-5.5-flash-preview (Q3)<br>GLM-5.3-Flash (IQ3)<br>MiMo-v2.6-Flash (3.0bpw)<br>Qwen3.8-Flash (Q4 on llama.cpp / [Halogen](https://github.com/peonist-ai/halogen-flash-server) / [Gufo](https://github.com/gufo-org/gufo/) / [DwarfStar](https://dwarfstar.sh/)) |
 | 192 GB unified | Gorgon Halo | $6,199 | DeepSeek V4.1 Flash (IQ2)<br>MiniMax M3.1 Flash (IQ3) |
-| 256 GB unified | Mac Studio M5 Ultra 256 GB<br>2x DGX Spark | $10,799<br>$12,214 | Same as  256 GB Epyc build above |
+| 256 GB unified | Mac Studio M5 Ultra 256 GB<br>2x DGX Spark | $10,799<br>$12,214 | Same as 256 GB Epyc build above |
 | 384 GB unified | 3x DGX Spark | $18,321 | Hy4 (IQ3)<br>GLM-5.3 (IQ4)<br>MiMo-v2.6-Pro (3.0 bpw)<br>Mistral Large 4 (Q2)<br>DeepSeek V4.1 Flash (MXFP4) |
 | 512 GB unified | 4x DGX Spark | $24,428 | Step 5 (NVFP4)<br>Hy4 (Q4)<br>GLM-5.3 (NVFP4)<br>Step 5 Preview (NVFP4) |
 | 1 TB unified | 8x DGX Spark + QSFP-DD switch | $49,647 | Kimi K3.1 Pro (Q2) |
@@ -247,7 +247,7 @@ while the latter can be as cheap as a mobile phone subscription.
 How much extra intelligence emptying the wallet purchases obeys the law of diminishing
 returns: while a top-tier engineer or scientist is probably going to be able to
 appreciate how much better Claude Fable 5.2 at max effort (intelligence score 65,
-$47.73/task) is compared to GPT-6.2 Sol at xhigh effort (intelligence 56, $0.94/task —
+$47.79/task) is compared to GPT-6.2 Sol at xhigh effort (intelligence 56, $0.94/task —
 51x cheaper), most people will have a hard time doing so. Going further down, Hy4-flash
 (intelligence 30, $0.03/task — _over 1500 times cheaper than Fable_) is visibly less
 capable when you give it very sophisticated tasks, like one-shotting a whole coding
