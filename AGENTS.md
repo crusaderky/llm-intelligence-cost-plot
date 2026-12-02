@@ -39,6 +39,13 @@ and a pinned label is exempt from the height-order rule (its leader line is what
 the pairing). Re-check `pixi r plot -- -v` after pinning: it reports residual overlaps,
 order and leader/dot grazes, and a pin can force one the other labels cannot escape.
 
+The all-models PNG alone caps the search (`PlotSpec.png_label_slots`): a crowded dot
+tries only the first N slots and is left unnamed when all of them are taken, which keeps
+the screen-sized view legible. An isolated dot searches the whole ladder instead — the
+model that owns a corner has no near slot inside the frame at all, so a cap would leave
+the plot's headline model nameless. `pixi r plot -- -v` prints a `DROPPED` line for
+every label the cap refused: expected for the left-edge pile, a bug anywhere else.
+
 ## Adding or refreshing a model
 
 Follow `.agents/skills/refresh-models/SKILL.md`: `pixi r refresh-models` re-fetches the

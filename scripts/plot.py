@@ -869,11 +869,13 @@ class PlotSpec(NamedTuple):
     png_x_pad: float | None = None  # x_pad for the PNG render, when it needs
     # its own margin (a fraction that reads as inches on the wide SVG is a
     # handful of pixels on the 26in PNG, where it clips the rightmost dot)
-    png_label_slots: int | None = None  # PNG-only: try just the first N entries
-    # of CANDIDATES for every label, and drop a label outright when all N are
+    png_label_slots: int | None = None  # PNG-only: a crowded label tries just
+    # the first N entries of CANDIDATES, and is dropped outright when all N are
     # taken. No leader lines, no far queues: the screen-sized view stays
     # readable by leaving a crowded model unnamed instead of dragging its name
-    # across the plot. Only applies to a spec drawn separately for the PNG
+    # across the plot. An isolated dot is exempt -- nothing nearby to be
+    # confused with, and a corner dot has no near slot left inside the frame
+    # (see choose). Only applies to a spec drawn separately for the PNG
     # (see split_renders); a shared png+svg figure can't differ between them.
     easter_eggs: tuple[tuple[float, str], ...] = ()  # (x, slogan) shouts in
     # the background of the SVG only. Newlines are kept, to wrap a long
@@ -1409,10 +1411,11 @@ def place_labels(
     text dark grey with a strikethrough and no icon. Adds annotations,
     auto-placed.
 
-    max_candidates: use only the first N entries of CANDIDATES, skipping the
-    crowd-specific reordering. drop_unplaceable: with such a cap, a label with
-    no collision-free slot is omitted entirely (no text, no icon, no leader,
-    and no obstacle for the others) rather than placed on top of something.
+    max_candidates: use only the first N entries of CANDIDATES for a crowded
+    label, skipping the crowd-specific reordering; an isolated dot searches the
+    whole ladder. drop_unplaceable: with such a cap, a label with no
+    collision-free slot is omitted entirely (no text, no icon, no leader, and
+    no obstacle for the others) rather than placed on top of something.
 
     Placement runs in rounds: a greedy sequential pass, then repair rounds in
     which every label re-chooses its spot around everyone else's position, so
@@ -1594,7 +1597,16 @@ def place_labels(
         if pin is not None:
             cands = [pin]
         elif max_candidates is not None:
-            cands = CANDIDATES[:max_candidates]
+            # The cap is for the crowded pile: on the screen-sized view a name
+            # dragged off a cluster reads as a neighbour's. A dot with no
+            # neighbour within CROWD_X x CROWD_Y carries no such risk, so it
+            # searches the whole ladder -- otherwise the model that owns a
+            # corner loses its name outright: Claude Fable 5.2 (max) sits top
+            # right, where the frame eats every near slot ($1.4 of daylight to
+            # its right against a label 208 px wide, and 9 px of headroom
+            # above it against a label 18 px tall), so all four capped slots
+            # spill and the capped search drops the label.
+            cands = CANDIDATES[:max_candidates] if crowd[i] else CANDIDATES
         elif crowd[i]:
             near = [
                 c
@@ -1875,12 +1887,12 @@ def place_labels(
 
     # Diagnostics toggle, set by --verbose in main().
     if VERBOSE:
+        title = ax.get_title(loc="left") or ax.get_title() or "?"
         # Print pairwise overlaps between the *unpadded* label extents, in
         # display px. Padded boxes may legally overlap by up to PAD_PX on
         # each side; that is not a real collision.
         for i in range(len(points)):
             for j in range(i + 1, len(points)):
-                title = ax.get_title(loc="left") or ax.get_title() or "?"
                 if placed[i] is None or placed[j] is None:
                     continue
                 a = tuple(
@@ -1918,6 +1930,12 @@ def place_labels(
                     f"LEADER/DOT [{title}]: "
                     f"[{points[i][0][:30]}] grazes {hits} other dot(s)"
                 )
+        # A label the candidate cap refused: its model is on the plot but
+        # unnamed, which on the crowded left edge is intended and everywhere
+        # else is a bug worth seeing.
+        for i in range(len(points)):
+            if placed[i] is None:
+                print(f"DROPPED [{title}]: [{points[i][0][:30]}|{points[i][1][:20]}]")
         # Label pairs that stack against their dots' order: a reader pairs the
         # upper label with the upper dot and reads the wrong model.
         for up, lo, _ in order_violations(placed):
