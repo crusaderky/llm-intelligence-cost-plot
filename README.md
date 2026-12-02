@@ -115,6 +115,11 @@ absent as they have no sticker price to compare with.
 - Extrapolated GLM-5.3-Flash at high reasoning effort, by crossing AA scores at max
   effort with [Z.ai's coding scores](https://z.ai/blog/glm-5.3-flash) at different
   effort levels
+- Extrapolated GLM-5.4's intelligence to 47 from its KingBench 4 score
+  (55.3%), by regressing the AA index of the other models on the [KingBench 4
+  leaderboard](https://mypriors.com/benchmarks/kingbench-4) on their scores.
+  Tokens per task, sticker prices and hardware are GLM-5.3's; weights are not
+  available yet, so its rig is struck through.
 - Extrapolated Ternary-Bonsai-2's intelligence as ~92% of Qwen3.8-27B's, as reported
   by [ByteShape](https://byteshape.com/blogs/Qwen3.8-27B/)
 - Extrapolated heavily quantized DeepSeek that fits on a 128GB PC from [Unsloth
@@ -223,8 +228,8 @@ rapidly. See component-level breakdown in [Hardware_BOM](Hardware_BOM.md).
 | 128 GB unified | [Ryzen AI MAX+ (Strix Halo) mini PC](Hardware_BOM.md#strix-halo--128-gb-unified)<br>[Mac Studio M5 Max 128 GB](Hardware_BOM.md#mac-studio-m5-max--128-gb-unified)<br>[DGX/RTX Spark mini PC](Hardware_BOM.md#dgx-spark--128-gb-unified)<br>[MacBook Pro M5 Max 128 GB](Hardware_BOM.md#macbook-pro-m5-max--128-gb-unified) | $3,099<br>$5,399<br>$5,999<br>$6,999 | Ernie-5.5-flash-preview (Q3)<br>GLM-5.3-Flash (IQ3)<br>MiMo-v2.6-Flash (3.0bpw)<br>Qwen3.8-Flash (Q4 on llama.cpp / [Halogen](https://github.com/peonist-ai/halogen-flash-server) / [Gufo](https://github.com/gufo-org/gufo/) / [DwarfStar](https://dwarfstar.sh/)) |
 | 192 GB unified | [Gorgon Halo](Hardware_BOM.md#gorgon-halo--192-gb-unified) | $6,199 | DeepSeek V4.1 Flash (IQ2)<br>MiniMax M3.1 Flash (IQ3) |
 | 256 GB unified | [Mac Studio M5 Ultra 256 GB](Hardware_BOM.md#mac-studio-m5-ultra--256-gb-unified)<br>[2x DGX Spark](Hardware_BOM.md#2-dgx-spark--256-gb-unified) | $10,799<br>$12,214 | Same as 256 GB Epyc build above |
-| 384 GB unified | [3x DGX Spark](Hardware_BOM.md#3-dgx-spark--384-gb-unified) | $18,321 | Hy4 (IQ3)<br>GLM-5.3 (IQ4)<br>MiMo-v2.6-Pro (3.0 bpw)<br>Mistral Large 4 (Q2)<br>DeepSeek V4.1 Flash (MXFP4) |
-| 512 GB unified | [4x DGX Spark](Hardware_BOM.md#4-dgx-spark--512-gb-unified) | $24,428 | Amazon Ergo (3.3bpw)<br>Step 5 (NVFP4)<br>Hy4 (Q4)<br>GLM-5.3 (NVFP4) |
+| 384 GB unified | [3x DGX Spark](Hardware_BOM.md#3-dgx-spark--384-gb-unified) | $18,321 | Hy4 (IQ3)<br>GLM-5.3/5.4 (IQ4)<br>MiMo-v2.6-Pro (3.0 bpw)<br>Mistral Large 4 (Q2)<br>DeepSeek V4.1 Flash (MXFP4) |
+| 512 GB unified | [4x DGX Spark](Hardware_BOM.md#4-dgx-spark--512-gb-unified) | $24,428 | Amazon Ergo (3.3bpw)<br>Step 5 (NVFP4)<br>Hy4 (Q4)<br>GLM-5.3/5.4 (NVFP4) |
 | 1 TB unified | [8x DGX Spark + QSFP-DD switch](Hardware_BOM.md#8-dgx-spark--qsfp-dd-switch--1-tb-unified) | $49,647 | Kimi K3.1 Pro (Q2) |
 
 The same models on a hardware-cost axis at the highest available quantization that

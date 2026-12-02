@@ -427,6 +427,35 @@ or_eff_output_price = 2.971
 hardware_bom = "DGX_SPARK*3+QSFP112_CABLE*3"  # Q3_K_XL
 
 [[models]]
+# Not on AA. Intelligence guesstimated from the only published benchmark, the
+# KingBench 4 leaderboard (https://mypriors.com/benchmarks/kingbench-4): GLM-5.4
+# scored 55.3% (33.2/60) at max effort. Regressing the AA index of the models on
+# that board that have one -- GLM-5.3 (45.8%, 31.6), Qwen4 Max (51.0%, 42.8),
+# Kimi K3.1 Pro (53.7%, 46.6), Opus 5.5 high (57.8%, 51.8), Gemini 4 Neon high
+# (63.2%, 59.8) and Fable 5.2 high (70.0%, 61.9) -- on their KingBench score
+# gives 47.0 (R^2 0.94, leave-one-out MAE 4.3). Treat it as +/-5: the board
+# mixes efforts, and other models spanning this score carry indices from 30 to
+# 60. Token mix, sticker prices and rig are copied from GLM-5.3; only OR's
+# effective prices are GLM-5.4's (one day of chart data so far). Weights
+# are not downloadable yet, so the rig is struck through on the hardware plot.
+kind = "model"
+publisher = "Z AI"
+name = "GLM-5.4"
+intelligence = 47.0  # computed from: KingBench 4 OLS above
+provider_type = "datacenter"
+aa_page_slug = ""
+aa_record_name = ""
+aa_derived = true
+aa_cost_per_task = [0.35155644931635205, 0.5235406213267805, 4.134167531076821]  # computed from: GLM-5.3, unchanged tokens per task
+aa_sticker_price = [1.4, 4.4, 0.26]
+or_slug = "z-ai/glm-5.4"
+or_eff_input_price = 0.3427
+or_eff_output_price = 4.304
+hardware_bom = "DGX_SPARK*3+QSFP112_CABLE*3"  # same rig as GLM-5.3; weights pending
+available_local = false
+estimated = true
+
+[[models]]
 kind = "model"
 publisher = "Moonshot AI"
 name = "Kimi K3.1 Pro"
