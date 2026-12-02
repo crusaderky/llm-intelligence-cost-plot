@@ -314,11 +314,13 @@ LABEL_PINS: dict[tuple[str, str], tuple[float, float, str, str]] = {
     # reach of the dot it belongs to. Pinning Qwen there shoves Luna's label a
     # little right instead, which its leader line covers.
     ("low_cost", "Qwen3.6-35B-A3B"): (10, 0, "left", "center"),
-    # $1.24, index 34.6, in the left-edge pile: its automatic slot is four
+    # $1.21, index 35.8, in the left-edge pile: its automatic slot is four
     # intelligence units above the dot, its leader threading the Muse/Haiku
     # labels. North-east puts it in the free row directly over Claude Opus 5.5
-    # (low)'s label.
-    ("high_intelligence", "Claude Haiku 5.5 (xhigh)"): (40, 24, "left", "bottom"),
+    # (low)'s label; the 30px lift (rather than the usual 24) keeps that leader
+    # clear of Claude Opus 5.5 (low)'s dot, which sits one step above and to the
+    # right of this model's own dot.
+    ("high_intelligence", "Claude Haiku 5.5 (xhigh)"): (40, 30, "left", "bottom"),
     # In the wide all-models view the repair rounds park K2 above its dot to
     # dodge GPT-6 Luna (low)'s label; that puts it straight across Luna's
     # leader line. Keep K2 in the preferred slot right of its own dot and let
@@ -1002,8 +1004,8 @@ PLOTS = [
             (12.00, "Keep scrolling"),
             (16.00, "This is getting ridiculous"),
             (34.00, "Are you still here?"),
-            (44.00, "Almost there..."),
-            (47.50, "Congratulations,\nyou made it to the end!"),
+            (40.00, "Almost there..."),
+            (44.50, "Congratulations,\nyou made it to the end!"),
         ),
     ),
     PlotSpec(

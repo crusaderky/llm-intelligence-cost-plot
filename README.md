@@ -1,6 +1,6 @@
 # LLMs: Intelligence vs. cost
 
-**Last updated:** 2026-11-30
+**Last updated:** 2026-12-02
 
 [ArtificialAnalysis](https://artificialanalysis.ai) is a website that benchmarks the
 intelligence of various LLM models. They publish a headline _Intelligence Index_, which
@@ -208,8 +208,7 @@ electricity only, one needs to keep in mind that the hardware can't be possibly 
 as free; once it's factored in the datacenter offering becomes much cheaper overall.
 
 The following models _can_ be run locally, but their up-front hardware cost grows very
-rapidly. Every price is the total of a component-level build in
-[Hardware_BOM.md](Hardware_BOM.md), including purchase links.
+rapidly. See component-level breakdown in [Hardware_BOM](Hardware_BOM.md).
 
 | RAM | Hardware | Price | Models |
 | --- | --- | --- | --- |
@@ -218,14 +217,14 @@ rapidly. Every price is the total of a component-level build in
 | 32 GB unified | Ryzen AI 300/400 laptop (Strix/Gorgon Point) | $1,170 | Inkling 2 Mini (SQ-15 on [Strata](https://github.com/Niko1221/Strata)) |
 | 24 GB VRAM + 32 GB host | PC with RTX 3090 | $2,284 (used) | Qwen-3.8-27B (IQ4) |
 | 16 GB VRAM + 64 GB host | PC with RTX 5060 Ti | $1,842 | Qwen3.8-Flash (Q3 on [Strata](https://github.com/Niko1221/Strata))<br>Hy4-flash |
-| 24 GB VRAM + 128 GB host | PC with RTX 3090 | $3,333 | DeepSeek V4.1 Flash (IQ1 on [Xolotl](https://github.com/Indras-Mirror/Xolotl) / [Project Maya](https://github.com/mw00/project-maya))<br>Any model from the 128 GB unified row below |
-| 48 GB VRAM + 256 GB host | Epyc DDR4 PC with 2x RTX 3090 | $7,614 (used) | Step 5 (Q3)<br>DeepSeek V4.1 Flash (Q2 on [Xolotl](https://github.com/Indras-Mirror/Xolotl) / [Project Maya](https://github.com/mw00/project-maya))<br>Ling 3.1 Flash 1019 (IQ3)<br>MiniMax M3.1 Flash (Q3)<br>Step 5 Preview (Q3)|
+| 24 GB VRAM + 128 GB host | PC with RTX 3090 | $3,333 (used) | DeepSeek V4.1 Flash (IQ1 on [Xolotl](https://github.com/Indras-Mirror/Xolotl) / [Project Maya](https://github.com/mw00/project-maya))<br>Any model from the 128 GB unified row below |
+| 48 GB VRAM + 256 GB host | Epyc DDR4 PC with 2x RTX 3090 | $7,614 (used) | Step 5 (Q3)<br>DeepSeek V4.1 Flash (Q2 on [Xolotl](https://github.com/Indras-Mirror/Xolotl) / [Project Maya](https://github.com/mw00/project-maya))<br>Ling 3.1 Flash 1019 (IQ3)<br>MiniMax M3.1 Flash (Q3)|
 | 96 GB unified | Mac Studio M5 Ultra 96 GB | $5,499 | Qwen3.8-Flash (Q4 on [DwarfStar](https://dwarfstar.sh/)) |
 | 128 GB unified | Ryzen AI MAX+ (Strix Halo) mini PC<br>Mac Studio M5 Max 128 GB<br>DGX/RTX Spark mini PC<br>MacBook Pro M5 Max 128 GB | $3,099<br>$5,399<br>$5,999<br>$6,999 | Ernie-5.5-flash-preview (Q3)<br>GLM-5.3-Flash (IQ3)<br>MiMo-v2.6-Flash (3.0bpw)<br>Qwen3.8-Flash (Q4 on llama.cpp / [Halogen](https://github.com/peonist-ai/halogen-flash-server) / [Gufo](https://github.com/gufo-org/gufo/) / [DwarfStar](https://dwarfstar.sh/)) |
 | 192 GB unified | Gorgon Halo | $6,199 | DeepSeek V4.1 Flash (IQ2)<br>MiniMax M3.1 Flash (IQ3) |
 | 256 GB unified | Mac Studio M5 Ultra 256 GB<br>2x DGX Spark | $10,799<br>$12,214 | Same as 256 GB Epyc build above |
 | 384 GB unified | 3x DGX Spark | $18,321 | Hy4 (IQ3)<br>GLM-5.3 (IQ4)<br>MiMo-v2.6-Pro (3.0 bpw)<br>Mistral Large 4 (Q2)<br>DeepSeek V4.1 Flash (MXFP4) |
-| 512 GB unified | 4x DGX Spark | $24,428 | Step 5 (NVFP4)<br>Hy4 (Q4)<br>GLM-5.3 (NVFP4)<br>Step 5 Preview (NVFP4) |
+| 512 GB unified | 4x DGX Spark | $24,428 | Amazon Ergo (3.3bpw)<br>Step 5 (NVFP4)<br>Hy4 (Q4)<br>GLM-5.3 (NVFP4) |
 | 1 TB unified | 8x DGX Spark + QSFP-DD switch | $49,647 | Kimi K3.1 Pro (Q2) |
 
 The same models on a hardware-cost axis at the highest available quantization that
@@ -247,9 +246,9 @@ while the latter can be as cheap as a mobile phone subscription.
 How much extra intelligence emptying the wallet purchases obeys the law of diminishing
 returns: while a top-tier engineer or scientist is probably going to be able to
 appreciate how much better Claude Fable 5.2 at max effort (intelligence score 65,
-$47.79/task) is compared to GPT-6.2 Sol at xhigh effort (intelligence 56, $0.94/task —
-51x cheaper), most people will have a hard time doing so. Going further down, Hy4-flash
-(intelligence 30, $0.03/task — _over 1500 times cheaper than Fable_) is visibly less
+$45.19/task) is compared to GPT-6.2 Sol at xhigh effort (intelligence 56, $0.92/task —
+49x cheaper), most people will have a hard time doing so. Going further down, Hy4-flash
+(intelligence 30, $0.035/task — _over 1200 times cheaper than Fable_) is visibly less
 capable when you give it very sophisticated tasks, like one-shotting a whole coding
 project on its own, but it remains _enough_ for 90% of what people actually need. Even
 the highly specialized engineers and scientists mentioned above don't actually need the
