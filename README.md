@@ -1,6 +1,6 @@
 # LLMs: Intelligence vs. cost
 
-**Last updated:** 2026-12-02
+**Last updated:** 2026-12-03
 
 [ArtificialAnalysis](https://artificialanalysis.ai) is a website that benchmarks the
 intelligence of various LLM models. They publish a headline _Intelligence Index_, which
@@ -127,10 +127,6 @@ absent as they have no sticker price to compare with.
 - Extrapolated intelligence for Gemini 3.5 Flash using benchmarks of Gemini 3.5
   Flash-Lite and Gemini 3.8 Flash; arbitrarily assumed same tok/task as Gemini 3.8
   Flash.
-- Extrapolated intelligence for Hy4-flash from the benchmarks in [Tencent's Hy4
-  flash appendix](https://hy.tencent.ai/research/hy4-flash), regressing the AA
-  Intelligence Index of the comparison models that have one. Tokens per task
-  calibrated to make the AA total 24.5x cheaper than Hy4.
 - Extrapolated intelligence for Qwen3.6-35B-A3B by comparing its available
   individual benchmarks with those of GPT-6 Luna (low), GPT-6 Luna (medium), Muse
   Glimmer and Granite 4.2 3B.
@@ -251,12 +247,12 @@ while the latter can be as cheap as a mobile phone subscription.
 How much extra intelligence emptying the wallet purchases obeys the law of diminishing
 returns: while a top-tier engineer or scientist is probably going to be able to
 appreciate how much better Claude Fable 5.2 at max effort (intelligence score 65,
-$45.19/task) is compared to GPT-6.2 Sol at xhigh effort (intelligence 56, $0.92/task —
+$43.42/task) is compared to GPT-6.2 Sol at xhigh effort (intelligence 56, $0.88/task —
 49x cheaper), most people will have a hard time doing so. Going further down, Hy4-flash
-(intelligence 30, $0.035/task — _over 1200 times cheaper than Fable_) is visibly less
+(intelligence 24, $0.047/task — _over 900 times cheaper than Fable_) is visibly less
 capable when you give it very sophisticated tasks, like one-shotting a whole coding
 project on its own, but it remains _enough_ for 90% of what people actually need. Even
 the highly specialized engineers and scientists mentioned above don't actually need the
 extra intelligence for a lot of what they do. Finally, an enthusiast gamer can run
-Qwen3.8-Flash (intelligence 28) on a computer they already own for the cost of
+Qwen3.8-Flash (intelligence 28) on a computer they already own, for the cost of
 electricity ($0.046/task).
