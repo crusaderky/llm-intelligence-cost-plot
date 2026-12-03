@@ -1091,7 +1091,7 @@ aa_sticker_price = [0.28, 1.13, 0.028]
 or_slug = "baidu/ernie-5.5-flash-preview-20261110"
 or_eff_input_price = 0.0
 or_eff_output_price = 0.0
-hardware_bom = "STRIX_HALO"  # 3.0 bpw
+hardware_bom = "GORGON_HALO"  # 3.64 bpw
 
 [[models]]
 kind = "model"
