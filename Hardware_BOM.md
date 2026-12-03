@@ -15,6 +15,13 @@ models" table and the integers in `data.toml`'s `[hardware_prices]`.
 | [Samsung Galaxy A16 5G, 4 GB + 128 GB, unlocked](https://www.amazon.com/Samsung-A16-Unlocked-Smartphone-Expandable/dp/B0FCJMPV9X) | 1 | $140 | $140 | [Amazon](https://www.amazon.com/Samsung-A16-Unlocked-Smartphone-Expandable/dp/B0FCJMPV9X) |
 | **Build total** | | | **$140** | |
 
+## Mobile phone — 12 GB unified
+
+| Component | Qty | Unit price | Total | Purchase price |
+| --- | ---: | ---: | ---: | --- |
+| [Google Pixel 9, 12 GB + 128 GB](https://www.amazon.com/Google-Pixel-Unlocked-Smartphone-Advanced/dp/B0DWV9L3ZW) | 1 | $400 | $400 | [Amazon](https://www.amazon.com/Google-Pixel-Unlocked-Smartphone-Advanced/dp/B0DWV9L3ZW) |
+| **Build total** | | | **$400** | |
+
 ## Ryzen AI 300/400 laptop (Strix/Gorgon Point) — 16 GB unified
 
 | Component | Qty | Unit price | Total | Purchase price |

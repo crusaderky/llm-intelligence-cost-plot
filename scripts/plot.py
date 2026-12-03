@@ -26,10 +26,7 @@ each kind the task uses:
     output tokens = AA $/task[output] / AA sticker[$/token, output]
 
 Both AA figures are stored as PricedTokens(input_, output, cached_input) — the
-cost one in USD per task, the sticker one in USD per 1M tokens. The one model AA
-publishes no breakdown for, K2 Horizon 7B, stores its token mix in the cost slot
-against a dummy sticker price of 1.0 per 1M tokens, which makes the division just
-read the token count back out.
+cost one in USD per task, the sticker one in USD per 1M tokens.
 
 OpenRouter's prices for those tokens come from the trailing week rather than
 the volatile spot quote: every endpoint instance that serves the model is
@@ -48,9 +45,7 @@ AA's posted cost per task.
 Local (electricity-powered) models have no sticker price: their price per task
 is the electricity needed to run the task on consumer hardware, counting AA's
 uncached input tokens through prefill and its output tokens through decode.
-Cache reads cost the local rig nothing and are left out. The one local model AA
-publishes no breakdown for, K2 Horizon 7B, carries its token mix as a
-hand-priced dummy split (see Model.aa_cost_per_task).
+Cache reads cost the local rig nothing and are left out.
 
 Dots are colored by publisher (colors replicated from artificialanalysis.ai)
 and a legend lists only the publishers present in each plot. A datacenter
@@ -321,11 +316,6 @@ LABEL_PINS: dict[tuple[str, str], tuple[float, float, str, str]] = {
     # clear of Claude Opus 5.5 (low)'s dot, which sits one step above and to the
     # right of this model's own dot.
     ("high_intelligence", "Claude Haiku 5.5 (xhigh)"): (40, 30, "left", "bottom"),
-    # In the wide all-models view the repair rounds park K2 above its dot to
-    # dodge GPT-6 Luna (low)'s label; that puts it straight across Luna's
-    # leader line. Keep K2 in the preferred slot right of its own dot and let
-    # Luna route around it.
-    ("all_models", "K2 Horizon 7B"): (10, 0, "left", "center"),
 }
 
 # Colored vector icons that stand in for the ⚡ emoji: matplotlib cannot render

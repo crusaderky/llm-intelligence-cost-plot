@@ -61,7 +61,8 @@ README table and the BOM only — no model plots on them, so they have no TOML k
 
    | TOML key | BOM build |
    | --- | --- |
-   | `MOBILE_PHONE` | Mobile phone — 4 GB unified |
+   | `MOBILE_PHONE_4GB` | Mobile phone — 4 GB unified |
+   | `MOBILE_PHONE_12GB` | e.g. Google Pixel 9 — 12 GB unified |
    | `STRIX_POINT_16GB` / `STRIX_POINT_32GB` | Ryzen AI 300/400 laptop (Strix/Gorgon Point) — 16/32 GB unified |
    | `RTX_3090_PC_32GB` | PC with RTX 3090 — 24 GB VRAM + 32 GB host |
    | `RTX_5060TI_PC_64GB` | PC with RTX 5060 Ti — 16 GB VRAM + 64 GB host |

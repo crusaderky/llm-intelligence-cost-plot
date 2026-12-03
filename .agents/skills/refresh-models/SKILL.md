@@ -28,10 +28,7 @@ local:      price = electricity to run those tokens on the local rig
 per task (input includes cache writes, output is reasoning + answer, cached is cache
 reads; the three sum to the total). `aa_sticker_price` is the same shape in USD per 1M
 tokens. A `cached_input` of 0.0 in either means "AA reports no cache reads for this
-model". Every row carries both. The one model AA publishes no split for, `K2 Horizon 7B`,
-stores its token mix in the cost slot against a dummy `aa_sticker_price = [1.0, 1.0, 1.0]`,
-so cost ÷ price × 1e6 is just the token count (0.347 = 347,000 tokens) and its summed
-"cost per task" is a fiction no plot reads.
+model". Every row carries both.
 
 A datacenter model with no OR price chart or no paid OR endpoint keeps AA's own cost per
 task.
@@ -139,10 +136,6 @@ crosses a rounding boundary.
   the same model, not the stem fallback picking a sibling.
 - `Muse Spark 1.3` has two rows with the same AA record (the `trains_on_your_data` twin)
   but different OR permaslugs; keep their AA numbers in sync.
-- `K2 Horizon 7B` is local, AA-published but has no cost split: only its `intelligence`
-  and the output leg of its dummy-priced `aa_cost_per_task` refresh. Leave the guessed
-  input leg alone. `Ternary-Bonsai-2` is not on AA at all (`aa_page_slug = ""`,
-  `aa_derived = true`): nothing on its AA side refreshes.
 - The two quantised `DeepSeek V4.1 Flash 1017` rows are `aa_derived = true`: their
   numbers are the datacenter record scaled by Unsloth's recovery and reasoning-length
   ratios. Check that the datacenter row itself did not move, then retype the constants in
@@ -179,9 +172,9 @@ crosses a rounding boundary.
    them, even though no token mix is billed; use `[nan, nan, nan]` only when AA
    publishes none.
 7. A model not on AA (or one AA has retired) needs a hand-entered token mix:
-   `[tokens/1e6, tokens/1e6, 0.0]` against `aa_sticker_price = [1.0, 1.0, 1.0]`
-   (see `K2 Horizon 7B`) if it is priced by electricity, or a hand-derived real split
-   (see `Hy4-flash`) if OR prices it. Set `aa_page_slug = ""` and `aa_derived = true`.
+   `[tokens/1e6, tokens/1e6, 0.0]` against `aa_sticker_price = [1.0, 1.0, 1.0]` if it is
+   priced by electricity, or a hand-derived real split if OR prices it. Set
+   `aa_page_slug = ""` and `aa_derived = true`.
 8. Run `pixi r refresh-models` once: a correct new row changes nothing, or only refreshes
    the OR fields that moved between the two fetches.
 

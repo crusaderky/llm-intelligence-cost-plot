@@ -73,9 +73,9 @@ Models marked with a beer tankard are (temporarily) free on OpenRouter; they are
 Models in grey with a strikethrough are not offered to the public yet: no datacenter
 endpoint on the price plots, no downloadable weights on the hardware plot.
 
-Models that ArtificialAnalysis has not measured are drawn as hollow circles; their
-positions are extrapolated or estimated (the details are in the list of differences
-below).
+Models whose positions rely on data ArtificialAnalysis has not published are drawn as
+hollow circles; their scores or token mixes are extrapolated or estimated (the details
+are in the list of differences below).
 
 <a href="https://raw.githubusercontent.com/crusaderky/llm-intelligence-cost-plot/main/plots/high_intelligence.svg"><img src="plots/high_intelligence.png" alt="Intelligence vs. Price per Task (High Intelligence)"></a>
 
@@ -120,8 +120,8 @@ absent as they have no sticker price to compare with.
   leaderboard](https://mypriors.com/benchmarks/kingbench-4) on their scores.
   Tokens per task, sticker prices and hardware are GLM-5.3's; weights are not
   available yet, so its rig is struck through.
-- Extrapolated Ternary-Bonsai-2's intelligence as ~92% of Qwen3.8-27B's, as reported
-  by [ByteShape](https://byteshape.com/blogs/Qwen3.8-27B/)
+- Extrapolated Ternary-Bonsai-2.5's intelligence as ~92% of Qwen3.8-27B's, as reported
+  for Ternary-Bonsai-2 by [ByteShape](https://byteshape.com/blogs/Qwen3.8-27B/)
 - Extrapolated heavily quantized DeepSeek that fits on a 128GB PC from [Unsloth
   benchmarks](https://unsloth.ai/docs/models/deepseek-v4.1-flash).
 - Extrapolated intelligence for Gemini 3.5 Flash using benchmarks of Gemini 3.5
@@ -130,6 +130,9 @@ absent as they have no sticker price to compare with.
 - Extrapolated intelligence for Qwen3.6-35B-A3B by comparing its available
   individual benchmarks with those of GPT-6 Luna (low), GPT-6 Luna (medium), Muse
   Glimmer and Granite 4.2 3B.
+- MiniCPM5-15B-A2.5B is scored by AA, but AA publishes no cost split for these free
+  open weights; its 640k input tokens/task are the median of the AA-published mixes
+  of the three comparators on its model card.
 
 ## Cost calculation for datacenter models
 
@@ -180,8 +183,6 @@ calculated as follows:
   artificialanalysis.ai](https://artificialanalysis.ai/#intelligence-comparison-tabs),
   plus the uncached input tokens from the same breakdown the datacenter models use.
   Cache hits are free on your own machine, so they are excluded.
-- For K2 Horizon 7B, AA publishes output tokens but not input ones. Guesstimate uncached
-  input tokens as 3.5x the output tokens.
 - Crudely observe prefill and decode speed (tok/s) on local hardware. All measurements
   were taken on the same RTX 3090 video card from 2020, which today is relatively
   affordable at ~$1,600 (used).
@@ -214,7 +215,8 @@ rapidly. See component-level breakdown in [Hardware_BOM](Hardware_BOM.md).
 
 | RAM | Hardware | Price | Models |
 | --- | --- | --- | --- |
-| 4 GB unified | [Mobile phone](Hardware_BOM.md#mobile-phone--4-gb-unified) | $140 | LFM3-1.7B (Q6) |
+| 4 GB unified | [Entry-level mobile phone](Hardware_BOM.md#mobile-phone--4-gb-unified) | $140 | LFM3-1.7B (Q6) |
+| 12 GB unified | [Google Pixel 9](Hardware_BOM.md#mobile-phone--12-gb-unified) | $400 | MiniCPM5-15B-A2.5B (4-bit) |
 | 16 GB unified | [Ryzen AI 300/400 laptop (Strix/Gorgon Point)](Hardware_BOM.md#ryzen-ai-300400-laptop-strixgorgon-point--16-gb-unified) | $700 | Inkling 2 Mini (SQ-10 on [Strata](https://github.com/Niko1221/Strata)) |
 | 32 GB unified | [Ryzen AI 300/400 laptop (Strix/Gorgon Point)](Hardware_BOM.md#ryzen-ai-300400-laptop-strixgorgon-point--32-gb-unified) | $1,170 | Inkling 2 Mini (SQ-15 on [Strata](https://github.com/Niko1221/Strata)) |
 | 24 GB VRAM + 32 GB host | [PC with RTX 3090](Hardware_BOM.md#pc-with-rtx-3090--24-gb-vram--32-gb-host) | $2,528 (used) | Qwen-3.8-27B (IQ4) |
@@ -248,12 +250,14 @@ while the latter can be as cheap as a mobile phone subscription.
 How much extra intelligence emptying the wallet purchases obeys the law of diminishing
 returns: while a top-tier engineer or scientist is probably going to be able to
 appreciate how much better Claude Fable 5.2 at max effort (intelligence score 65,
-$43.42/task) is compared to GPT-6.2 Sol at xhigh effort (intelligence 56, $0.88/task —
-49x cheaper), most people will have a hard time doing so. Going further down, Hy4-flash
+$43.51/task) is compared to GPT-6.2 Sol at xhigh effort (intelligence 56, $0.88/task —
+50x cheaper), most people will have a hard time doing so. Going further down, Hy4-flash
 (intelligence 24, $0.047/task — _over 900 times cheaper than Fable_) is visibly less
 capable when you give it very sophisticated tasks, like one-shotting a whole coding
 project on its own, but it remains _enough_ for 90% of what people actually need. Even
 the highly specialized engineers and scientists mentioned above don't actually need the
 extra intelligence for a lot of what they do. Finally, an enthusiast gamer can run
 Qwen3.8-Flash (intelligence 28) on a computer they already own, for the cost of
-electricity ($0.046/task).
+electricity ($0.046/task). MiniCPM5-15B-A2.5B (intelligence 11) needs only a $400
+Pixel 9 for local weights and costs about $0.012/task in electricity on the measurement
+rig.

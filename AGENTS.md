@@ -66,12 +66,7 @@ validates the file before plotting. The displayed price per task is derived on d
     (`input_` = nonCacheInput + cacheWrite, `output` = reasoning + answer,
     `cached_input` = cacheRead; the three sum to the total). A `cached_input` of
     0.0 means "AA reports no cache reads for this model", which is also how the
-    refresh writes the model whose cache price AA leaves unset. It is mandatory:
-    the one model AA publishes no breakdown for (K2 Horizon 7B) carries its
-    token mix here against a dummy `aa_sticker_price=PricedTokens(1, 1, 1)`, so
-    cost ÷ price × 1e6 reads the token count straight back out (0.347 = 347k
-    tokens). Its summed total is then a fiction — harmless, because only
-    datacenter rows ever fall back to an AA cost.
+    refresh writes the model whose cache price AA leaves unset.
   - `aa_sticker_price` is the same three-element array in USD per **1M tokens**: the
     sticker price each stream was billed at. Cost ÷ price × 1e6 recovers the token counts.
   - `or_eff_input_price` / `or_eff_output_price` (USD per 1M tokens) come from OR's

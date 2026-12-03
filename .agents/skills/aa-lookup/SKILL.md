@@ -100,10 +100,7 @@ query with the full exact name (as printed by `--list`) for a reliable page matc
   prices are applied to. A missing `price_1m_cache_hit` becomes `cached_input = 0.0`,
   which reads as "AA reports no cache reads for this model".
 - `cost_per_task_total` — the total the split sums to; it is the fallback price and
-  the delta plot's baseline. Every row must carry a split, so a model AA publishes no
-  split for (K2 Horizon 7B — AA scores it but hosts it nowhere) gets a hand-entered
-  token mix in `aa_cost_per_task` against `aa_sticker_price=PricedTokens(1, 1, 1)`, in
-  which the cost is the token count divided by 1e6.
+  the delta plot's baseline. Every row must carry a split.
 
 The `.agents/skills/refresh-models` skill automates all of this (AA + OpenRouter):
 `pixi r refresh-models` writes the values into `data.toml` and prints what changed.

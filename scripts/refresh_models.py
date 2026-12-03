@@ -508,7 +508,7 @@ def main() -> None:
                     1.0,
                     1.0,
                 ):
-                    # K2 Horizon 7B: AA publishes output tokens but no split.
+                    # Sometimes AA publishes output tokens but no split.
                     cost = list(row["aa_cost_per_task"])
                     new_tok = rec.get("output_tokens_per_task")
                     if new_tok:
