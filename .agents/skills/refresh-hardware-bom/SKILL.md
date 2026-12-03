@@ -28,25 +28,28 @@ README table and the BOM only — no model plots on them, so they have no TOML k
 1. Round every unit price to the nearest whole dollar before multiplying by quantity.
    `data.toml` stores integers only, and README prices are the rounded BOM sums.
 
-1. For the used RTX 3090, use the **trailing 30-day median of eBay.com sold prices**,
-   not an ask price and not a 7- or 90-day window:
+1. Price every **GPU** and every **DDR4 UDIMM kit** at pcprice.watch's median sold
+   eBay.com price — the headline `Median sold` figure on that part's
+   `https://www.pcprice.watch/search/<MODEL>/US/<GPU|RAM>` page, which is the link the BOM
+   carries. Not an ask price, not the cheapest listing that ships to the US. Categories in
+   use: `RTX3090`, `RTX5060TI16GB`, `DDR4_32GB_2X16`, `DDR4_64GB_2X32`. Read the number out
+   of the page rather than eyeballing it:
 
    ```bash
-   curl -sSL https://www.pcprice.watch/data/rtx3090_sales_data.json \
-     | python -c 'import json,sys; j=json.load(sys.stdin); p=j["periods"]["30days"]; print(p["median_price"], p["total_sales"], j["last_updated"])'
+   curl -sSL https://www.pcprice.watch/search/RTX3090/US/GPU \
+     | python -c 'import re,sys,html; print(re.search(r"sells for a median of \$[\d,]+ on eBay \(most between [^)]*\), based on [\d,]+ sales in the last 90 days", html.unescape(sys.stdin.read())).group(0))'
    ```
 
-   Check the value against the eBay sold-results page linked from the BOM. Reject
-   parts-only, heatsink/fan-only, box-only, lot/bundle and large "read description"
-   listings before accepting a median; `pcprice.watch`'s query already excludes fan,
-   laptop, bracket and motherboard keywords, and a clean-sale comp source (gpusold,
-   soldcomps) is the cross-check that no junk sale set the number. Round the accepted
-   median to the nearest dollar. Update the RTX 3090 note in `Hardware_BOM.md` with the
-   new sale count, date and median when it changes.
+   Do not substitute the tracker's `data/<model>_sales_data.json`: its medians are a
+   different (global) cut and do not match the page a reader lands on. Cross-check a GPU
+   against one independent eBay listing index — a sold median should sit near or under the
+   current used *ask* median — and quote both the sale count and the check date in the
+   `Hardware_BOM.md` notes. `pcprice.watch` does not track ECC RDIMMs or kits above 2×32 GB:
+   keep server memory on its existing eBay sourcing.
 
-1. For a DDR4/DDR5 kit above 48 GB, keep the current 4-stick kit unless a real 2-stick
-   UDIMM kit becomes available at retail. Do not substitute ECC RDIMMs: they will not
-   boot in the AM4/AM5 boards listed.
+1. Always buy host memory as **2-stick kits**. A 128 GB AM4 host is two matched 2×32 GB
+   kits; 2×64 GB DDR4 UDIMMs do not exist at retail. Do not substitute ECC RDIMMs: they
+   will not boot in the AM4/AM5 boards listed.
 
 ## Recompute and sync
 

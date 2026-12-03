@@ -1,11 +1,12 @@
 # Hardware BOM
 
-Prices checked 2026-11-22. Each line links to the page the price came from; prices are
-USD, rounded to the nearest dollar before summing. Taxes and shipping are excluded
-except where the linked price is an eBay sold median (a whole card, not a lot, parts
-only, heatsink only, or a "read description" disclaimer). The totals here are the
-headline prices in README.md's "Larger local models" table and the integers in
-`data.toml`'s `[hardware_prices]`.
+Prices checked 2026-12-03. Each line links to the page the price came from; prices are
+USD, rounded to the nearest dollar before summing. GPUs and DDR4 UDIMM kits are priced at
+[pcprice.watch](https://www.pcprice.watch/)'s median sold eBay price and link to that
+tracker. Taxes and shipping are excluded except where the linked price is an eBay sold
+median (a whole card, not a lot, parts only, heatsink only, or a "read description"
+disclaimer). The totals here are the headline prices in README.md's "Larger local
+models" table and the integers in `data.toml`'s `[hardware_prices]`.
 
 ## Mobile phone — 4 GB unified
 
@@ -35,12 +36,12 @@ headline prices in README.md's "Larger local models" table and the integers in
 | [AMD Ryzen 7 5700X](https://www.amazon.com/AMD-Ryzen-7-5700X-16-Thread-Processor/dp/B09VCHQHZ6) | 1 | $153 | $153 | [Amazon](https://www.amazon.com/AMD-Ryzen-7-5700X-16-Thread-Processor/dp/B09VCHQHZ6) |
 | [MSI B550 Gaming WIFI6E ATX](https://www.amazon.com/MSI-B550-Gaming-WIFI6E-Motherboard/dp/B0H3XG8GBT) | 1 | $100 | $100 | [Amazon](https://www.amazon.com/MSI-B550-Gaming-WIFI6E-Motherboard/dp/B0H3XG8GBT) |
 | [Thermalright Peerless Assassin 120 SE](https://www.amazon.com/Thermalright-Peerless-SE-Aluminium-Technology/dp/B09LGY38L4) | 1 | $35 | $35 | [Amazon](https://www.amazon.com/Thermalright-Peerless-SE-Aluminium-Technology/dp/B09LGY38L4) |
-| [Timetec 32 GB (2×16 GB) DDR4-3200](https://www.amazon.com/Timetec-3200MHz-PC4-25600-Unbuffered-Computer/dp/B07QRVNB26) | 1 | $201 | $201 | [Amazon](https://www.amazon.com/Timetec-3200MHz-PC4-25600-Unbuffered-Computer/dp/B07QRVNB26) |
-| [Kingston NV3 1 TB M.2 NVMe SSD](https://www.amazon.com/Kingston-NV3-Solid-State-Drive/dp/B0DBR3DZWG) | 1 | $140 | $140 | [Amazon](https://www.amazon.com/Kingston-NV3-Solid-State-Drive/dp/B0DBR3DZWG) |
-| [RTX 3090 24 GB, used](https://www.ebay.com/sch/i.html?_nkw=rtx+3090&LH_Sold=1&LH_Complete=1) | 1 | $1,500 | $1,500 | [eBay sold median via pcprice.watch](https://www.pcprice.watch/search/RTX3090/US/GPU) |
+| [32 GB (2×16 GB) DDR4-3200, used](https://www.pcprice.watch/search/DDR4_32GB_2X16/US/RAM) | 1 | $169 | $169 | [pcprice.watch sold median](https://www.pcprice.watch/search/DDR4_32GB_2X16/US/RAM) |
+| [Crucial P310 2 TB M.2 NVMe SSD](https://www.amazon.com/Crucial-P310-2280-PCIe-Gen4/dp/B0DC8RVRBZ) | 1 | $314 | $314 | [Amazon](https://www.amazon.com/Crucial-P310-2280-PCIe-Gen4/dp/B0DC8RVRBZ) |
+| [RTX 3090 24 GB, used](https://www.pcprice.watch/search/RTX3090/US/GPU) | 1 | $1,602 | $1,602 | [pcprice.watch sold median](https://www.pcprice.watch/search/RTX3090/US/GPU) |
 | [Montech X5 ATX mid-tower](https://www.amazon.com/MONTECH-Mid-Tower-Airflow-Pre-Installed-Included/dp/B0F9B5QG9M) | 1 | $65 | $65 | [Amazon](https://www.amazon.com/MONTECH-Mid-Tower-Airflow-Pre-Installed-Included/dp/B0F9B5QG9M) |
 | [Corsair RM750e 750 W Gold](https://www.amazon.com/CORSAIR-RM750e-Modular-Low-Noise-12V-2x6/dp/B0DPR6X7JX) | 1 | $90 | $90 | [Amazon](https://www.amazon.com/CORSAIR-RM750e-Modular-Low-Noise-12V-2x6/dp/B0DPR6X7JX) |
-| **Build total** | | | **$2,284** | |
+| **Build total** | | | **$2,528** | |
 
 ## PC with RTX 5060 Ti — 16 GB VRAM + 64 GB host
 
@@ -49,12 +50,12 @@ headline prices in README.md's "Larger local models" table and the integers in
 | [AMD Ryzen 7 5700X](https://www.amazon.com/AMD-Ryzen-7-5700X-16-Thread-Processor/dp/B09VCHQHZ6) | 1 | $153 | $153 | [Amazon](https://www.amazon.com/AMD-Ryzen-7-5700X-16-Thread-Processor/dp/B09VCHQHZ6) |
 | [MSI B550 Gaming WIFI6E ATX](https://www.amazon.com/MSI-B550-Gaming-WIFI6E-Motherboard/dp/B0H3XG8GBT) | 1 | $100 | $100 | [Amazon](https://www.amazon.com/MSI-B550-Gaming-WIFI6E-Motherboard/dp/B0H3XG8GBT) |
 | [Thermalright Peerless Assassin 120 SE](https://www.amazon.com/Thermalright-Peerless-SE-Aluminium-Technology/dp/B09LGY38L4) | 1 | $35 | $35 | [Amazon](https://www.amazon.com/Thermalright-Peerless-SE-Aluminium-Technology/dp/B09LGY38L4) |
-| [NEMIX 64 GB (2×32 GB) DDR4-3200](https://www.amazon.com/NEMIX-RAM-DDR4-3200-PC4-25600-Non-ECC/dp/B0BNM1YB61) | 1 | $459 | $459 | [Amazon](https://www.amazon.com/NEMIX-RAM-DDR4-3200-PC4-25600-Non-ECC/dp/B0BNM1YB61) |
-| [Kingston NV3 1 TB M.2 NVMe SSD](https://www.amazon.com/Kingston-NV3-Solid-State-Drive/dp/B0DBR3DZWG) | 1 | $140 | $140 | [Amazon](https://www.amazon.com/Kingston-NV3-Solid-State-Drive/dp/B0DBR3DZWG) |
-| [PNY GeForce RTX 5060 Ti 16 GB](https://www.amazon.com/PNY-NVIDIA-GeForce-Graphics-128-bit/dp/B0F4Y6N6PW) | 1 | $800 | $800 | [Amazon](https://www.amazon.com/PNY-NVIDIA-GeForce-Graphics-128-bit/dp/B0F4Y6N6PW) |
+| [64 GB (2×32 GB) DDR4-3200, used](https://www.pcprice.watch/search/DDR4_64GB_2X32/US/RAM) | 1 | $385 | $385 | [pcprice.watch sold median](https://www.pcprice.watch/search/DDR4_64GB_2X32/US/RAM) |
+| [Crucial P310 2 TB M.2 NVMe SSD](https://www.amazon.com/Crucial-P310-2280-PCIe-Gen4/dp/B0DC8RVRBZ) | 1 | $314 | $314 | [Amazon](https://www.amazon.com/Crucial-P310-2280-PCIe-Gen4/dp/B0DC8RVRBZ) |
+| [RTX 5060 Ti 16 GB, used](https://www.pcprice.watch/search/RTX5060TI16GB/US/GPU) | 1 | $798 | $798 | [pcprice.watch sold median](https://www.pcprice.watch/search/RTX5060TI16GB/US/GPU) |
 | [Montech X5 ATX mid-tower](https://www.amazon.com/MONTECH-Mid-Tower-Airflow-Pre-Installed-Included/dp/B0F9B5QG9M) | 1 | $65 | $65 | [Amazon](https://www.amazon.com/MONTECH-Mid-Tower-Airflow-Pre-Installed-Included/dp/B0F9B5QG9M) |
 | [Corsair RM750e 750 W Gold](https://www.amazon.com/CORSAIR-RM750e-Modular-Low-Noise-12V-2x6/dp/B0DPR6X7JX) | 1 | $90 | $90 | [Amazon](https://www.amazon.com/CORSAIR-RM750e-Modular-Low-Noise-12V-2x6/dp/B0DPR6X7JX) |
-| **Build total** | | | **$1,842** | |
+| **Build total** | | | **$1,940** | |
 
 ## PC with RTX 3090 — 24 GB VRAM + 128 GB host
 
@@ -63,12 +64,12 @@ headline prices in README.md's "Larger local models" table and the integers in
 | [AMD Ryzen 7 5700X](https://www.amazon.com/AMD-Ryzen-7-5700X-16-Thread-Processor/dp/B09VCHQHZ6) | 1 | $153 | $153 | [Amazon](https://www.amazon.com/AMD-Ryzen-7-5700X-16-Thread-Processor/dp/B09VCHQHZ6) |
 | [MSI B550 Gaming WIFI6E ATX](https://www.amazon.com/MSI-B550-Gaming-WIFI6E-Motherboard/dp/B0H3XG8GBT) | 1 | $100 | $100 | [Amazon](https://www.amazon.com/MSI-B550-Gaming-WIFI6E-Motherboard/dp/B0H3XG8GBT) |
 | [Thermalright Peerless Assassin 120 SE](https://www.amazon.com/Thermalright-Peerless-SE-Aluminium-Technology/dp/B09LGY38L4) | 1 | $35 | $35 | [Amazon](https://www.amazon.com/Thermalright-Peerless-SE-Aluminium-Technology/dp/B09LGY38L4) |
-| [G.Skill Ripjaws V 128 GB (4×32 GB) DDR4-3600](https://www.amazon.com/G-Skill-RipJaws-PC4-28800-CL18-22-22-42-F4-3600C18Q-128GVK/dp/B08B87BM4K) | 1 | $1,250 | $1,250 | [Amazon](https://www.amazon.com/G-Skill-RipJaws-PC4-28800-CL18-22-22-42-F4-3600C18Q-128GVK/dp/B08B87BM4K) |
-| [Kingston NV3 1 TB M.2 NVMe SSD](https://www.amazon.com/Kingston-NV3-Solid-State-Drive/dp/B0DBR3DZWG) | 1 | $140 | $140 | [Amazon](https://www.amazon.com/Kingston-NV3-Solid-State-Drive/dp/B0DBR3DZWG) |
-| [RTX 3090 24 GB, used](https://www.ebay.com/sch/i.html?_nkw=rtx+3090&LH_Sold=1&LH_Complete=1) | 1 | $1,500 | $1,500 | [eBay sold median via pcprice.watch](https://www.pcprice.watch/search/RTX3090/US/GPU) |
+| [64 GB (2×32 GB) DDR4-3200, used](https://www.pcprice.watch/search/DDR4_64GB_2X32/US/RAM) | 2 | $385 | $770 | [pcprice.watch sold median](https://www.pcprice.watch/search/DDR4_64GB_2X32/US/RAM) |
+| [Crucial P310 2 TB M.2 NVMe SSD](https://www.amazon.com/Crucial-P310-2280-PCIe-Gen4/dp/B0DC8RVRBZ) | 1 | $314 | $314 | [Amazon](https://www.amazon.com/Crucial-P310-2280-PCIe-Gen4/dp/B0DC8RVRBZ) |
+| [RTX 3090 24 GB, used](https://www.pcprice.watch/search/RTX3090/US/GPU) | 1 | $1,602 | $1,602 | [pcprice.watch sold median](https://www.pcprice.watch/search/RTX3090/US/GPU) |
 | [Montech X5 ATX mid-tower](https://www.amazon.com/MONTECH-Mid-Tower-Airflow-Pre-Installed-Included/dp/B0F9B5QG9M) | 1 | $65 | $65 | [Amazon](https://www.amazon.com/MONTECH-Mid-Tower-Airflow-Pre-Installed-Included/dp/B0F9B5QG9M) |
 | [Corsair RM750e 750 W Gold](https://www.amazon.com/CORSAIR-RM750e-Modular-Low-Noise-12V-2x6/dp/B0DPR6X7JX) | 1 | $90 | $90 | [Amazon](https://www.amazon.com/CORSAIR-RM750e-Modular-Low-Noise-12V-2x6/dp/B0DPR6X7JX) |
-| **Build total** | | | **$3,333** | |
+| **Build total** | | | **$3,129** | |
 
 ## Epyc DDR4 PC — 48 GB VRAM + 256 GB host
 
@@ -76,16 +77,16 @@ headline prices in README.md's "Larger local models" table and the integers in
 | --- | ---: | ---: | ---: | --- |
 | [Noctua NH-U14S TR4-SP3](https://www.amazon.com/Noctua-NH-U14S-TR4-SP3-Premium-Grade-Cooler/dp/B074DX2SX7) | 1 | $110 | $110 | [Amazon](https://www.amazon.com/Noctua-NH-U14S-TR4-SP3-Premium-Grade-Cooler/dp/B074DX2SX7) |
 | [Thermal Grizzly Kryonaut 1 g](https://www.amazon.com/Thermal-Grizzly-Kryonaut-Grease-Paste/dp/B011F7W3LU) | 1 | $7 | $7 | [Amazon](https://www.amazon.com/Thermal-Grizzly-Kryonaut-Grease-Paste/dp/B011F7W3LU) |
-| [AMD Epyc 7742 64/128, used](https://www.ebay.com/itm/336890358790) | 1 | $699 | $699 | [eBay](https://www.ebay.com/itm/336890358790) |
+| [AMD Epyc 7443 24/48, used](https://www.ebay.com/itm/287316727881) | 1 | $199 | $199 | [eBay](https://www.ebay.com/itm/287316727881) |
 | [Gigabyte MZ32-AR0 SP3, used](https://www.ebay.com/itm/800702830509) | 1 | $516 | $516 | [eBay](https://www.ebay.com/itm/800702830509) |
 | [SK hynix 32 GB DDR4-3200 ECC RDIMM, used](https://www.ebay.com/itm/267853152867) | 8 | $217 | $1,736 | [eBay](https://www.ebay.com/itm/267853152867) |
 | [Crucial P310 1 TB M.2 NVMe](https://www.amazon.com/Crucial-P310-2280-PCIe-Gen4/dp/B0DC8VPSHV) | 4 | $190 | $760 | [Amazon](https://www.amazon.com/Crucial-P310-2280-PCIe-Gen4/dp/B0DC8VPSHV) |
 | [GLOTRENDS PA54 quad M.2 NVMe to PCIe 5.0 x16](https://www.amazon.com/GLOTRENDS-PA54-Platform-Bifurcation-Motherboard/dp/B0FCYR9CKQ) | 1 | $80 | $80 | [Amazon](https://www.amazon.com/GLOTRENDS-PA54-Platform-Bifurcation-Motherboard/dp/B0FCYR9CKQ) |
-| [RTX 3090 24 GB, used](https://www.ebay.com/sch/i.html?_nkw=rtx+3090&LH_Sold=1&LH_Complete=1) | 2 | $1,500 | $3,000 | [eBay sold median via pcprice.watch](https://www.pcprice.watch/search/RTX3090/US/GPU) |
+| [RTX 3090 24 GB, used](https://www.pcprice.watch/search/RTX3090/US/GPU) | 2 | $1,602 | $3,204 | [pcprice.watch sold median](https://www.pcprice.watch/search/RTX3090/US/GPU) |
 | [EZDIY-FAB PCIe 4.0 x16 riser, 30 cm](https://www.amazon.com/EZDIY-FAB-Soft-PCIE-1230-Straight/dp/B09NNDC3VL) | 2 | $30 | $60 | [Amazon](https://www.amazon.com/EZDIY-FAB-Soft-PCIE-1230-Straight/dp/B09NNDC3VL) |
 | [be quiet! Dark Power Pro 13 1600 W](https://www.amazon.com/quiet-Titanium-Regulation-Individually-BN501/dp/B0C6FY4JXF) | 1 | $466 | $466 | [Amazon](https://www.amazon.com/quiet-Titanium-Regulation-Individually-BN501/dp/B0C6FY4JXF) |
 | [Phanteks Enthoo Pro 2 Server Edition, SSI-EEB](https://www.amazon.com/Phanteks-PH-ES620PC_BK02-Enthoo-Pro-Server/dp/B0CBPL895B) | 1 | $180 | $180 | [Amazon](https://www.amazon.com/Phanteks-PH-ES620PC_BK02-Enthoo-Pro-Server/dp/B0CBPL895B) |
-| **Build total** | | | **$7,614** | |
+| **Build total** | | | **$7,318** | |
 
 ## Mac Studio M5 Ultra — 96 GB unified
 
@@ -171,11 +172,15 @@ headline prices in README.md's "Larger local models" table and the integers in
 
 ## Notes
 
-- The 64 GB PC uses a 2×32 GB kit: no 2×24 GB DDR4 kit is currently stocked. The 128 GB
-  AM4 PC uses 4×32 GB. The Epyc board has eight DDR4 channels, so its 256 GB comes from
-  eight matched 32 GB ECC RDIMM server pulls; 2×64 GB DDR4 UDIMM kits do not exist at
-  retail. Its price is the median of five active eBay.com Buy It Now 8×32 GB DDR4-3200
-  ECC RDIMM kit prices checked 2026-11-30: [$349](https://www.ebay.com/itm/356471209344),
+- Every DDR4 UDIMM kit in a Ryzen PC is a 2-stick kit, priced at pcprice.watch's median
+  sold price for that kit size (checked 2026-12-03: $169 for 32 GB 2×16 from 5,723 sales,
+  $385 for 64 GB 2×32 from 1,193 sales). The tracker's category spans every brand and
+  speed, so the kit is bought to the category rather than to a specific SKU. The 128 GB
+  AM4 PC takes two matched 2×32 GB kits; 2×64 GB DDR4 UDIMM kits do not exist at retail.
+  The Epyc board has eight DDR4 channels, so its 256 GB comes from eight matched 32 GB
+  ECC RDIMM server pulls, which pcprice.watch does not track. Its price is the median of
+  five active eBay.com Buy It Now 8×32 GB DDR4-3200 ECC
+  RDIMM kit prices checked 2026-11-30: [$349](https://www.ebay.com/itm/356471209344),
   [~$1,463 (AU$2,200.29)](https://www.ebay.com/itm/227638552762),
   [$1,733.60](https://www.ebay.com/itm/315130099016),
   [$2,239.91](https://www.ebay.com/itm/225310093875) and
@@ -186,9 +191,13 @@ headline prices in README.md's "Larger local models" table and the integers in
   build uses a TR4/SP3 tower cooler instead.
 - A DGX Spark cluster uses one QSFP112 cable per Spark. The 8-node build instead uses
   four QSFP-DD breakout cables, each carrying two Sparks to one switch port.
-- The RTX 3090 line is the trailing-30-day median of sold eBay.com
-  listings, from pcprice.watch's 566-sale tape (2026-11-30: $1,523). The median was cross-checked
-  against a clean-sale comp source so that parts-only, heatsink-only and "read
-  description" listings do not set the price.
+- GPUs are the median sold eBay.com price on pcprice.watch, the headline figure of the
+  linked page: RTX 3090 $1,602 from 829 sales in the trailing 90 days, RTX 5060 Ti 16 GB
+  $798 from 139 sales (2026-12-03). Cross-checked against an independent eBay listing
+  index of 2026-12-02, whose used *ask* medians are $1,675 and $770: the 3090 sold median
+  sits under the asking median as it should, and the 5060 Ti 16 GB card has too few
+  sales (and too few comparable listings, n=13) for its figure to be more than an
+  estimate. pcprice.watch's query already drops fan, laptop, bracket and motherboard
+  listings, so parts-only, heatsink and "read description" sales do not set the price.
 - The clusters, Bosgame mini PCs and Macs are sold as complete systems; their BOM has
   one line, not an invented breakdown of the SoC, RAM and SSD.
