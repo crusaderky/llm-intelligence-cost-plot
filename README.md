@@ -104,7 +104,69 @@ absent as they have no sticker price to compare with.
 
 <a href="https://raw.githubusercontent.com/crusaderky/llm-intelligence-cost-plot/main/plots/price_delta.svg"><img src="plots/price_delta.png" alt="Intelligence vs. Δ from AA's Price per Task"></a>
 
-## All the differences between AA's plot and mine
+## Running locally
+
+Up to a certain point, one can argue that the cost of hardware is zero. Qwen3.8-Flash
+needs, as a minimum, 16 GB VRAM and 64 GB host RAM to run locally, which doubles as a
+very desirable general purpose/gaming PC costing ~$1,900 with used GPU and memory; less
+when the whole machine is bought used.
+
+However, not including the cost of hardware stops being defensible once you upgrade
+beyond 64 GB RAM, as almost nobody needs that much RAM if not for AI. Once you factor in
+the initial expense for hardware, datacenter offering becomes much cheaper overall no
+matter how aggressively you squeeze tokens out of your rig.
+
+In the following table we have all recent models that _can_ be run locally, although
+their up-front hardware cost grows very rapidly. See component-level breakdown in
+[Hardware_BOM](Hardware_BOM.md).
+
+| RAM | Hardware | Price | Models |
+| --- | --- | --- | --- |
+| 4 GB unified | [Entry-level mobile phone](Hardware_BOM.md#mobile-phone--4-gb-unified) | $140 | LFM3-1.7B |
+| 12 GB unified | [Google Pixel 9](Hardware_BOM.md#mobile-phone--12-gb-unified) | $400 | MiniCPM5-15B-A2.5B |
+| 16 GB unified | [Ryzen AI 300/400 laptop (Strix/Gorgon Point)](Hardware_BOM.md#ryzen-ai-300400-laptop-strixgorgon-point--16-gb-unified) | $700 | Inkling 2 Mini (SQ-10 on [Strata](https://github.com/Niko1221/Strata)) |
+| 32 GB unified | [Ryzen AI 300/400 laptop (Strix/Gorgon Point)](Hardware_BOM.md#ryzen-ai-300400-laptop-strixgorgon-point--32-gb-unified) | $1,170 | Inkling 2 Mini (SQ-15 on [Strata](https://github.com/Niko1221/Strata)) |
+| 24 GB VRAM + 32 GB host | [PC with RTX 3090](Hardware_BOM.md#pc-with-rtx-3090--24-gb-vram--32-gb-host) | $2,528 (used) | Qwen-3.8-27B (IQ4) |
+| 16 GB VRAM + 64 GB host | [PC with RTX 5060 Ti](Hardware_BOM.md#pc-with-rtx-5060-ti--16-gb-vram--64-gb-host) | $1,940 (used) | Qwen3.8-Flash (Q3 on [Strata](https://github.com/Niko1221/Strata)) |
+| 24 GB VRAM + 128 GB host | [PC with RTX 3090](Hardware_BOM.md#pc-with-rtx-3090--24-gb-vram--128-gb-host) | $3,129 (used) | DeepSeek V4.1 Flash (IQ1 on [Project Maya](https://github.com/mw00/project-maya) / [Xolotl](https://github.com/Indras-Mirror/Xolotl))<br>Any model from the 128 GB unified row below |
+| 48 GB VRAM + 256 GB host | [Epyc DDR4 PC with 2x RTX 3090](Hardware_BOM.md#epyc-ddr4-pc--48-gb-vram--256-gb-host) | $7,318 (used) | Step 5 (Q3)<br>DeepSeek V4.1 Flash (Q2 on [Project Maya](https://github.com/mw00/project-maya) / [Xolotl](https://github.com/Indras-Mirror/Xolotl))<br>Ling 3.1 Flash 1019 (IQ3)<br>MiniMax M3.1 Flash (Q3)|
+| 96 GB unified | [Mac Studio M5 Ultra 96 GB](Hardware_BOM.md#mac-studio-m5-ultra--96-gb-unified) | $5,499 | Qwen3.8-Flash (Q4 on [DwarfStar](https://dwarfstar.sh/)) |
+| 128 GB unified | [Strix Halo](Hardware_BOM.md#strix-halo--128-gb-unified)<br>[Mac Studio M5 Max 128 GB](Hardware_BOM.md#mac-studio-m5-max--128-gb-unified)<br>[DGX/RTX Spark mini PC](Hardware_BOM.md#dgx-spark--128-gb-unified)<br>[MacBook Pro M5 Max 128 GB](Hardware_BOM.md#macbook-pro-m5-max--128-gb-unified) | $3,099<br>$5,399<br>$5,999<br>$6,999 | GLM-5.3-Flash (IQ3)<br>MiMo-v2.6-Flash (3.0bpw)<br>Qwen3.8-Flash (Q4 on llama.cpp / [Halogen](https://github.com/peonist-ai/halogen-flash-server) / [Gufo](https://github.com/gufo-org/gufo/) / [DwarfStar](https://dwarfstar.sh/))<br>Hy4-flash (Q3) |
+| 192 GB unified | [Gorgon Halo](Hardware_BOM.md#gorgon-halo--192-gb-unified) | $6,199 | DeepSeek V4.1 Flash (IQ2)<br>Ernie-5.5-flash-preview (IQ3)<br>MiniMax M3.1 Flash (IQ3) |
+| 256 GB unified | [Mac Studio M5 Ultra 256 GB](Hardware_BOM.md#mac-studio-m5-ultra--256-gb-unified)<br>[2x DGX Spark](Hardware_BOM.md#2-dgx-spark--256-gb-unified) | $10,799<br>$12,214 | Same as 256 GB Epyc build above |
+| 384 GB unified | [3x DGX Spark](Hardware_BOM.md#3-dgx-spark--384-gb-unified) | $18,321 | Hy4 (IQ3)<br>GLM-5.3/5.4 (IQ4)<br>MiMo-v2.6-Pro (3.0 bpw)<br>Mistral Large 4 (Q2)<br>DeepSeek V4.1 Flash (MXFP4) |
+| 512 GB unified | [4x DGX Spark](Hardware_BOM.md#4-dgx-spark--512-gb-unified) | $24,428 | Amazon Ergo (3.3bpw)<br>Step 5 (NVFP4)<br>Hy4 (Q4)<br>GLM-5.3/5.4 (NVFP4) |
+| 1 TB unified | [8x DGX Spark + QSFP-DD switch](Hardware_BOM.md#8-dgx-spark--qsfp-dd-switch--1-tb-unified) | $49,647 | Kimi K3.1 Pro (Q2) |
+
+In this plot, the X axis is the upfront expense. Running electricity prices are
+negligible in comparison.
+
+<a href="https://raw.githubusercontent.com/crusaderky/llm-intelligence-cost-plot/main/plots/local_hardware.svg"><img src="plots/local_hardware.png" alt="Intelligence vs. Hardware Price (Larger Local Models)"></a>
+
+## Conclusion
+
+There is an immense difference in cost between the state-of-the-art models from
+Anthropic and OpenAI and the much cheaper Chinese models: the former are [too expensive
+even for large
+corporations](https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-cost-crisis-hits-tech-giants-as-employee-tokenmaxxing-backfires-agentic-ai-eats-up-to-1000x-more-tokens-than-standard-ai-sparks-corporate-pullback-at-microsoft-meta-and-amazon),
+while the latter can be as cheap as a mobile phone subscription.
+
+How much extra intelligence emptying the wallet purchases obeys the law of diminishing
+returns: while a top-tier engineer or scientist is probably going to be able to
+appreciate how much better Claude Fable 5.2 at max effort (intelligence score 65,
+$43.51/task) is compared to GPT-6.2 Sol at xhigh effort (intelligence 56, $0.88/task —
+50x cheaper), most people will have a hard time doing so. Going further down, Hy4-flash
+(intelligence 24, $0.047/task — _over 900 times cheaper than Fable_) is visibly less
+capable when you give it very sophisticated tasks, like one-shotting a whole coding
+project on its own, but it remains _enough_ for 90% of what people actually need. Even
+the highly specialized engineers and scientists mentioned above don't actually need the
+extra intelligence for a lot of what they do. Finally, an enthusiast gamer can run
+Qwen3.8-Flash (intelligence 28) on a computer they already own, for the cost of
+electricity ($0.046/task). MiniCPM5-15B-A2.5B (intelligence 11) needs only a $400
+Pixel 9 for local weights and costs about $0.012/task in electricity on the measurement
+rig.
+
+## APPENDIX 1: All the differences between AA's plots and mine
 
 - Changed x scale from logarithmic to linear, because people's money is not logarithmic
 - Replaced AA's cost-per-task (measured by AA using the developers' first-party infra
@@ -134,7 +196,7 @@ absent as they have no sticker price to compare with.
   open weights; its 640k input tokens/task are the median of the AA-published mixes
   of the three comparators on its model card.
 
-## Cost calculation for datacenter models
+## APPENDIX 2: Cost calculation for datacenter models
 
 The **price per task** is AA's own benchmark task, priced at what OpenRouter's
 customers actually pay for the same tokens. Two steps: work out what the task
@@ -174,7 +236,7 @@ OpenRouter for the tokens that AA's task actually consumes.**.
 
 A model OR carries no price history for keeps AA's own cost per task.
 
-## Cost calculation for local models
+## APPENDIX 3: Cost calculation for local models
 
 Price per task for models marked with the lightning-bolt symbol (⚡) was crudely
 calculated as follows:
@@ -195,69 +257,3 @@ calculated as follows:
 Note that there isn't a material difference in electricity costs between different
 hardware platforms: a Strix Halo draws less power than an RTX 3090, but it's slower so
 it needs to run longer to complete the same tasks.
-
-## Larger local models
-
-Not including the cost of hardware stops being defensible once you upgrade beyond 64 GB
-RAM, as almost nobody needs that much RAM if not for AI.
-
-Qwen3.8-Flash and Hy4-flash need, as a minimum, 16 GB VRAM and 64 GB host RAM to run
-locally, which doubles as a very desirable general purpose/gaming PC costing ~$1,900 with
-a used GPU and memory, and less still when the whole machine is bought used. The next
-upgrade is DeepSeek V4.1 Flash,
-which requires much more generous VRAM and host RAM sizes which don't enable anything
-other than large AI models. While it still appears on the price/task plots as
-electricity only, one needs to keep in mind that the hardware can't be possibly treated
-as free; once it's factored in the datacenter offering becomes much cheaper overall.
-
-The following models _can_ be run locally, but their up-front hardware cost grows very
-rapidly. See component-level breakdown in [Hardware_BOM](Hardware_BOM.md).
-
-| RAM | Hardware | Price | Models |
-| --- | --- | --- | --- |
-| 4 GB unified | [Entry-level mobile phone](Hardware_BOM.md#mobile-phone--4-gb-unified) | $140 | LFM3-1.7B (Q6) |
-| 12 GB unified | [Google Pixel 9](Hardware_BOM.md#mobile-phone--12-gb-unified) | $400 | MiniCPM5-15B-A2.5B (4-bit) |
-| 16 GB unified | [Ryzen AI 300/400 laptop (Strix/Gorgon Point)](Hardware_BOM.md#ryzen-ai-300400-laptop-strixgorgon-point--16-gb-unified) | $700 | Inkling 2 Mini (SQ-10 on [Strata](https://github.com/Niko1221/Strata)) |
-| 32 GB unified | [Ryzen AI 300/400 laptop (Strix/Gorgon Point)](Hardware_BOM.md#ryzen-ai-300400-laptop-strixgorgon-point--32-gb-unified) | $1,170 | Inkling 2 Mini (SQ-15 on [Strata](https://github.com/Niko1221/Strata)) |
-| 24 GB VRAM + 32 GB host | [PC with RTX 3090](Hardware_BOM.md#pc-with-rtx-3090--24-gb-vram--32-gb-host) | $2,528 (used) | Qwen-3.8-27B (IQ4) |
-| 16 GB VRAM + 64 GB host | [PC with RTX 5060 Ti](Hardware_BOM.md#pc-with-rtx-5060-ti--16-gb-vram--64-gb-host) | $1,940 (used) | Qwen3.8-Flash (Q3 on [Strata](https://github.com/Niko1221/Strata)) |
-| 24 GB VRAM + 128 GB host | [PC with RTX 3090](Hardware_BOM.md#pc-with-rtx-3090--24-gb-vram--128-gb-host) | $3,129 (used) | DeepSeek V4.1 Flash (IQ1 on [Project Maya](https://github.com/mw00/project-maya) / [Xolotl](https://github.com/Indras-Mirror/Xolotl))<br>Any model from the 128 GB unified row below |
-| 48 GB VRAM + 256 GB host | [Epyc DDR4 PC with 2x RTX 3090](Hardware_BOM.md#epyc-ddr4-pc--48-gb-vram--256-gb-host) | $7,318 (used) | Step 5 (Q3)<br>DeepSeek V4.1 Flash (Q2 on [Project Maya](https://github.com/mw00/project-maya) / [Xolotl](https://github.com/Indras-Mirror/Xolotl))<br>Ling 3.1 Flash 1019 (IQ3)<br>MiniMax M3.1 Flash (Q3)|
-| 96 GB unified | [Mac Studio M5 Ultra 96 GB](Hardware_BOM.md#mac-studio-m5-ultra--96-gb-unified) | $5,499 | Qwen3.8-Flash (Q4 on [DwarfStar](https://dwarfstar.sh/)) |
-| 128 GB unified | [Strix Halo](Hardware_BOM.md#strix-halo--128-gb-unified)<br>[Mac Studio M5 Max 128 GB](Hardware_BOM.md#mac-studio-m5-max--128-gb-unified)<br>[DGX/RTX Spark mini PC](Hardware_BOM.md#dgx-spark--128-gb-unified)<br>[MacBook Pro M5 Max 128 GB](Hardware_BOM.md#macbook-pro-m5-max--128-gb-unified) | $3,099<br>$5,399<br>$5,999<br>$6,999 | GLM-5.3-Flash (IQ3)<br>MiMo-v2.6-Flash (3.0bpw)<br>Qwen3.8-Flash (Q4 on llama.cpp / [Halogen](https://github.com/peonist-ai/halogen-flash-server) / [Gufo](https://github.com/gufo-org/gufo/) / [DwarfStar](https://dwarfstar.sh/))<br>Hy4-flash (Q3) |
-| 192 GB unified | [Gorgon Halo](Hardware_BOM.md#gorgon-halo--192-gb-unified) | $6,199 | DeepSeek V4.1 Flash (IQ2)<br>Ernie-5.5-flash-preview (IQ3)<br>MiniMax M3.1 Flash (IQ3) |
-| 256 GB unified | [Mac Studio M5 Ultra 256 GB](Hardware_BOM.md#mac-studio-m5-ultra--256-gb-unified)<br>[2x DGX Spark](Hardware_BOM.md#2-dgx-spark--256-gb-unified) | $10,799<br>$12,214 | Same as 256 GB Epyc build above |
-| 384 GB unified | [3x DGX Spark](Hardware_BOM.md#3-dgx-spark--384-gb-unified) | $18,321 | Hy4 (IQ3)<br>GLM-5.3/5.4 (IQ4)<br>MiMo-v2.6-Pro (3.0 bpw)<br>Mistral Large 4 (Q2)<br>DeepSeek V4.1 Flash (MXFP4) |
-| 512 GB unified | [4x DGX Spark](Hardware_BOM.md#4-dgx-spark--512-gb-unified) | $24,428 | Amazon Ergo (3.3bpw)<br>Step 5 (NVFP4)<br>Hy4 (Q4)<br>GLM-5.3/5.4 (NVFP4) |
-| 1 TB unified | [8x DGX Spark + QSFP-DD switch](Hardware_BOM.md#8-dgx-spark--qsfp-dd-switch--1-tb-unified) | $49,647 | Kimi K3.1 Pro (Q2) |
-
-The same models on a hardware-cost axis at the highest available quantization that
-doesn't incur in major degradation. Models benchmarked at several thinking efforts need
-the same rig whatever the effort, so each of them is plotted once, at its highest effort,
-with the effort tag dropped from its label. Running electricity prices are negligible in
-comparison.
-
-<a href="https://raw.githubusercontent.com/crusaderky/llm-intelligence-cost-plot/main/plots/local_hardware.svg"><img src="plots/local_hardware.png" alt="Intelligence vs. Hardware Price (Larger Local Models)"></a>
-
-## Conclusion
-
-There is an immense difference in cost between the state-of-the-art models from
-Anthropic and OpenAI and the much cheaper Chinese models: the former are [too expensive
-even for large
-corporations](https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-cost-crisis-hits-tech-giants-as-employee-tokenmaxxing-backfires-agentic-ai-eats-up-to-1000x-more-tokens-than-standard-ai-sparks-corporate-pullback-at-microsoft-meta-and-amazon),
-while the latter can be as cheap as a mobile phone subscription.
-
-How much extra intelligence emptying the wallet purchases obeys the law of diminishing
-returns: while a top-tier engineer or scientist is probably going to be able to
-appreciate how much better Claude Fable 5.2 at max effort (intelligence score 65,
-$43.51/task) is compared to GPT-6.2 Sol at xhigh effort (intelligence 56, $0.88/task —
-50x cheaper), most people will have a hard time doing so. Going further down, Hy4-flash
-(intelligence 24, $0.047/task — _over 900 times cheaper than Fable_) is visibly less
-capable when you give it very sophisticated tasks, like one-shotting a whole coding
-project on its own, but it remains _enough_ for 90% of what people actually need. Even
-the highly specialized engineers and scientists mentioned above don't actually need the
-extra intelligence for a lot of what they do. Finally, an enthusiast gamer can run
-Qwen3.8-Flash (intelligence 28) on a computer they already own, for the cost of
-electricity ($0.046/task). MiniCPM5-15B-A2.5B (intelligence 11) needs only a $400
-Pixel 9 for local weights and costs about $0.012/task in electricity on the measurement
-rig.
