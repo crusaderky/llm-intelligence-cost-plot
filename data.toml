@@ -611,6 +611,29 @@ or_eff_output_price = 0.4875
 hardware_bom = "GORGON_HALO"
 
 [[models]]
+# Not on AA. Intelligence from MiniMax's M4 benchmark table: mean of each model's
+# 0-100 benchmarks (excluding Code Arena, DesignArena, Agent Arena and YC-Bench),
+# then OLS of AA index on that mean for all seven models AA scores; Gemini 4 Neon
+# enters at xhigh. M4 mean 52.1577; fit 1.34268 * mean - 20.5725.
+kind = "model"
+publisher = "MiniMax"
+name = "MiniMax-M4"
+intelligence = 49.4587357042647
+provider_type = "datacenter"
+aa_page_slug = ""
+aa_record_name = ""
+aa_derived = true
+# Same tokens/task as MiniMax-M3.1-Flash, billed at M4's own list prices.
+aa_cost_per_task = [0.603064442247294, 0.42897045185776655, 0.9864371338374968]
+aa_sticker_price = [0.8, 3.1, 0.05]
+or_slug = "minimax/minimax-m4-20261203"
+or_eff_input_price = 0.06136
+or_eff_output_price = 3.1
+hardware_bom = "DGX_SPARK*8+QSFP_DD_SWITCH+QSFP_DD_BREAKOUT_CABLE*4"  # same rig as Kimi K3.1 Pro
+available_local = false  # weights not released yet
+estimated = true
+
+[[models]]
 kind = "model"
 publisher = "OpenAI"
 name = "GPT-6 Luna (low)"

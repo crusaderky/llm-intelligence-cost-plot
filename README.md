@@ -125,7 +125,7 @@ their up-front hardware cost grows very rapidly. See component-level breakdown i
 | 4 GB unified | [Entry-level mobile phone](Hardware_BOM.md#mobile-phone--4-gb-unified) | $140 | LFM3-1.7B |
 | 12 GB unified | [Google Pixel 9](Hardware_BOM.md#mobile-phone--12-gb-unified) | $400 | MiniCPM5-15B-A2.5B |
 | 16 GB unified | [Ryzen AI 300/400 laptop (Strix/Gorgon Point)](Hardware_BOM.md#ryzen-ai-300400-laptop-strixgorgon-point--16-gb-unified) | $700 | Inkling 2 Mini (SQ-10 on [Strata](https://github.com/Niko1221/Strata)) |
-| 32 GB unified | [Ryzen AI 300/400 laptop (Strix/Gorgon Point)](Hardware_BOM.md#ryzen-ai-300400-laptop-strixgorgon-point--32-gb-unified) | $1,170 | Inkling 2 Mini (SQ-15 on [Strata](https://github.com/Niko1221/Strata)) |
+| 32 GB unified | [Ryzen AI 300/400 laptop (Strix/Gorgon Point)](Hardware_BOM.md#ryzen-ai-300400-laptop-strixgorgon-point--32-gb-unified) | $1,170 | Qwen3.8-Flash (IQ4_XS)<br>Inkling 2 Mini (SQ-15 on [Strata](https://github.com/Niko1221/Strata)) |
 | 24 GB VRAM + 32 GB host | [PC with RTX 3090](Hardware_BOM.md#pc-with-rtx-3090--24-gb-vram--32-gb-host) | $2,528 (used) | Qwen-3.8-27B (IQ4) |
 | 16 GB VRAM + 64 GB host | [PC with RTX 5060 Ti](Hardware_BOM.md#pc-with-rtx-5060-ti--16-gb-vram--64-gb-host) | $1,940 (used) | Qwen3.8-Flash (Q3 on [Strata](https://github.com/Niko1221/Strata)) |
 | 24 GB VRAM + 128 GB host | [PC with RTX 3090](Hardware_BOM.md#pc-with-rtx-3090--24-gb-vram--128-gb-host) | $3,129 (used) | DeepSeek V4.1 Flash (IQ1 on [Project Maya](https://github.com/mw00/project-maya) / [Xolotl](https://github.com/Indras-Mirror/Xolotl))<br>Any model from the 128 GB unified row below |
@@ -136,7 +136,7 @@ their up-front hardware cost grows very rapidly. See component-level breakdown i
 | 256 GB unified | [Mac Studio M5 Ultra 256 GB](Hardware_BOM.md#mac-studio-m5-ultra--256-gb-unified)<br>[2x DGX Spark](Hardware_BOM.md#2-dgx-spark--256-gb-unified) | $10,799<br>$12,214 | Same as 256 GB Epyc build above |
 | 384 GB unified | [3x DGX Spark](Hardware_BOM.md#3-dgx-spark--384-gb-unified) | $18,321 | Hy4 (IQ3)<br>GLM-5.3/5.4 (IQ4)<br>MiMo-v2.6-Pro (3.0 bpw)<br>Mistral Large 4 (Q2)<br>DeepSeek V4.1 Flash (MXFP4) |
 | 512 GB unified | [4x DGX Spark](Hardware_BOM.md#4-dgx-spark--512-gb-unified) | $24,428 | Amazon Ergo (3.3bpw)<br>Step 5 (NVFP4)<br>Hy4 (Q4)<br>GLM-5.3/5.4 (NVFP4) |
-| 1 TB unified | [8x DGX Spark + QSFP-DD switch](Hardware_BOM.md#8-dgx-spark--qsfp-dd-switch--1-tb-unified) | $49,647 | Kimi K3.1 Pro (Q2) |
+| 1 TB unified | [8x DGX Spark + QSFP-DD switch](Hardware_BOM.md#8-dgx-spark--qsfp-dd-switch--1-tb-unified) | $49,647 | MiniMax-M4 (3.0 bpw)<br>Kimi K3.1 Pro (3.0 bpw) |
 
 In this plot, the X axis is the upfront expense. Running electricity prices are
 negligible in comparison.
@@ -184,6 +184,9 @@ rig.
 - Extrapolated intelligence for Gemini 3.5 Flash using benchmarks of Gemini 3.5
   Flash-Lite and Gemini 3.8 Flash; arbitrarily assumed same tok/task as Gemini 3.8
   Flash.
+- Extrapolated MiniMax-M4's intelligence from [MiniMax's M4 benchmark
+  table](https://www.minimax.io/blog/m4). Tokens/task are arbitrarily set to the same as
+  MiniMax M3.1 Flash's.
 - MiniCPM5-15B-A2.5B is scored by AA, but AA publishes no cost split for these free
   open weights; its 640k input tokens/task are the median of the AA-published mixes
   of the three comparators on its model card.
