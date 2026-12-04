@@ -1,6 +1,6 @@
 # LLMs: Intelligence vs. cost
 
-**Last updated:** 2026-12-03
+**Last updated:** 2026-12-04
 
 [ArtificialAnalysis](https://artificialanalysis.ai) is a website that benchmarks the
 intelligence of various LLM models. They publish a headline _Intelligence Index_, which
@@ -177,11 +177,6 @@ rig.
 - Extrapolated GLM-5.3-Flash at high reasoning effort, by crossing AA scores at max
   effort with [Z.ai's coding scores](https://z.ai/blog/glm-5.3-flash) at different
   effort levels
-- Extrapolated GLM-5.4's intelligence to 47 from its KingBench 4 score
-  (55.3%), by regressing the AA index of the other models on the [KingBench 4
-  leaderboard](https://mypriors.com/benchmarks/kingbench-4) on their scores.
-  Tokens per task, sticker prices and hardware are GLM-5.3's; weights are not
-  available yet, so its rig is struck through.
 - Extrapolated Ternary-Bonsai-2.5's intelligence as ~92% of Qwen3.8-27B's, as reported
   for Ternary-Bonsai-2 by [ByteShape](https://byteshape.com/blogs/Qwen3.8-27B/)
 - Extrapolated heavily quantized DeepSeek that fits on a 128GB PC from [Unsloth
@@ -189,9 +184,6 @@ rig.
 - Extrapolated intelligence for Gemini 3.5 Flash using benchmarks of Gemini 3.5
   Flash-Lite and Gemini 3.8 Flash; arbitrarily assumed same tok/task as Gemini 3.8
   Flash.
-- Extrapolated intelligence for Qwen3.6-35B-A3B by comparing its available
-  individual benchmarks with those of GPT-6 Luna (low), GPT-6 Luna (medium), Muse
-  Glimmer and Granite 4.2 3B.
 - MiniCPM5-15B-A2.5B is scored by AA, but AA publishes no cost split for these free
   open weights; its 640k input tokens/task are the median of the AA-published mixes
   of the three comparators on its model card.

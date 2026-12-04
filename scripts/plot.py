@@ -303,12 +303,6 @@ CANDIDATES = [
 # order is not a human reading of the plot, and a label parked in a spot nobody
 # else wants is better than one whose leader threads a cluster.
 LABEL_PINS: dict[tuple[str, str], tuple[float, float, str, str]] = {
-    # Bottom-left pile. GPT-6 Luna (low) claims the slot right of its dot first,
-    # and with that taken the automatic search drops Qwen's name two intelligence
-    # units below its own dot, into the row above LFM3-1.7B's label -- out of
-    # reach of the dot it belongs to. Pinning Qwen there shoves Luna's label a
-    # little right instead, which its leader line covers.
-    ("low_cost", "Qwen3.6-35B-A3B"): (10, 0, "left", "center"),
     # $1.21, index 35.8, in the left-edge pile: its automatic slot is four
     # intelligence units above the dot, its leader threading the Muse/Haiku
     # labels. North-east puts it in the free row directly over Claude Opus 5.5
