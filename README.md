@@ -1,6 +1,6 @@
 # LLMs: Intelligence vs. cost
 
-**Last updated:** 2026-12-04
+**Last updated:** 2026-12-05
 
 [ArtificialAnalysis](https://artificialanalysis.ai) is a website that benchmarks the
 intelligence of various LLM models. They publish a headline _Intelligence Index_, which
@@ -154,15 +154,15 @@ while the latter can be as cheap as a mobile phone subscription.
 How much extra intelligence emptying the wallet purchases obeys the law of diminishing
 returns: while a top-tier engineer or scientist is probably going to be able to
 appreciate how much better Claude Fable 5.2 at max effort (intelligence score 65,
-$43.51/task) is compared to GPT-6.2 Sol at xhigh effort (intelligence 56, $0.88/task —
-50x cheaper), most people will have a hard time doing so. Going further down, Hy4-flash
-(intelligence 24, $0.047/task — _over 900 times cheaper than Fable_) is visibly less
+$44.48/task) is compared to GPT-6.2 Sol at xhigh effort (intelligence 56, $0.83/task —
+53x cheaper), most people will have a hard time doing so. Going further down, Hy4-flash
+(intelligence 24, $0.048/task — _over 900 times cheaper than Fable_) is visibly less
 capable when you give it very sophisticated tasks, like one-shotting a whole coding
 project on its own, but it remains _enough_ for 90% of what people actually need. Even
 the highly specialized engineers and scientists mentioned above don't actually need the
 extra intelligence for a lot of what they do. Finally, an enthusiast gamer can run
 Qwen3.8-Flash (intelligence 28) on a computer they already own, for the cost of
-electricity ($0.046/task). MiniCPM5-15B-A2.5B (intelligence 11) needs only a $400
+electricity ($0.054/task). MiniCPM5-15B-A2.5B (intelligence 11) needs only a $400
 Pixel 9 for local weights and costs about $0.012/task in electricity on the measurement
 rig.
 
@@ -184,9 +184,6 @@ rig.
 - Extrapolated intelligence for Gemini 3.5 Flash using benchmarks of Gemini 3.5
   Flash-Lite and Gemini 3.8 Flash; arbitrarily assumed same tok/task as Gemini 3.8
   Flash.
-- Extrapolated MiniMax-M4's intelligence from [MiniMax's M4 benchmark
-  table](https://www.minimax.io/blog/m4). Tokens/task are arbitrarily set to the same as
-  MiniMax M3.1 Flash's.
 - MiniCPM5-15B-A2.5B is scored by AA, but AA publishes no cost split for these free
   open weights; its 640k input tokens/task are the median of the AA-published mixes
   of the three comparators on its model card.
