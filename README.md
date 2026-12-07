@@ -1,6 +1,6 @@
 # LLMs: Intelligence vs. cost
 
-**Last updated:** 2026-12-05
+**Last updated:** 2026-12-07
 
 [ArtificialAnalysis](https://artificialanalysis.ai) is a website that benchmarks the
 intelligence of various LLM models. They publish a headline _Intelligence Index_, which
@@ -129,12 +129,12 @@ their up-front hardware cost grows very rapidly. See component-level breakdown i
 | 24 GB VRAM + 32 GB host | [PC with RTX 3090](Hardware_BOM.md#pc-with-rtx-3090--24-gb-vram--32-gb-host) | $2,528 (used) | Qwen-3.8-27B (IQ4) |
 | 16 GB VRAM + 64 GB host | [PC with RTX 5060 Ti](Hardware_BOM.md#pc-with-rtx-5060-ti--16-gb-vram--64-gb-host) | $1,940 (used) | Qwen3.8-Flash (Q3 on [Strata](https://github.com/Niko1221/Strata)) |
 | 24 GB VRAM + 128 GB host | [PC with RTX 3090](Hardware_BOM.md#pc-with-rtx-3090--24-gb-vram--128-gb-host) | $3,129 (used) | DeepSeek V4.1 Flash (IQ1 on [Project Maya](https://github.com/mw00/project-maya) / [Xolotl](https://github.com/Indras-Mirror/Xolotl))<br>Any model from the 128 GB unified row below |
-| 48 GB VRAM + 256 GB host | [Epyc DDR4 PC with 2x RTX 3090](Hardware_BOM.md#epyc-ddr4-pc--48-gb-vram--256-gb-host) | $7,318 (used) | Step 5 (Q3)<br>DeepSeek V4.1 Flash (Q2 on [Project Maya](https://github.com/mw00/project-maya) / [Xolotl](https://github.com/Indras-Mirror/Xolotl))<br>Ling 3.1 Flash 1019 (IQ3)<br>MiniMax M3.1 Flash (Q3)|
+| 48 GB VRAM + 256 GB host | [Epyc DDR4 PC with 2x RTX 3090](Hardware_BOM.md#epyc-ddr4-pc--48-gb-vram--256-gb-host) | $7,318 (used) | Step 5 (Q3)<br>DeepSeek V4.1 Flash (Q2 on [Project Maya](https://github.com/mw00/project-maya) / [Xolotl](https://github.com/Indras-Mirror/Xolotl))<br>Ling 3.2 Flash (IQ3)<br>MiniMax M3.1 Flash (Q3)|
 | 96 GB unified | [Mac Studio M5 Ultra 96 GB](Hardware_BOM.md#mac-studio-m5-ultra--96-gb-unified) | $5,499 | Qwen3.8-Flash (Q4 on [DwarfStar](https://dwarfstar.sh/)) |
 | 128 GB unified | [Strix Halo](Hardware_BOM.md#strix-halo--128-gb-unified)<br>[Mac Studio M5 Max 128 GB](Hardware_BOM.md#mac-studio-m5-max--128-gb-unified)<br>[DGX/RTX Spark mini PC](Hardware_BOM.md#dgx-spark--128-gb-unified)<br>[MacBook Pro M5 Max 128 GB](Hardware_BOM.md#macbook-pro-m5-max--128-gb-unified) | $3,099<br>$5,399<br>$5,999<br>$6,999 | GLM-5.3-Flash (IQ3)<br>MiMo-v2.6-Flash (3.0bpw)<br>Qwen3.8-Flash (Q4 on llama.cpp / [Halogen](https://github.com/peonist-ai/halogen-flash-server) / [Gufo](https://github.com/gufo-org/gufo/) / [DwarfStar](https://dwarfstar.sh/))<br>Hy4-flash (Q3) |
 | 192 GB unified | [Gorgon Halo](Hardware_BOM.md#gorgon-halo--192-gb-unified) | $6,199 | DeepSeek V4.1 Flash (IQ2)<br>Ernie-5.5-flash-preview (IQ3)<br>MiniMax M3.1 Flash (IQ3) |
 | 256 GB unified | [Mac Studio M5 Ultra 256 GB](Hardware_BOM.md#mac-studio-m5-ultra--256-gb-unified)<br>[2x DGX Spark](Hardware_BOM.md#2-dgx-spark--256-gb-unified) | $10,799<br>$12,214 | Same as 256 GB Epyc build above |
-| 384 GB unified | [3x DGX Spark](Hardware_BOM.md#3-dgx-spark--384-gb-unified) | $18,321 | Hy4 (IQ3)<br>GLM-5.3/5.4 (IQ4)<br>MiMo-v2.6-Pro (3.0 bpw)<br>Mistral Large 4 (Q2)<br>DeepSeek V4.1 Flash (MXFP4) |
+| 384 GB unified | [3x DGX Spark](Hardware_BOM.md#3-dgx-spark--384-gb-unified) | $18,321 | Hy4 (IQ3)<br>GLM-5.3/5.4 (IQ4)<br>DeepSeek V4.1 Flash (MXFP4)<br>Ling 3.2 Flash (NVFP4)<br>MiMo-v2.6-Pro (3.0 bpw)<br>Mistral Large 4 (Q2) |
 | 512 GB unified | [4x DGX Spark](Hardware_BOM.md#4-dgx-spark--512-gb-unified) | $24,428 | Amazon Ergo (3.3bpw)<br>Step 5 (NVFP4)<br>Hy4 (Q4)<br>GLM-5.3/5.4 (NVFP4) |
 | 1 TB unified | [8x DGX Spark + QSFP-DD switch](Hardware_BOM.md#8-dgx-spark--qsfp-dd-switch--1-tb-unified) | $49,647 | MiniMax-M4 (3.0 bpw)<br>Kimi K3.1 Pro (3.0 bpw) |
 
@@ -154,9 +154,9 @@ while the latter can be as cheap as a mobile phone subscription.
 How much extra intelligence emptying the wallet purchases obeys the law of diminishing
 returns: while a top-tier engineer or scientist is probably going to be able to
 appreciate how much better Claude Fable 5.2 at max effort (intelligence score 65,
-$44.48/task) is compared to GPT-6.2 Sol at xhigh effort (intelligence 56, $0.83/task —
-53x cheaper), most people will have a hard time doing so. Going further down, Hy4-flash
-(intelligence 24, $0.048/task — _over 900 times cheaper than Fable_) is visibly less
+$49.21/task) is compared to GPT-6.2 Sol at xhigh effort (intelligence 56, $0.91/task —
+54x cheaper), most people will have a hard time doing so. Going further down, Hy4-flash
+(intelligence 24, $0.052/task — _over 950 times cheaper than Fable_) is visibly less
 capable when you give it very sophisticated tasks, like one-shotting a whole coding
 project on its own, but it remains _enough_ for 90% of what people actually need. Even
 the highly specialized engineers and scientists mentioned above don't actually need the
@@ -177,8 +177,6 @@ rig.
 - Extrapolated GLM-5.3-Flash at high reasoning effort, by crossing AA scores at max
   effort with [Z.ai's coding scores](https://z.ai/blog/glm-5.3-flash) at different
   effort levels
-- Extrapolated Ternary-Bonsai-2.5's intelligence as ~92% of Qwen3.8-27B's, as reported
-  for Ternary-Bonsai-2 by [ByteShape](https://byteshape.com/blogs/Qwen3.8-27B/)
 - Extrapolated heavily quantized DeepSeek that fits on a 128GB PC from [Unsloth
   benchmarks](https://unsloth.ai/docs/models/deepseek-v4.1-flash).
 - Extrapolated intelligence for Gemini 3.5 Flash using benchmarks of Gemini 3.5
@@ -187,6 +185,8 @@ rig.
 - MiniCPM5-15B-A2.5B is scored by AA, but AA publishes no cost split for these free
   open weights; its 640k input tokens/task are the median of the AA-published mixes
   of the three comparators on its model card.
+- Ling 3.2 Flash is scored by AA, but AA publishes no cost split; its input and cache
+  token mix is carried over from Ling 3.1 Flash 1019.
 
 ## APPENDIX 2: Cost calculation for datacenter models
 
