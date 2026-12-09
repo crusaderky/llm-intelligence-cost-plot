@@ -990,8 +990,8 @@ PLOTS = [
             (12.00, "Keep scrolling"),
             (16.00, "This is getting ridiculous"),
             (34.00, "Are you still here?"),
-            (42.00, "Almost there..."),
-            (49.00, "Congratulations,\nyou made it to the end!"),
+            (43.00, "Almost there..."),
+            (51.00, "Congratulations,\nyou made it to the end!"),
         ),
     ),
     PlotSpec(

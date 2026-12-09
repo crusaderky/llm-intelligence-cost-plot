@@ -1,6 +1,6 @@
 # LLMs: Intelligence vs. cost
 
-**Last updated:** 2026-12-07
+**Last updated:** 2026-12-09
 
 [ArtificialAnalysis](https://artificialanalysis.ai) is a website that benchmarks the
 intelligence of various LLM models. They publish a headline _Intelligence Index_, which
@@ -154,9 +154,9 @@ while the latter can be as cheap as a mobile phone subscription.
 How much extra intelligence emptying the wallet purchases obeys the law of diminishing
 returns: while a top-tier engineer or scientist is probably going to be able to
 appreciate how much better Claude Fable 5.2 at max effort (intelligence score 65,
-$49.21/task) is compared to GPT-6.2 Sol at xhigh effort (intelligence 56, $0.91/task —
-54x cheaper), most people will have a hard time doing so. Going further down, Hy4-flash
-(intelligence 24, $0.052/task — _over 950 times cheaper than Fable_) is visibly less
+$51.21/task) is compared to GPT-6.2 Sol at xhigh effort (intelligence 56, $0.93/task —
+55x cheaper), most people will have a hard time doing so. Going further down, Hy4-flash
+(intelligence 24, $0.053/task — _over 960 times cheaper than Fable_) is visibly less
 capable when you give it very sophisticated tasks, like one-shotting a whole coding
 project on its own, but it remains _enough_ for 90% of what people actually need. Even
 the highly specialized engineers and scientists mentioned above don't actually need the
