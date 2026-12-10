@@ -808,6 +808,20 @@ HARDWARE_PRICES: dict[str, int]
 MODELS: list[Model] = expand_model_efforts(row.to_model() for row in DATA.models)
 
 
+class EasterEgg(NamedTuple):
+    """A faint slogan shouted across the middle of a plot.
+
+    x is a price in the view's data units, or -- with rel_pos -- a fraction
+    of the axes from 0 to 1 (including the right padding). fmt selects which
+    of the view's renders gets it (the PNG is much narrower).
+    """
+
+    x: float
+    text: str
+    fmt: Literal["png", "svg", "both"] = "svg"
+    rel_pos: bool = False
+
+
 class PlotSpec(NamedTuple):
     """One filtered view.
 
@@ -861,11 +875,9 @@ class PlotSpec(NamedTuple):
     # confused with, and a corner dot has no near slot left inside the frame
     # (see choose). Only applies to a spec drawn separately for the PNG
     # (see split_renders); a shared png+svg figure can't differ between them.
-    easter_eggs: tuple[tuple[float, str], ...] = ()  # (x, slogan) shouts in
-    # the background of the SVG only. Newlines are kept, to wrap a long
-    # slogan instead of letting it run into its neighbour.
-    png_message: str | None = None  # centred in the PNG, in the easter-egg
-    # font and color; for the screen-sized inline copy, not the wide SVG
+    easter_eggs: tuple[EasterEgg, ...] = ()  # shouts in the background.
+    # Newlines are kept, to wrap a long slogan instead of letting it run into
+    # its neighbour.
     available_of: Callable[[Model], bool] = lambda m: (
         m.available_datacenter
     )  # which availability flag this view is governed by: the strikethrough,
@@ -899,7 +911,6 @@ class PlotSpec(NamedTuple):
             or self.png_xtick_step is not None
             or self.png_x_pad is not None
             or bool(self.easter_eggs)
-            or bool(self.png_message)
         )
 
     def get_fig_w(self, fmt: Literal["png", "svg", "both"]) -> float:
@@ -975,23 +986,30 @@ PLOTS = [
         png_fig_w=FIG_W,
         png_xtick_step=2.0,
         png_label_slots=4,
-        png_message="Click to enlarge",
         x_pad=0.002,  # ~$0.14 past Claude Fable 5.2 (max); the PNG needs the
         # default 0.03, where 0.002 would cut that dot in half
         png_x_pad=0.03,
         easter_eggs=(
-            (0.45, "Too cheap to care"),
-            (1.90, "Need to be careful\nabout your bill"),
-            (4.00, "This is EXPENSIVE"),
-            (
+            EasterEgg(0.5, "Click to enlarge", "png", rel_pos=True),
+            EasterEgg(0.45, "Too cheap to care"),
+            EasterEgg(1.90, "Need to be careful\nabout your bill"),
+            EasterEgg(4.00, "This is EXPENSIVE"),
+            EasterEgg(
                 8.00,
                 "Anything beyond this point\nis unaffordable without\nVC subsidies",
             ),
-            (12.00, "Keep scrolling"),
-            (16.00, "This is getting ridiculous"),
-            (34.00, "Are you still here?"),
-            (43.00, "Almost there..."),
-            (51.00, "Congratulations,\nyou made it to the end!"),
+            # $12 used to sit at 25% of the SVG's width. From there, the
+            # jokes are evenly spaced across the page, with the last one
+            # clear of the right edge instead of pinned to a stale price.
+            EasterEgg(0.25, "Keep scrolling", rel_pos=True),
+            EasterEgg(0.43, "This is getting ridiculous", rel_pos=True),
+            EasterEgg(0.61, "Are you still here?", rel_pos=True),
+            EasterEgg(0.79, "Almost there...", rel_pos=True),
+            EasterEgg(
+                0.99,
+                "Congratulations,\nyou made it to the end!",
+                rel_pos=True,
+            ),
         ),
     ),
     PlotSpec(
@@ -2180,15 +2198,23 @@ def _scatter_points(ax, models, x_of):
         )
 
 
-def _draw_easter_eggs(ax, spec: PlotSpec, y_mid) -> None:
-    """Shout every slogan across the middle of the plot, centred on its own x
-    milestone. zorder 1 keeps them over the grid and under the frontier, the
-    dots and the labels, so no model is ever hidden by a joke."""
-    for x, text in spec.easter_eggs:
+def _draw_easter_eggs(ax, spec: PlotSpec, y_mid, fmt) -> None:
+    """Shout every slogan for this render across the middle of the plot,
+    centred on its own x milestone. zorder 1 keeps them over the grid and
+    under the frontier, the dots and the labels, so no model is ever hidden
+    by a joke."""
+    for egg in spec.easter_eggs:
+        if egg.fmt not in ("both", fmt):
+            continue
+        if egg.rel_pos:
+            # x from the page (including its right padding), y in data units
+            x, transform = egg.x, ax.get_yaxis_transform()
+        else:
+            x, transform = egg.x, ax.transData
         ax.text(
             x,
             y_mid,
-            text,
+            egg.text,
             ha="center",
             va="center",
             fontsize=EGG_SIZE,
@@ -2196,6 +2222,7 @@ def _draw_easter_eggs(ax, spec: PlotSpec, y_mid) -> None:
             color=EGG_COLOR,
             alpha=EGG_ALPHA,
             linespacing=1.15,
+            transform=transform,
             zorder=1,
         )
 
@@ -2257,26 +2284,9 @@ def _make_datacenter_plot(
     # side, which snaps exactly to the band edge (computed in main).
     y_lo, y_hi = y_lim
     ax.set_ylim(y_lo, y_hi)
-    if spec.easter_eggs or spec.png_message:
+    if spec.easter_eggs:
         assert fmt != "both"
-        if fmt == "svg":
-            _draw_easter_eggs(ax, spec, (y_lo + y_hi) / 2)
-        if fmt == "png" and spec.png_message:
-            # The PNG is the small inline copy; the same faint, bold grey as
-            # the SVG's eggs points the reader to the zoomable vector version.
-            ax.text(
-                0.5,
-                0.5,
-                spec.png_message,
-                transform=ax.transAxes,
-                ha="center",
-                va="center",
-                fontsize=EGG_SIZE,
-                fontweight="bold",
-                color=EGG_COLOR,
-                alpha=EGG_ALPHA,
-                zorder=1,
-            )
+        _draw_easter_eggs(ax, spec, (y_lo + y_hi) / 2, fmt)
     if band is not None:
         # band: the same (y_lo, y_hi) range on every plot, clipped to the axis
         b_lo = max(band[0], y_lo)
