@@ -1,6 +1,6 @@
 # LLMs: Intelligence vs. cost
 
-**Last updated:** 2026-12-10
+**Last updated:** 2026-12-11
 
 [ArtificialAnalysis](https://artificialanalysis.ai) is a website that benchmarks the
 intelligence of various LLM models. They publish a headline _Intelligence Index_, which
@@ -125,7 +125,7 @@ their up-front hardware cost grows very rapidly. See component-level breakdown i
 | 4 GB unified | [Entry-level mobile phone](Hardware_BOM.md#mobile-phone--4-gb-unified) | $140 | LFM3-1.7B |
 | 12 GB unified | [Google Pixel 9](Hardware_BOM.md#mobile-phone--12-gb-unified) | $400 | MiniCPM5-15B-A2.5B |
 | 16 GB unified | [Ryzen AI 300/400 laptop (Strix/Gorgon Point)](Hardware_BOM.md#ryzen-ai-300400-laptop-strixgorgon-point--16-gb-unified) | $700 | Inkling 2 Mini (SQ-10 on [Strata](https://github.com/Niko1221/Strata)) |
-| 32 GB unified | [Ryzen AI 300/400 laptop (Strix/Gorgon Point)](Hardware_BOM.md#ryzen-ai-300400-laptop-strixgorgon-point--32-gb-unified) | $1,170 | Qwen3.8-Flash (IQ4_XS)<br>Inkling 2 Mini (SQ-15 on [Strata](https://github.com/Niko1221/Strata)) |
+| 32 GB unified | [Ryzen AI 300/400 laptop (Strix/Gorgon Point)](Hardware_BOM.md#ryzen-ai-300400-laptop-strixgorgon-point--32-gb-unified) | $1,170 | Qwen4-35B-A3B (IQ4_XS on [Strata](https://github.com/Niko1221/Strata))<br>Inkling 2 Mini (SQ-15 on [Strata](https://github.com/Niko1221/Strata)) |
 | 24 GB VRAM + 32 GB host | [PC with RTX 3090](Hardware_BOM.md#pc-with-rtx-3090--24-gb-vram--32-gb-host) | $2,528 (used) | Qwen-3.8-27B (IQ4) |
 | 16 GB VRAM + 64 GB host | [PC with RTX 5060 Ti](Hardware_BOM.md#pc-with-rtx-5060-ti--16-gb-vram--64-gb-host) | $1,940 (used) | Qwen3.8-Flash (Q3 on [Strata](https://github.com/Niko1221/Strata))<br>Hy4-flash (2.76 bpw on [Project Maya](https://github.com/mw00/project-maya)) |
 | 24 GB VRAM + 128 GB host | [PC with RTX 3090](Hardware_BOM.md#pc-with-rtx-3090--24-gb-vram--128-gb-host) | $3,129 (used) | DeepSeek V4.1 Flash (IQ1 on [Project Maya](https://github.com/mw00/project-maya) / [Xolotl](https://github.com/Indras-Mirror/Xolotl))<br>Any model from the 128 GB unified row below |
@@ -154,15 +154,15 @@ while the latter can be as cheap as a mobile phone subscription.
 How much extra intelligence emptying the wallet purchases obeys the law of diminishing
 returns: while a top-tier engineer or scientist is probably going to be able to
 appreciate how much better Claude Fable 5.2 at max effort (intelligence score 65,
-$47.84/task) is compared to GPT-6.2 Sol at xhigh effort (intelligence 56, $0.85/task —
+$48.13/task) is compared to GPT-6.2 Sol at xhigh effort (intelligence 56, $0.86/task —
 56x cheaper), most people will have a hard time doing so. Going further down, Hy4-flash
-(intelligence 24, $0.052/task — _over 920 times cheaper than Fable_) is visibly less
+(intelligence 24, $0.053/task — _over 900 times cheaper than Fable_) is visibly less
 capable when you give it very sophisticated tasks, like one-shotting a whole coding
 project on its own, but it remains _enough_ for 90% of what people actually need. Even
 the highly specialized engineers and scientists mentioned above don't actually need the
 extra intelligence for a lot of what they do. Finally, an enthusiast gamer can run
 Qwen3.8-Flash (intelligence 28) or Hy4-flash on a computer they already own, for the
-cost of electricity (~$0.056/task). MiniCPM5-15B-A2.5B (intelligence 11) needs only a
+cost of electricity (~$0.054/task). MiniCPM5-15B-A2.5B (intelligence 11) needs only a
 $400 Pixel 9 for local weights and costs about $0.012/task in electricity on the
 measurement rig.
 
