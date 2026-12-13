@@ -123,9 +123,9 @@ their up-front hardware cost grows very rapidly. See component-level breakdown i
 | RAM | Hardware | Price | Models |
 | --- | --- | --- | --- |
 | 4 GB unified | [Entry-level mobile phone](Hardware_BOM.md#mobile-phone--4-gb-unified) | $140 | LFM3-1.7B |
-| 12 GB unified | [Google Pixel 9](Hardware_BOM.md#mobile-phone--12-gb-unified) | $400 | MiniCPM5-15B-A2.5B |
+| 12 GB unified | [Google Pixel 9](Hardware_BOM.md#mobile-phone--12-gb-unified) | $400 | Majorana-1<br>MiniCPM5-15B-A2.5B |
 | 16 GB unified | [Ryzen AI 300/400 laptop (Strix/Gorgon Point)](Hardware_BOM.md#ryzen-ai-300400-laptop-strixgorgon-point--16-gb-unified) | $700 | Inkling 2 Mini (SQ-10 on [Strata](https://github.com/Niko1221/Strata)) |
-| 32 GB unified | [Ryzen AI 300/400 laptop (Strix/Gorgon Point)](Hardware_BOM.md#ryzen-ai-300400-laptop-strixgorgon-point--32-gb-unified) | $1,170 | Qwen4-35B-A3B (IQ4_XS on [Strata](https://github.com/Niko1221/Strata))<br>Inkling 2 Mini (SQ-15 on [Strata](https://github.com/Niko1221/Strata)) |
+| 32 GB unified | [Ryzen AI 300/400 laptop (Strix/Gorgon Point)](Hardware_BOM.md#ryzen-ai-300400-laptop-strixgorgon-point--32-gb-unified) | $1,170 | Qwen4-35B-A3B (IQ4_XS on [Strata](https://github.com/Niko1221/Strata))<br>Inkling 2 Mini (IQ3-S on [Strata](https://github.com/Niko1221/Strata)) |
 | 24 GB VRAM + 32 GB host | [PC with RTX 3090](Hardware_BOM.md#pc-with-rtx-3090--24-gb-vram--32-gb-host) | $2,528 (used) | Qwen-3.8-27B (IQ4) |
 | 16 GB VRAM + 64 GB host | [PC with RTX 5060 Ti](Hardware_BOM.md#pc-with-rtx-5060-ti--16-gb-vram--64-gb-host) | $1,940 (used) | Qwen3.8-Flash (Q3 on [Strata](https://github.com/Niko1221/Strata))<br>Hy4-flash (2.76 bpw on [Project Maya](https://github.com/mw00/project-maya)) |
 | 24 GB VRAM + 128 GB host | [PC with RTX 3090](Hardware_BOM.md#pc-with-rtx-3090--24-gb-vram--128-gb-host) | $3,129 (used) | DeepSeek V4.1 Flash (IQ1 on [Project Maya](https://github.com/mw00/project-maya) / [Xolotl](https://github.com/Indras-Mirror/Xolotl))<br>Any model from the 128 GB unified row below |
@@ -171,17 +171,20 @@ measurement rig.
 - Changed x scale from logarithmic to linear, because people's money is not logarithmic
 - Replaced AA's cost-per-task (measured by AA using the developers' first-party infra
   early in the model's lifetime) with the real up-to-date cost of the same task as
-  measured on OpenRouter, described below
+  measured on OpenRouter, described below.
 - Changed sub-200-billion-parameter models from datacenter pricing to cost to run locally
-  (read below)
+  (read below).
 - Extrapolated GLM-5.3-Flash at high reasoning effort, by crossing AA scores at max
   effort with [Z.ai's coding scores](https://z.ai/blog/glm-5.3-flash) at different
-  effort levels
+  effort levels.
 - Extrapolated heavily quantized DeepSeek that fits on a 128GB PC from [Unsloth
   benchmarks](https://unsloth.ai/docs/models/deepseek-v4.1-flash).
 - Extrapolated intelligence for Gemini 3.5 Flash using benchmarks of Gemini 3.5
   Flash-Lite and Gemini 3.8 Flash; arbitrarily assumed same tok/task as Gemini 3.8
   Flash.
+- Majorana-1 (an extreme Inkling 2 Mini quant) is not scored by AA. Using intelligence
+  score and tokens per task from Inkling, since _allegedly_ quantization doesn't hurt
+  performance.
 - MiniCPM5-15B-A2.5B is scored by AA, but AA publishes no cost split for these free
   open weights; its 640k input tokens/task are the median of the AA-published mixes
   of the three comparators on its model card.

@@ -201,6 +201,23 @@ aa_sticker_price = [0.15, 0.5, 0.015]
 local_speed = [2027, 92]  # Strata on RTX 3090
 hardware_bom = "STRIX_POINT_16GB"
 
+# 1.72 bpw quant of Inkling. Not on AA. Using data from Inkling since,
+# allegedly, there is no performance degradation.
+[[models]]
+kind = "model"
+publisher = "Thinking Machines"
+name = "Majorana-1"
+intelligence = 20.1315214698783
+provider_type = "local"
+aa_page_slug = "inkling-2-mini"
+aa_record_name = "Inkling 2 Mini"
+aa_derived = false
+estimated = true
+aa_cost_per_task = [0.08531977882737593, 0.07591209882253235, 0.4253122453210805]
+aa_sticker_price = [0.15, 0.5, 0.015]
+local_speed = [1319, 77]  # llama.cpp fork on RTX 3090
+hardware_bom = "MOBILE_PHONE_12GB"
+
 [[models]]
 # Datacenter version (MXFP4 QAT)
 kind = "model"
