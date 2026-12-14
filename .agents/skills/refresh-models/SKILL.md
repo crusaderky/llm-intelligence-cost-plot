@@ -198,7 +198,7 @@ crosses a rounding boundary.
   (`google/gemini-3-8-flash-20260902`), the effective-pricing chart keeps the dots
   (`google/gemini-3.8-flash-20260902`). `or_slug` stores the dotted form and
   `or_slug_variants` tries both.
-- Effort variants share one permaslug; the ×-tokens-per-task factor is what separates
+- Effort variants share one permaslug; the x-tokens-per-task factor is what separates
   them on the plot.
 - Keep README.md in sync with any value change (AGENTS.md rule). Hardware prices are
   re-priced separately: see `.agents/skills/refresh-hardware-bom/SKILL.md` and

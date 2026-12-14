@@ -43,7 +43,7 @@ models" table and the integers in `data.toml`'s `[hardware_prices]`.
 | [AMD Ryzen 7 5700X](https://www.amazon.com/AMD-Ryzen-7-5700X-16-Thread-Processor/dp/B09VCHQHZ6) | 1 | $153 | $153 | [Amazon](https://www.amazon.com/AMD-Ryzen-7-5700X-16-Thread-Processor/dp/B09VCHQHZ6) |
 | [MSI B550 Gaming WIFI6E ATX](https://www.amazon.com/MSI-B550-Gaming-WIFI6E-Motherboard/dp/B0H3XG8GBT) | 1 | $100 | $100 | [Amazon](https://www.amazon.com/MSI-B550-Gaming-WIFI6E-Motherboard/dp/B0H3XG8GBT) |
 | [Thermalright Peerless Assassin 120 SE](https://www.amazon.com/Thermalright-Peerless-SE-Aluminium-Technology/dp/B09LGY38L4) | 1 | $35 | $35 | [Amazon](https://www.amazon.com/Thermalright-Peerless-SE-Aluminium-Technology/dp/B09LGY38L4) |
-| [32 GB (2×16 GB) DDR4-3200, used](https://www.pcprice.watch/search/DDR4_32GB_2X16/US/RAM) | 1 | $169 | $169 | [pcprice.watch sold median](https://www.pcprice.watch/search/DDR4_32GB_2X16/US/RAM) |
+| [32 GB (2x16 GB) DDR4-3200, used](https://www.pcprice.watch/search/DDR4_32GB_2X16/US/RAM) | 1 | $169 | $169 | [pcprice.watch sold median](https://www.pcprice.watch/search/DDR4_32GB_2X16/US/RAM) |
 | [Crucial P310 2 TB M.2 NVMe SSD](https://www.amazon.com/Crucial-P310-2280-PCIe-Gen4/dp/B0DC8RVRBZ) | 1 | $314 | $314 | [Amazon](https://www.amazon.com/Crucial-P310-2280-PCIe-Gen4/dp/B0DC8RVRBZ) |
 | [RTX 3090 24 GB, used](https://www.pcprice.watch/search/RTX3090/US/GPU) | 1 | $1,602 | $1,602 | [pcprice.watch sold median](https://www.pcprice.watch/search/RTX3090/US/GPU) |
 | [Montech X5 ATX mid-tower](https://www.amazon.com/MONTECH-Mid-Tower-Airflow-Pre-Installed-Included/dp/B0F9B5QG9M) | 1 | $65 | $65 | [Amazon](https://www.amazon.com/MONTECH-Mid-Tower-Airflow-Pre-Installed-Included/dp/B0F9B5QG9M) |
@@ -57,7 +57,7 @@ models" table and the integers in `data.toml`'s `[hardware_prices]`.
 | [AMD Ryzen 7 5700X](https://www.amazon.com/AMD-Ryzen-7-5700X-16-Thread-Processor/dp/B09VCHQHZ6) | 1 | $153 | $153 | [Amazon](https://www.amazon.com/AMD-Ryzen-7-5700X-16-Thread-Processor/dp/B09VCHQHZ6) |
 | [MSI B550 Gaming WIFI6E ATX](https://www.amazon.com/MSI-B550-Gaming-WIFI6E-Motherboard/dp/B0H3XG8GBT) | 1 | $100 | $100 | [Amazon](https://www.amazon.com/MSI-B550-Gaming-WIFI6E-Motherboard/dp/B0H3XG8GBT) |
 | [Thermalright Peerless Assassin 120 SE](https://www.amazon.com/Thermalright-Peerless-SE-Aluminium-Technology/dp/B09LGY38L4) | 1 | $35 | $35 | [Amazon](https://www.amazon.com/Thermalright-Peerless-SE-Aluminium-Technology/dp/B09LGY38L4) |
-| [64 GB (2×32 GB) DDR4-3200, used](https://www.pcprice.watch/search/DDR4_64GB_2X32/US/RAM) | 1 | $385 | $385 | [pcprice.watch sold median](https://www.pcprice.watch/search/DDR4_64GB_2X32/US/RAM) |
+| [64 GB (2x32 GB) DDR4-3200, used](https://www.pcprice.watch/search/DDR4_64GB_2X32/US/RAM) | 1 | $385 | $385 | [pcprice.watch sold median](https://www.pcprice.watch/search/DDR4_64GB_2X32/US/RAM) |
 | [Crucial P310 2 TB M.2 NVMe SSD](https://www.amazon.com/Crucial-P310-2280-PCIe-Gen4/dp/B0DC8RVRBZ) | 1 | $314 | $314 | [Amazon](https://www.amazon.com/Crucial-P310-2280-PCIe-Gen4/dp/B0DC8RVRBZ) |
 | [RTX 5060 Ti 16 GB, used](https://www.pcprice.watch/search/RTX5060TI16GB/US/GPU) | 1 | $798 | $798 | [pcprice.watch sold median](https://www.pcprice.watch/search/RTX5060TI16GB/US/GPU) |
 | [Montech X5 ATX mid-tower](https://www.amazon.com/MONTECH-Mid-Tower-Airflow-Pre-Installed-Included/dp/B0F9B5QG9M) | 1 | $65 | $65 | [Amazon](https://www.amazon.com/MONTECH-Mid-Tower-Airflow-Pre-Installed-Included/dp/B0F9B5QG9M) |
@@ -71,7 +71,7 @@ models" table and the integers in `data.toml`'s `[hardware_prices]`.
 | [AMD Ryzen 7 5700X](https://www.amazon.com/AMD-Ryzen-7-5700X-16-Thread-Processor/dp/B09VCHQHZ6) | 1 | $153 | $153 | [Amazon](https://www.amazon.com/AMD-Ryzen-7-5700X-16-Thread-Processor/dp/B09VCHQHZ6) |
 | [MSI B550 Gaming WIFI6E ATX](https://www.amazon.com/MSI-B550-Gaming-WIFI6E-Motherboard/dp/B0H3XG8GBT) | 1 | $100 | $100 | [Amazon](https://www.amazon.com/MSI-B550-Gaming-WIFI6E-Motherboard/dp/B0H3XG8GBT) |
 | [Thermalright Peerless Assassin 120 SE](https://www.amazon.com/Thermalright-Peerless-SE-Aluminium-Technology/dp/B09LGY38L4) | 1 | $35 | $35 | [Amazon](https://www.amazon.com/Thermalright-Peerless-SE-Aluminium-Technology/dp/B09LGY38L4) |
-| [64 GB (2×32 GB) DDR4-3200, used](https://www.pcprice.watch/search/DDR4_64GB_2X32/US/RAM) | 2 | $385 | $770 | [pcprice.watch sold median](https://www.pcprice.watch/search/DDR4_64GB_2X32/US/RAM) |
+| [64 GB (2x32 GB) DDR4-3200, used](https://www.pcprice.watch/search/DDR4_64GB_2X32/US/RAM) | 2 | $385 | $770 | [pcprice.watch sold median](https://www.pcprice.watch/search/DDR4_64GB_2X32/US/RAM) |
 | [Crucial P310 2 TB M.2 NVMe SSD](https://www.amazon.com/Crucial-P310-2280-PCIe-Gen4/dp/B0DC8RVRBZ) | 1 | $314 | $314 | [Amazon](https://www.amazon.com/Crucial-P310-2280-PCIe-Gen4/dp/B0DC8RVRBZ) |
 | [RTX 3090 24 GB, used](https://www.pcprice.watch/search/RTX3090/US/GPU) | 1 | $1,602 | $1,602 | [pcprice.watch sold median](https://www.pcprice.watch/search/RTX3090/US/GPU) |
 | [Montech X5 ATX mid-tower](https://www.amazon.com/MONTECH-Mid-Tower-Airflow-Pre-Installed-Included/dp/B0F9B5QG9M) | 1 | $65 | $65 | [Amazon](https://www.amazon.com/MONTECH-Mid-Tower-Airflow-Pre-Installed-Included/dp/B0F9B5QG9M) |
@@ -137,6 +137,14 @@ models" table and the integers in `data.toml`'s `[hardware_prices]`.
 | [Bosgame M5 Max, Ryzen AI Max+ Pro 495, 192 GB, 2 TB](https://www.bosgamepc.com/products/bosgame-m5-max-ai-mini-pc-amd-ryzen-ai-max-pro-495-192gb-lpddr5x-2tb-pcie4.0-ssd) | 1 | $6,199 | $6,199 | [Bosgame](https://www.bosgamepc.com/products/bosgame-m5-max-ai-mini-pc-amd-ryzen-ai-max-pro-495-192gb-lpddr5x-2tb-pcie4.0-ssd) |
 | **Build total** | | | **$6,199** | |
 
+## 2x Strix Halo — 256 GB unified
+
+| Component | Qty | Unit price | Total | Purchase price |
+| --- | ---: | ---: | ---: | --- |
+| [Bosgame M5, Ryzen AI Max+ 395, 128 GB, 2 TB](https://www.bosgamepc.com/products/bosgame-m5-ai-mini-desktop-ryzen-ai-max-395) | 2 | $3,099 | $6,198 | [Bosgame](https://www.bosgamepc.com/products/bosgame-m5-ai-mini-desktop-ryzen-ai-max-395) |
+| [USB4 40Gbps cable](https://www.amazon.com/UGREEN-40Gbps-Compatible-Monitors-MacBook/dp/B0DZP21RXY/ref=sr_1_3?sr=8-3) | 1 | $15 | $15 | [Amazon](https://www.amazon.com/UGREEN-40Gbps-Compatible-Monitors-MacBook/dp/B0DZP21RXY/ref=sr_1_3?sr=8-3) |
+| **Build total** | | | **$6,213** | |
+
 ## Mac Studio M5 Ultra — 256 GB unified
 
 | Component | Qty | Unit price | Total | Purchase price |
@@ -144,7 +152,7 @@ models" table and the integers in `data.toml`'s `[hardware_prices]`.
 | [Mac Studio, M5 Ultra, 256 GB, 1 TB](https://www.apple.com/shop/buy-mac/mac-studio/m5-ultra-chip-36-core-cpu-80-core-gpu-256gb-memory-1tb-storage) | 1 | $10,799 | $10,799 | [Apple](https://www.apple.com/shop/buy-mac/mac-studio/m5-ultra-chip-36-core-cpu-80-core-gpu-256gb-memory-1tb-storage) |
 | **Build total** | | | **$10,799** | |
 
-## 2× DGX Spark — 256 GB unified
+## 2x DGX Spark — 256 GB unified
 
 | Component | Qty | Unit price | Total | Purchase price |
 | --- | ---: | ---: | ---: | --- |
@@ -152,7 +160,7 @@ models" table and the integers in `data.toml`'s `[hardware_prices]`.
 | [400G QSFP112 DAC, 1 m](https://www.amazon.com/LEEBICHEN-Compatible-Ethernet-INFINIBAND-Stacking/dp/B0HCTP64ZZ) | 2 | $108 | $216 | [Amazon](https://www.amazon.com/LEEBICHEN-Compatible-Ethernet-INFINIBAND-Stacking/dp/B0HCTP64ZZ) |
 | **Build total** | | | **$12,214** | |
 
-## 3× DGX Spark — 384 GB unified
+## 3x DGX Spark — 384 GB unified
 
 | Component | Qty | Unit price | Total | Purchase price |
 | --- | ---: | ---: | ---: | --- |
@@ -160,7 +168,7 @@ models" table and the integers in `data.toml`'s `[hardware_prices]`.
 | [400G QSFP112 DAC, 1 m](https://www.amazon.com/LEEBICHEN-Compatible-Ethernet-INFINIBAND-Stacking/dp/B0HCTP64ZZ) | 3 | $108 | $324 | [Amazon](https://www.amazon.com/LEEBICHEN-Compatible-Ethernet-INFINIBAND-Stacking/dp/B0HCTP64ZZ) |
 | **Build total** | | | **$18,321** | |
 
-## 4× DGX Spark — 512 GB unified
+## 4x DGX Spark — 512 GB unified
 
 | Component | Qty | Unit price | Total | Purchase price |
 | --- | ---: | ---: | ---: | --- |
@@ -168,25 +176,25 @@ models" table and the integers in `data.toml`'s `[hardware_prices]`.
 | [400G QSFP112 DAC, 1 m](https://www.amazon.com/LEEBICHEN-Compatible-Ethernet-INFINIBAND-Stacking/dp/B0HCTP64ZZ) | 4 | $108 | $432 | [Amazon](https://www.amazon.com/LEEBICHEN-Compatible-Ethernet-INFINIBAND-Stacking/dp/B0HCTP64ZZ) |
 | **Build total** | | | **$24,428** | |
 
-## 8× DGX Spark + QSFP-DD switch — 1 TB unified
+## 8x DGX Spark + QSFP-DD switch — 1 TB unified
 
 | Component | Qty | Unit price | Total | Purchase price |
 | --- | ---: | ---: | ---: | --- |
 | [Asus Ascent GX10, GB10, 128 GB, 1 TB](https://www.newegg.com/asus-ascent-gx10-mini-pc/p/N82E16859110044) | 8 | $5,999 | $47,992 | [Newegg](https://www.newegg.com/asus-ascent-gx10-mini-pc/p/N82E16859110044) |
-| [MikroTik CRS804-4DDQ-hRM, 4×400G](https://shop.multilink.us/mikrotik-crs804-4ddq-hrm-400g-switch-4-qsfp56-dd-dual-10g-routeros-v7-1u-rackmount/) | 1 | $1,295 | $1,295 | [Multilink](https://shop.multilink.us/mikrotik-crs804-4ddq-hrm-400g-switch-4-qsfp56-dd-dual-10g-routeros-v7-1u-rackmount/) |
-| [400G QSFP-DD to 2×200G QSFP56 breakout, 1 m](https://www.amazon.com/QSFP-DD-Breakout-Passive-Mellanox-MCP7H60-W001R30/dp/B0GVWHQSKZ) | 4 | $90 | $360 | [Amazon](https://www.amazon.com/QSFP-DD-Breakout-Passive-Mellanox-MCP7H60-W001R30/dp/B0GVWHQSKZ) |
+| [MikroTik CRS804-4DDQ-hRM, 4x400G](https://shop.multilink.us/mikrotik-crs804-4ddq-hrm-400g-switch-4-qsfp56-dd-dual-10g-routeros-v7-1u-rackmount/) | 1 | $1,295 | $1,295 | [Multilink](https://shop.multilink.us/mikrotik-crs804-4ddq-hrm-400g-switch-4-qsfp56-dd-dual-10g-routeros-v7-1u-rackmount/) |
+| [400G QSFP-DD to 2x200G QSFP56 breakout, 1 m](https://www.amazon.com/QSFP-DD-Breakout-Passive-Mellanox-MCP7H60-W001R30/dp/B0GVWHQSKZ) | 4 | $90 | $360 | [Amazon](https://www.amazon.com/QSFP-DD-Breakout-Passive-Mellanox-MCP7H60-W001R30/dp/B0GVWHQSKZ) |
 | **Build total** | | | **$49,647** | |
 
 ## Notes
 
 - Every DDR4 UDIMM kit in a Ryzen PC is a 2-stick kit, priced at pcprice.watch's median
-  sold price for that kit size (checked 2026-12-03: $169 for 32 GB 2×16 from 5,723 sales,
-  $385 for 64 GB 2×32 from 1,193 sales). The tracker's category spans every brand and
+  sold price for that kit size (checked 2026-12-03: $169 for 32 GB 2x16 from 5,723 sales,
+  $385 for 64 GB 2x32 from 1,193 sales). The tracker's category spans every brand and
   speed, so the kit is bought to the category rather than to a specific SKU. The 128 GB
-  AM4 PC takes two matched 2×32 GB kits; 2×64 GB DDR4 UDIMM kits do not exist at retail.
+  AM4 PC takes two matched 2x32 GB kits; 2x64 GB DDR4 UDIMM kits do not exist at retail.
   The Epyc board has eight DDR4 channels, so its 256 GB comes from eight matched 32 GB
   ECC RDIMM server pulls, which pcprice.watch does not track. Its price is the median of
-  five active eBay.com Buy It Now 8×32 GB DDR4-3200 ECC
+  five active eBay.com Buy It Now 8x32 GB DDR4-3200 ECC
   RDIMM kit prices checked 2026-11-30: [$349](https://www.ebay.com/itm/356471209344),
   [~$1,463 (AU$2,200.29)](https://www.ebay.com/itm/227638552762),
   [$1,733.60](https://www.ebay.com/itm/315130099016),

@@ -68,7 +68,7 @@ validates the file before plotting. The displayed price per task is derived on d
     0.0 means "AA reports no cache reads for this model", which is also how the
     refresh writes the model whose cache price AA leaves unset.
   - `aa_sticker_price` is the same three-element array in USD per **1M tokens**: the
-    sticker price each stream was billed at. Cost ÷ price × 1e6 recovers the token counts.
+    sticker price each stream was billed at. Cost ÷ price x 1e6 recovers the token counts.
   - `or_eff_input_price` / `or_eff_output_price` (USD per 1M tokens) come from OR's
     trailing-week effective-pricing chart: every endpoint instance is priced at its mean
     effective price over the window's days, then instances are averaged weighted by the
@@ -89,7 +89,7 @@ validates the file before plotting. The displayed price per task is derived on d
   Runtime comes from `Model.local_token_counts()`, which is `aa_token_counts()`
   with the cached input zeroed (free on a local rig), times
   `local_speed = [prefill, decode]` in tokens/second. Both rates are measured on the
-  rig; prefill is currently a hand-typed guesstimate at 10× decode — replace it
+  rig; prefill is currently a hand-typed guesstimate at 10x decode — replace it
   with the measured number when there is one. The `⚡` is appended
   automatically.
 
@@ -178,6 +178,13 @@ totals into `[hardware_prices]` in `data.toml`.
 SVG output is deliberately deterministic (`svg.hashsalt` set, `<dc:date>` stripped) so
 unchanged data produces a byte-identical file and git stays clean. Don't remove these
 workarounds; a dirty diff on an unchanged-data rerun means something regressed.
+
+Always write a multiplier as ASCII `x` (U+0078), never the U+00D7 multiplication sign:
+GitHub's heading anchors delete U+00D7 as punctuation, so `## 2x DGX Spark` anchors as
+`#2x-dgx-spark--…` while the multiplication-sign spelling anchors as `#2-dgx-spark--…` —
+swapping one for the other silently breaks every link to that section. The ASCII form also
+matches how the link texts are written. Keep the repo free of it so
+`grep -rnP '\x{00d7}' $(git ls-files)` stays a clean zero-result invariant.
 
 matplotlib can't render color emoji — the ⚡ and thief-mask glyphs are hand-built vector
 paths (`ICON_PATHS`). If a glyph looks wrong in the output, check the path definition,

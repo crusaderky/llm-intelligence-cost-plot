@@ -48,6 +48,7 @@ EPYC_DDR4_PC_256GB = 7318  # 48 GB VRAM + 256 GB host RAM
 STRIX_HALO = 3099  # Bosgame, 128 GB unified
 DGX_SPARK = 5999  # Asus Ascent GX10, 128 GB unified
 GORGON_HALO = 6199  # Bosgame, 192 GB unified
+USB_CABLE = 15
 QSFP112_CABLE = 108  # 400G direct attach for 2~4x DGX Spark
 QSFP_DD_SWITCH = 1295  # 4-port 400G for 8x DGX Spark
 QSFP_DD_BREAKOUT_CABLE = 90  # 400G to 2x200G
@@ -219,7 +220,7 @@ local_speed = [1319, 77]  # llama.cpp fork on RTX 3090
 hardware_bom = "MOBILE_PHONE_12GB"
 
 [[models]]
-# Datacenter version (MXFP4 QAT)
+# Datacenter version
 kind = "model"
 publisher = "DeepSeek"
 name = "DeepSeek V4.1 Flash 1017"
@@ -233,10 +234,10 @@ aa_sticker_price = [0.3, 1.2, 0.006]
 or_slug = "deepseek/deepseek-v4.1-flash-20261017"
 or_eff_input_price = 0.01142
 or_eff_output_price = 0.5741
-hardware_bom = "EPYC_DDR4_PC_256GB"  # UD-Q2_K_XL
+hardware_bom = "2*STRIX_HALO+USB_CABLE"  # Q2
 
 [[models]]
-# Degraded local model
+# Degraded local quant
 kind = "model"
 publisher = "DeepSeek"
 name = "DeepSeek V4.1 Flash 1017 (UD-IQ1_M)"
