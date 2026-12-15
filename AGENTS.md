@@ -121,7 +121,7 @@ the cost split (and `estimated` when passed) and inherits the rest — publisher
 type, AA sticker price, OR permaslug and its effective prices, hardware, flags — because a
 ladder is one offer burning a different token mix per rung. A rung that differs in
 anything `effort()` does not swap is no rung: write it as a full `Model` row, as the
-`DeepSeek V4.1 Flash 1017` quantisations are, which change `local_speed` and
+`DeepSeek V4.1 Flash 1214` quantisations are, which change `local_speed` and
 `hardware_bom` too. Two rows sharing one stem — the `Qwen3.8-Flash` local/datacenter pair,
 the `Muse Spark 1.3` trains-on-your-data pair — leave the base ambiguous, so a
 `ModelEffort` naming that stem raises rather than guessing a twin.

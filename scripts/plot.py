@@ -1198,7 +1198,7 @@ ICON_PATHS = {
 
 # Reasoning-effort suffixes AA appends to a model name when one permaslug is
 # benchmarked at several thinking levels. Not every parenthetical is an effort
-# tag -- the quantization of "DeepSeek V4.1 Flash 1017 (UD-Q2_K_XL)" is not --
+# tag -- the quantization of "DeepSeek V4.1 Flash 1214 (UD-Q2_K_XL)" is not --
 # so only these words get dropped when a label is stripped.
 EFFORT_TAGS = frozenset({"minimal", "low", "medium", "high", "xhigh", "max"})
 

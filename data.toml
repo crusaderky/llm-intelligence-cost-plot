@@ -170,8 +170,8 @@ aa_derived = false
 aa_cost_per_task = [0.0748663882613245, 0.06951837223565564, 0.4271695169706214]
 aa_sticker_price = [0.15, 0.47, 0.016]
 or_slug = "qwen/qwen3.8-flash-20260826"
-or_eff_input_price = 0.04219
-or_eff_output_price = 0.4179
+or_eff_input_price = 0.06438
+or_eff_output_price = 0.4584
 
 [[models]]
 kind = "model"
@@ -185,8 +185,8 @@ aa_derived = false
 aa_cost_per_task = [1.680535461910324, 0.4722289955421897, 1.1153682726372187]
 aa_sticker_price = [1.5, 4.5, 0.075]
 or_slug = "qwen/qwen4-max-20261115"
-or_eff_input_price = 0.2104
-or_eff_output_price = 4.364
+or_eff_input_price = 0.2076
+or_eff_output_price = 4.302
 
 [[models]]
 kind = "model"
@@ -223,32 +223,32 @@ hardware_bom = "MOBILE_PHONE_12GB"
 # Datacenter version
 kind = "model"
 publisher = "DeepSeek"
-name = "DeepSeek V4.1 Flash 1017"
-intelligence = 32.4041772319906
+name = "DeepSeek V4.1 Flash 1214"
+intelligence = 40.6424255197576
 provider_type = "datacenter"
-aa_page_slug = "deepseek-v4-1-flash-1017"
-aa_record_name = "DeepSeek V4.1 Flash 1017 (Max)"
+aa_page_slug = "deepseek-v4-1-flash"
+aa_record_name = "DeepSeek V4.1 Flash 1214 (Max)"
 aa_derived = false
-aa_cost_per_task = [0.2571473726554651, 0.16675404706375513, 0.1782037281167598]
+aa_cost_per_task = [0.35698079849720443, 0.24947870739850853, 0.2510181192566399]
 aa_sticker_price = [0.3, 1.2, 0.006]
-or_slug = "deepseek/deepseek-v4.1-flash-20261017"
-or_eff_input_price = 0.01142
-or_eff_output_price = 0.5741
+or_slug = "deepseek/deepseek-v4.1-flash-20261214"
+or_eff_input_price = 0.009386
+or_eff_output_price = 0.5566
 hardware_bom = "2*STRIX_HALO+USB_CABLE"  # Q2
 
 [[models]]
 # Degraded local quant
 kind = "model"
 publisher = "DeepSeek"
-name = "DeepSeek V4.1 Flash 1017 (UD-IQ1_M)"
+name = "DeepSeek V4.1 Flash 1214 (UD-IQ1_M)"
 # Intelligence: MXFP4 * 85.7 / 87.8 (per Unsloth tests)
-intelligence = 31.81016050762496
+intelligence = 39.670340171335155
 provider_type = "local"
-aa_page_slug = "deepseek-v4-1-flash-1017"
-aa_record_name = "DeepSeek V4.1 Flash 1017 (Max)"
+aa_page_slug = "deepseek-v4-1-flash"
+aa_record_name = "DeepSeek V4.1 Flash 1214 (Max)"
 aa_derived = true
 # Output tokens per task: MXFP4 * 2.8 / 1.5 (per Unsloth tests)
-aa_cost_per_task = [0.2571473726554651, 0.3112742211856762, 0.1782037281167598]
+aa_cost_per_task = [0.35698079849720443, 0.46569358714388254, 0.2510181192566399]
 aa_sticker_price = [0.3, 1.2, 0.006]
 local_speed = [320, 21]  # From Strata docs for a quant of similar size
 hardware_bom = "RTX_3090_PC_128GB"
@@ -267,8 +267,8 @@ aa_derived = false
 aa_cost_per_task = [0.49304540305271105, 0.19522317789568608, 0.34283748969140015]
 aa_sticker_price = [0.834, 2.501, 0.042]
 or_slug = "tencent/hy4-20261104"
-or_eff_input_price = 0.08463
-or_eff_output_price = 2.24
+or_eff_input_price = 0.05425
+or_eff_output_price = 2.0
 hardware_bom = "DGX_SPARK*3+QSFP112_CABLE*3"
 
 [[models]]
@@ -283,8 +283,8 @@ aa_derived = false
 aa_cost_per_task = [0.02765598503623126, 0.011655060774406133, 0.01688998411901407]
 aa_sticker_price = [0.07, 0.281, 0.003]
 or_slug = "tencent/hy4-flash"
-or_eff_input_price = 0.006778
-or_eff_output_price = 0.2649
+or_eff_input_price = 0.007435
+or_eff_output_price = 0.2746
 
 # Local version (appears on datacenter plots as electricity)
 [[models]]
@@ -313,7 +313,7 @@ aa_derived = false
 aa_cost_per_task = [0.2848644588586805, 0.3872337907751061, 1.7136831361769378]
 aa_sticker_price = [1.25, 4.25, 0.15]
 or_slug = "meta/muse-spark-1.3-20260902"
-or_eff_input_price = 0.3907
+or_eff_input_price = 0.3928
 or_eff_output_price = 4.25
 
 [[models]]
@@ -328,7 +328,7 @@ aa_derived = false
 aa_cost_per_task = [0.2848644588586805, 0.3872337907751061, 1.7136831361769378]
 aa_sticker_price = [1.25, 4.25, 0.15]
 or_slug = "meta/muse-spark-1.3-contributor-20260902"
-or_eff_input_price = 0.007515
+or_eff_input_price = 0.00791
 or_eff_output_price = 0.1997
 trains_on_your_data = true
 
@@ -344,7 +344,7 @@ aa_derived = false
 aa_cost_per_task = [1.2403611645930221, 1.921261981835536, 3.790413332177666]
 aa_sticker_price = [4.0, 20.0, 0.2]
 or_slug = "meta/muse-wonder-20261012"
-or_eff_input_price = 0.5256
+or_eff_input_price = 0.4707
 or_eff_output_price = 20.0
 
 [[models]]
@@ -374,8 +374,8 @@ aa_derived = false
 aa_cost_per_task = [0.039832743493184115, 0.0671024626915514, 0.4763751378166728]
 aa_sticker_price = [0.15, 0.5, 0.03]
 or_slug = "z-ai/glm-5.3-flash-20260826"
-or_eff_input_price = 0.03951
-or_eff_output_price = 0.3527
+or_eff_input_price = 0.03719
+or_eff_output_price = 0.3652
 hardware_bom = "STRIX_HALO"  # IQ3_XXS
 
 [[models]]
@@ -403,8 +403,8 @@ aa_derived = false
 aa_cost_per_task = [0.35155644931635205, 0.5235406213267805, 4.134167531076821]
 aa_sticker_price = [1.4, 4.4, 0.26]
 or_slug = "z-ai/glm-5.3-20260816"
-or_eff_input_price = 0.1771
-or_eff_output_price = 2.745
+or_eff_input_price = 0.2023
+or_eff_output_price = 2.867
 hardware_bom = "DGX_SPARK*3+QSFP112_CABLE*3"  # Q3_K_XL
 
 [[models]]
@@ -419,8 +419,8 @@ aa_derived = false
 aa_cost_per_task = [0.37129416192211323, 0.3492405912126352, 4.361951651958344]
 aa_sticker_price = [1.4, 4.4, 0.26]
 or_slug = "z-ai/glm-5.4"
-or_eff_input_price = 0.3293
-or_eff_output_price = 4.355
+or_eff_input_price = 0.3255
+or_eff_output_price = 4.27
 hardware_bom = "DGX_SPARK*3+QSFP112_CABLE*3"  # same rig as GLM-5.3; weights pending
 available_local = false
 estimated = false
@@ -437,8 +437,8 @@ aa_derived = false
 aa_cost_per_task = [0.8567468935932564, 0.722389702315149, 2.1020636936657997]
 aa_sticker_price = [2.0, 10.0, 0.2]
 or_slug = "moonshotai/kimi-k3.1-pro-20261023"
-or_eff_input_price = 0.3678
-or_eff_output_price = 9.613
+or_eff_input_price = 0.3397
+or_eff_output_price = 8.671
 hardware_bom = "DGX_SPARK*8+QSFP_DD_SWITCH+QSFP_DD_BREAKOUT_CABLE*4"
 
 [[models]]
@@ -455,8 +455,8 @@ aa_derived = true
 aa_cost_per_task = [14.06, 0.888, 0.72]
 aa_sticker_price = [1.5, 9.0, 0.15]
 or_slug = "google/gemini-3.5-flash-20260519"
-or_eff_input_price = 1.074
-or_eff_output_price = 8.944
+or_eff_input_price = 1.103
+or_eff_output_price = 9.125
 estimated = true
 
 [[models]]
@@ -471,8 +471,8 @@ aa_derived = false
 aa_cost_per_task = [1.7595090160493647, 0.3710231777219156, 0.8911906973834727]
 aa_sticker_price = [0.75, 3.75, 0.075]
 or_slug = "google/gemini-3.8-flash-20260902"
-or_eff_input_price = 0.3363
-or_eff_output_price = 4.161
+or_eff_input_price = 0.3244
+or_eff_output_price = 4.109
 
 [[models]]
 kind = "model"
@@ -486,8 +486,8 @@ aa_derived = false
 aa_cost_per_task = [0.4342139643600921, 0.3258874695917085, 0.12179449713383067]
 aa_sticker_price = [3.0, 15.0, 0.15]
 or_slug = "google/gemini-4-neon-20261118"
-or_eff_input_price = 0.4751
-or_eff_output_price = 14.92
+or_eff_input_price = 0.4397
+or_eff_output_price = 14.49
 
 [[models]]
 kind = "effort"
@@ -528,8 +528,8 @@ aa_derived = false
 aa_cost_per_task = [0.216544510963971, 0.10555363083928798, 0.045273043469170854]
 aa_sticker_price = [1.5, 7.5, 0.075]
 or_slug = "google/gemini-4-hydrogen-20261112"
-or_eff_input_price = 0.3884
-or_eff_output_price = 7.278
+or_eff_input_price = 0.389
+or_eff_output_price = 7.249
 
 [[models]]
 kind = "model"
@@ -543,8 +543,8 @@ aa_derived = false
 aa_cost_per_task = [4.110788362855271, 0.7901382666648307, 7.5244423254131085]
 aa_sticker_price = [2.0, 6.0, 0.5]
 or_slug = "x-ai/grok-4.7-20260916"
-or_eff_input_price = 0.8783
-or_eff_output_price = 6.292
+or_eff_input_price = 0.8551
+or_eff_output_price = 6.275
 
 [[models]]
 # Weights are not downloadable, so Step 5 is struck through and grey only on
@@ -564,8 +564,8 @@ or_slug = "stepfun/step-5"
 hardware_bom = "EPYC_DDR4_PC_256GB"
 available_local = false
 estimated = false
-or_eff_input_price = 0.1512
-or_eff_output_price = 2.699
+or_eff_input_price = 0.1714
+or_eff_output_price = 2.7
 
 [[models]]
 kind = "model"
@@ -598,8 +598,8 @@ aa_derived = false
 aa_cost_per_task = [0.04318792692902057, 0.03690574314577558, 0.0484362007653506]
 aa_sticker_price = [0.14, 0.28, 0.0028]
 or_slug = "xiaomi/mimo-v2.6-flash-20260921"
-or_eff_input_price = 0.01757
-or_eff_output_price = 0.2798
+or_eff_input_price = 0.01519
+or_eff_output_price = 0.2809
 hardware_bom = "STRIX_HALO"  # 3.0bpw
 
 [[models]]
@@ -614,8 +614,8 @@ aa_derived = false
 aa_cost_per_task = [0.10909531014918307, 0.10533362295314275, 0.04275142965643572]
 aa_sticker_price = [0.435, 0.87, 0.0036]
 or_slug = "xiaomi/mimo-v2.6-pro-20260921"
-or_eff_input_price = 0.06597
-or_eff_output_price = 0.8909
+or_eff_input_price = 0.07483
+or_eff_output_price = 0.9799
 hardware_bom = "DGX_SPARK*3+QSFP112_CABLE*3"  # 3.0bpw
 
 [[models]]
@@ -630,8 +630,8 @@ aa_derived = false
 aa_cost_per_task = [0.11307458292136761, 0.08302653906924513, 0.295931140151249]
 aa_sticker_price = [0.15, 0.6, 0.015]
 or_slug = "minimax/minimax-m3.1-flash-20261019"
-or_eff_input_price = 0.02076
-or_eff_output_price = 0.4674
+or_eff_input_price = 0.02146
+or_eff_output_price = 0.4881
 hardware_bom = "GORGON_HALO"
 
 [[models]]
@@ -646,7 +646,7 @@ aa_derived = false
 aa_cost_per_task = [0.1786490504861721, 0.460967242224679, 1.0976597757560824]
 aa_sticker_price = [0.8, 3.1, 0.05]
 or_slug = "minimax/minimax-m4-20261203"
-or_eff_input_price = 0.07645
+or_eff_input_price = 0.07623
 or_eff_output_price = 3.1
 hardware_bom = "DGX_SPARK*8+QSFP_DD_SWITCH+QSFP_DD_BREAKOUT_CABLE*4"  # same rig as Kimi K3.1 Pro
 available_local = false  # weights not released yet
@@ -672,8 +672,8 @@ aa_derived = false
 aa_cost_per_task = [0.002777130725742074, 0.0016518974176949763, 0.001141082445083342]
 aa_sticker_price = [0.1, 0.5, 0.01]
 or_slug = "openai/gpt-6-luna-20260922"
-or_eff_input_price = 0.04301
-or_eff_output_price = 0.4775
+or_eff_input_price = 0.0422
+or_eff_output_price = 0.4843
 
 [[models]]
 kind = "effort"
@@ -723,8 +723,8 @@ aa_derived = false
 aa_cost_per_task = [0.03421288115320557, 0.022110861337539173, 0.015013819560952543]
 aa_sticker_price = [1.0, 5.0, 0.05]
 or_slug = "openai/gpt-6.1-terra-20261026"
-or_eff_input_price = 0.2491
-or_eff_output_price = 5.19
+or_eff_input_price = 0.2445
+or_eff_output_price = 5.151
 
 [[models]]
 kind = "effort"
@@ -774,8 +774,8 @@ aa_derived = false
 aa_cost_per_task = [0.0787608473723816, 0.05979721113848632, 0.04502665675485909]
 aa_sticker_price = [2.0, 10.0, 0.1]
 or_slug = "openai/gpt-6.2-sol-20261117"
-or_eff_input_price = 0.2957
-or_eff_output_price = 10.22
+or_eff_input_price = 0.3139
+or_eff_output_price = 10.29
 
 [[models]]
 kind = "effort"
@@ -825,8 +825,8 @@ aa_derived = false
 aa_cost_per_task = [0.19802320741104168, 0.12510647858930718, 0.062269733438581464]
 aa_sticker_price = [8.0, 40.0, 0.4]
 or_slug = "openai/gpt-6.3-astra"
-or_eff_input_price = 1.104
-or_eff_output_price = 41.69
+or_eff_input_price = 1.21
+or_eff_output_price = 44.88
 
 [[models]]
 kind = "effort"
@@ -876,8 +876,8 @@ aa_derived = false
 aa_cost_per_task = [1.040665157646971, 1.4240919609594807, 0.6324847856680946]
 aa_sticker_price = [8.0, 40.0, 0.2]
 or_slug = "anthropic/claude-fable-5.2-20261109"
-or_eff_input_price = 0.8041
-or_eff_output_price = 40.0
+or_eff_input_price = 0.7454
+or_eff_output_price = 41.18
 
 [[models]]
 kind = "effort"
@@ -927,8 +927,8 @@ aa_derived = false
 aa_cost_per_task = [0.15495829818267776, 0.20856371779750618, 0.14782043040956583]
 aa_sticker_price = [2.0, 10.0, 0.1]
 or_slug = "anthropic/claude-sonnet-5.5-20260928"
-or_eff_input_price = 0.4996
-or_eff_output_price = 10.02
+or_eff_input_price = 0.5034
+or_eff_output_price = 10.04
 
 [[models]]
 kind = "effort"
@@ -978,8 +978,8 @@ aa_derived = false
 aa_cost_per_task = [0.26830032873330867, 0.38125266891205145, 0.3259763248005245]
 aa_sticker_price = [4.0, 20.0, 0.2]
 or_slug = "anthropic/claude-opus-5.5-20260921"
-or_eff_input_price = 0.5583
-or_eff_output_price = 20.16
+or_eff_input_price = 0.5334
+or_eff_output_price = 20.22
 
 [[models]]
 kind = "effort"
@@ -1029,8 +1029,8 @@ aa_derived = false
 aa_cost_per_task = [0.025163731145598053, 0.03183468154540128, 0.06772654257774796]
 aa_sticker_price = [0.1, 0.5, 0.01]
 or_slug = "anthropic/claude-haiku-5.5-20261007"
-or_eff_input_price = 0.07752
-or_eff_output_price = 0.5738
+or_eff_input_price = 0.07515
+or_eff_output_price = 0.5806
 
 [[models]]
 kind = "effort"
@@ -1083,8 +1083,8 @@ aa_cost_per_task = [0.12394025508380137, 0.04150672220589158, 0.5972828149744297
 aa_sticker_price = [0.075, 0.22, 0.015]
 hardware_bom = "EPYC_DDR4_PC_256GB"  # IQ3_XXS
 or_slug = "inclusionai/ling-3.2-flash-20261113"
-or_eff_input_price = 0.09472
-or_eff_output_price = 0.8994
+or_eff_input_price = 0.095
+or_eff_output_price = 0.8995
 
 [[models]]
 kind = "model"
@@ -1098,7 +1098,7 @@ aa_derived = false
 aa_cost_per_task = [0.5175389340143176, 0.15581787021788768, 0.46985769865369675]
 aa_sticker_price = [0.28, 1.13, 0.028]
 or_slug = "baidu/ernie-5.5-flash-preview-20261110"
-or_eff_input_price = 0.05166
+or_eff_input_price = 0.05519
 or_eff_output_price = 1.13
 hardware_bom = "GORGON_HALO"  # 3.64 bpw
 
@@ -1114,8 +1114,8 @@ aa_derived = false
 aa_cost_per_task = [1.1078363678887329, 0.172096563210152, 0.7817976957138006]
 aa_sticker_price = [0.7, 2.1, 0.07]
 or_slug = "mistralai/mistral-large-4-0-20261006"
-or_eff_input_price = 0.1198
-or_eff_output_price = 2.1
+or_eff_input_price = 0.1277
+or_eff_output_price = 2.108
 hardware_bom = "DGX_SPARK*3+QSFP112_CABLE*3"  # UD-Q2_K_XL
 
 [[models]]
@@ -1130,6 +1130,6 @@ aa_derived = false
 aa_cost_per_task = [0.5554478591484654, 0.4232590326703003, 0.695847925267275]
 aa_sticker_price = [1.0, 3.0, 0.03]
 or_slug = "amazon/ergo-1.0-20261201"
-or_eff_input_price = 0.08452
-or_eff_output_price = 2.786
+or_eff_input_price = 0.1029
+or_eff_output_price = 2.85
 hardware_bom = "DGX_SPARK*4+QSFP112_CABLE*4"  # 3.3bpw
