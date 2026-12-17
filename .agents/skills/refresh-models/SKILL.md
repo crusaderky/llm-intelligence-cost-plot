@@ -134,8 +134,6 @@ crosses a rounding boundary.
   `aa_page_slug = ""`.
 - `!! AA record ... is now ...` updates `aa_record_name` in the file. Check the change is
   the same model, not the stem fallback picking a sibling.
-- `Muse Spark 1.3` has two rows with the same AA record (the `trains_on_your_data` twin)
-  but different OR permaslugs; keep their AA numbers in sync.
 - The two quantised `DeepSeek V4.1 Flash 1017` rows are `aa_derived = true`: their
   numbers are the datacenter record scaled by Unsloth's recovery and reasoning-length
   ratios. Check that the datacenter row itself did not move, then retype the constants in

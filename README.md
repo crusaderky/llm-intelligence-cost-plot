@@ -1,6 +1,6 @@
 # LLMs: Intelligence vs. cost
 
-**Last updated:** 2026-12-15
+**Last updated:** 2026-12-17
 
 [ArtificialAnalysis](https://artificialanalysis.ai) is a website that benchmarks the
 intelligence of various LLM models. They publish a headline _Intelligence Index_, which
@@ -62,13 +62,6 @@ unlikely to be noticeable by most, while a 5-point gap is substantial. It's impo
 point out that an intelligence score of 31, which is the rock bottom in this first plot,
 is what the smartest models in the world in April 2026, GPT-5.5 and Opus 4.7, could
 deliver.
-
-Models marked with a thief mask symbol
-(<img src="static/thief_mask.png" alt="[thief mask]" height="15" style="vertical-align: middle">)
-train on your data and you should not use them for anything that you would not
-want to become publicly available on the internet.
-
-Models marked with a beer tankard are (temporarily) free on OpenRouter; they are typically severely rate-limited.
 
 Models in grey with a strikethrough are not offered to the public yet: no datacenter
 endpoint on the price plots, no downloadable weights on the hardware plot.
@@ -155,9 +148,9 @@ while the latter can be as cheap as a mobile phone subscription.
 How much extra intelligence emptying the wallet purchases obeys the law of diminishing
 returns: while a top-tier engineer or scientist is probably going to be able to
 appreciate how much better Claude Fable 5.2 at max effort (intelligence score 65,
-$43.65/task) is compared to GPT-6.2 Sol at xhigh effort (intelligence 56, $0.86/task —
-51x cheaper), most people will have a hard time doing so. Going further down, Hy4-flash
-(intelligence 24, $0.056/task — _over 770 times cheaper than Fable_) is visibly less
+$47.51/task) is compared to GPT-6.2 Sol at xhigh effort (intelligence 56, $0.86/task —
+55x cheaper), most people will have a hard time doing so. Going further down, Hy4-flash
+(intelligence 24, $0.057/task — _over 820 times cheaper than Fable_) is visibly less
 capable when you give it very sophisticated tasks, like one-shotting a whole coding
 project on its own, but it remains _enough_ for 90% of what people actually need. Even
 the highly specialized engineers and scientists mentioned above don't actually need the

@@ -122,8 +122,8 @@ type, AA sticker price, OR permaslug and its effective prices, hardware, flags �
 ladder is one offer burning a different token mix per rung. A rung that differs in
 anything `effort()` does not swap is no rung: write it as a full `Model` row, as the
 `DeepSeek V4.1 Flash 1214` quantisations are, which change `local_speed` and
-`hardware_bom` too. Two rows sharing one stem — the `Qwen3.8-Flash` local/datacenter pair,
-the `Muse Spark 1.3` trains-on-your-data pair — leave the base ambiguous, so a
+`hardware_bom` too. Two rows sharing one stem — the `Qwen3.8-Flash` and
+`Hy4-flash` local/datacenter pairs — leave the base ambiguous, so a
 `ModelEffort` naming that stem raises rather than guessing a twin.
 
 A rung inherits `hardware_bom`, so a local ladder would plot the same rig twice.

@@ -1068,8 +1068,8 @@ def _icon_path(pts):
 
 # Thief mask: a black domino with swept-up wing tips and two almond eye
 # holes, cut out under the nonzero fill rule (eye holes wound counterclockwise
-# against the clockwise outline). Also rendered once to thief_mask.png for the
-# README.
+# against the clockwise outline). It is vector-only in the plots;
+# static/thief_mask.png is a standalone render of it, kept in the repo.
 #
 # Mask outline details:
 _MASK_PTS = [
@@ -1233,10 +1233,11 @@ def _one_per_model(models: list[Model]) -> list[Model]:
     every thinking level -- and, for the rows OR has no slug for, when their
     names match with the effort tag dropped (else five "GPT-6.1 Sol" rows all
     draw the same empty bar). The smartest rung -- the max effort -- stands in.
-    Two rows of one name stay separate only if their permaslugs differ: Muse
-    Spark 1.3 and its -contributor endpoint are different offers, not thinking
-    levels. A quantisation parenthetical is not an effort tag, so the DeepSeek
-    UD-IQ1_M and UD-Q2_K_XL rigs stay two separate points. Where the views use
+    Two rows of one name stay separate only if their keys differ: a second
+    endpoint of one model (a cheaper "-contributor" offer, say) is a different
+    sale, not a thinking level. A quantisation parenthetical is not an effort
+    tag, so the DeepSeek UD-IQ1_M and UD-Q2_K_XL rigs stay two separate
+    points. Where the views use
     this, they also draw the survivor with _clean_label, so one name means one
     model.
     """
