@@ -1,6 +1,6 @@
 # LLMs: Intelligence vs. cost
 
-**Last updated:** 2026-12-17
+**Last updated:** 2026-12-18
 
 [ArtificialAnalysis](https://artificialanalysis.ai) is a website that benchmarks the
 intelligence of various LLM models. They publish a headline _Intelligence Index_, which
@@ -60,15 +60,27 @@ models.
 A good rule of thumb for reading the intelligence axis: a one-point difference is
 unlikely to be noticeable by most, while a 5-point gap is substantial. It's important to
 point out that an intelligence score of 31, which is the rock bottom in this first plot,
-is what the smartest models in the world in April 2026, GPT-5.5 and Opus 4.7, could
-deliver.
+is roughly what the smartest models in the world in April 2026, GPT-5.5 and Opus 4.7,
+could deliver. That comparison is approximate: AA republished its index in December
+2026, and every score it still publishes moved down by 4-18% at the same time as its
+cost per task moved up by 10-48%.
 
 Models in grey with a strikethrough are not offered to the public yet: no datacenter
 endpoint on the price plots, no downloadable weights on the hardware plot.
 
 Models whose positions rely on data ArtificialAnalysis has not published are drawn as
 hollow circles; their scores or token mixes are extrapolated or estimated (the details
-are in the list of differences below).
+are in the list of differences below). The December 2026 index refresh also stopped
+scoring twelve records this page plots — MiniCPM5-15B-A2.5B, LFM3-1.7B, Qwen3.8-27B,
+both Qwen3.8-Flash rows, the Qwen4-35B-A3B (high) rung, GLM-5.3, Gemini 3.8 Flash,
+Step 5 Preview, MiMo-V2.6-Flash, MiniMax-M3.1-Flash and Ling 3.2 Flash — while still
+listing the models themselves. Those twelve keep their last published values, but left
+as they were they would have sat on the superseded scale, ~8% too intelligent and ~17%
+too cheap next to everything AA did rescore. So each was carried over by the median
+shift of the 66 records AA did republish: intelligence x 0.919885107294, and the cost
+split (hence the token mix and the price per task) x 1.203095945644. Both factors are
+recorded in data.toml next to the numbers they produced, and the OpenRouter prices were
+refreshed as usual, so what is estimated here is the task's size, not its rate.
 
 <a href="https://raw.githubusercontent.com/crusaderky/llm-intelligence-cost-plot/main/plots/high_intelligence.svg"><img src="plots/high_intelligence.png" alt="Intelligence vs. Price per Task (High Intelligence)"></a>
 
@@ -147,18 +159,18 @@ while the latter can be as cheap as a mobile phone subscription.
 
 How much extra intelligence emptying the wallet purchases obeys the law of diminishing
 returns: while a top-tier engineer or scientist is probably going to be able to
-appreciate how much better Claude Fable 5.2 at max effort (intelligence score 65,
-$46.87/task) is compared to GPT-6.2 Sol at xhigh effort (intelligence 56, $0.86/task —
-54x cheaper), most people will have a hard time doing so. Going further down, Hy4-flash
-(intelligence 24, $0.057/task — _over 820 times cheaper than Fable_) is visibly less
+appreciate how much better Claude Fable 5.2 at max effort (intelligence score 62,
+$60.04/task) is compared to GPT-6.2 Sol at xhigh effort (intelligence 52, $0.97/task —
+62x cheaper), most people will have a hard time doing so. Going further down, Hy4-flash
+(intelligence 22, $0.070/task — _over 860 times cheaper than Fable_) is visibly less
 capable when you give it very sophisticated tasks, like one-shotting a whole coding
 project on its own, but it remains _enough_ for 90% of what people actually need. Even
 the highly specialized engineers and scientists mentioned above don't actually need the
 extra intelligence for a lot of what they do. Finally, an enthusiast gamer can run
-Mistral 5 Nano (intelligence 36) or Qwen3.8-Flash (intelligence 28) or Hy4-flash on a
-computer they already own, for the cost of electricity (~$0.06/task). MiniCPM5-15B-A2.5B
-(intelligence 11) needs only a $400 Pixel 9 for local weights and costs about
-$0.012/task in electricity on the measurement rig.
+Mistral 5 Nano (intelligence 33) or Qwen3.8-Flash (intelligence 26) or Hy4-flash on a
+computer they already own, for the cost of electricity (~$0.07/task). MiniCPM5-15B-A2.5B
+(intelligence 10) needs only a $400 Pixel 9 for local weights and costs about
+$0.015/task in electricity on the measurement rig.
 
 ## APPENDIX 1: All the differences between AA's plots and mine
 
@@ -179,11 +191,14 @@ $0.012/task in electricity on the measurement rig.
 - Majorana-1 (an extreme Inkling 2 Mini quant) is not scored by AA. Using intelligence
   score and tokens per task from Inkling, since _allegedly_ quantization doesn't hurt
   performance.
-- MiniCPM5-15B-A2.5B is scored by AA, but AA publishes no cost split for these free
-  open weights; its 640k input tokens/task are the median of the AA-published mixes
-  of the three comparators on its model card.
-- Ling 3.2 Flash is scored by AA, but AA publishes no cost split; its input and cache
-  token mix is carried over from Ling 3.1 Flash 1019.
+- MiniCPM5-15B-A2.5B was scored by AA, and AA never published a cost split for these
+  free open weights; its 640k input tokens/task are the median of the AA-published mixes
+  of the three comparators on its model card. AA stopped scoring it outright in the
+  December 2026 refresh, so score and mix are its last published numbers, carried onto
+  the current index by the median shift of the records AA did republish (see above).
+- Ling 3.2 Flash was scored by AA (likewise frozen and carried over by the median
+  shift), but AA never published a cost split; its input and cache token mix is carried
+  over from Ling 3.1 Flash 1019.
 
 ## APPENDIX 2: Cost calculation for datacenter models
 
@@ -203,7 +218,7 @@ output tokens = AA $/task[output] / AA sticker output price
 ```
 
 An agentic task caches aggressively, so most input tokens are cache hits. Opus 5.5 at
-max effort, for example, spends 23.7M cached input tokens against 458k uncached ones.
+max effort, for example, spends 30.0M cached input tokens against 541k uncached ones.
 
 **Step 2 — OpenRouter's real prices.** The spot price of the cheapest provider is far
 too volatile to plot (it moves wildly within hours), and the cheapest provider is

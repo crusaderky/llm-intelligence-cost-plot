@@ -102,6 +102,21 @@ matplotlib.use("agg")  # Agg gives us a measurable renderer; we still save SVG
 # produces a byte-identical SVG that git sees as clean.
 matplotlib.rcParams["svg.hashsalt"] = "llm-intelligence-cost-plot"
 
+
+class _PosterLocator(MultipleLocator):
+    """MultipleLocator with matplotlib's 1000-tick guard lifted.
+
+    The all-models view draws one gridline and label per $0.05 (see PlotSpec.
+    xtick_step), which is what makes its SVG the 158000pt-wide "Keep scrolling"
+    poster. AA's Dec 2026 repricing pushed the priciest model from $47 to $60, so
+    that step now asks for 1204 ticks and matplotlib warns about every pass over
+    the axis. It still draws them, so raise the guard rather than coarsen the
+    poster's axis (which would silently change the joke's spacing).
+    """
+
+    MAXTICKS = 5000
+
+
 # --- knobs -----------------------------------------------------------------
 FIG_W, FIG_H = 26, 14  # inches
 DPI = 100
@@ -146,10 +161,22 @@ ORDER_X_PX = 10
 # reason the repair rounds already found).
 SETTLE_MAX_PX = 200
 
-# Bottom of the high-intelligence plot
+# Bottom of the high-intelligence plot, left on AA's published scale rather than
+# followed through its Dec 2026 rescale. 49 models became 46: Ernie-5.5-flash-preview
+# rescored 31.3 -> 28.9, and GLM-5.3 (31.6) and Ling 3.2 Flash (32.7) -- unscored by AA
+# in that refresh, and here rescaled to the current index like every other frozen row
+# -- land at 29.0 and 30.0. Dropping the floor to 28.5, the proportional 31 x 0.9199,
+# would readmit exactly those three and nothing else (the next candidate sits at 28.2),
+# but then the bar is no longer a score AA publishes.
 HIGH_INTELLIGENCE_THRESHOLD = 31
-# Right edge of the low cost plot
-LOW_COST_THRESHOLD = 0.60
+HIGH_INTELLIGENCE_THRESHOLD = 31
+# Right edge of the low cost plot. AA's Dec 2026 rescale raised the published cost per
+# task by 10-48% (median 1.2031), which pushed four of the 29 cheap models past $0.60;
+# 0.80 = 0.60 x that median restores the old count (29: all 28 survivors plus Hy4, which
+# sat $0.67 before). The next model up is $0.834, so there is headroom either way. The
+# twelve unscored rows whose frozen cost splits were scaled by the same median all stay
+# well under the line (the priciest is MiniMax-M3.1-Flash at $0.61).
+LOW_COST_THRESHOLD = 0.80
 
 
 # Candidate label positions: (dx, dy) in points, plus alignment.
@@ -310,6 +337,20 @@ LABEL_PINS: dict[tuple[str, str], tuple[float, float, str, str]] = {
     # clear of Claude Opus 5.5 (low)'s dot, which sits one step above and to the
     # right of this model's own dot.
     ("high_intelligence", "Claude Haiku 5.5 (xhigh)"): (40, 30, "left", "bottom"),
+    # AA's Dec 2026 repricing raised the cheap models' prices, so the $0-$1 strip
+    # between the 31-point floor and 34 now carries five labels (Mistral 5 Nano,
+    # Hy4, GPT-6.1 Terra (medium), Claude Opus 5.5 (low), GLM-5.3) and the search
+    # ran out of rows: Hy4 landed on top of Mistral 5 Nano. Three pins, each one
+    # its dot's own height, unpack the whole pile -- every label in the corner now
+    # sits next to its own dot, leaders and all.
+    ("high_intelligence", "Hy4"): (12, 0, "left", "center"),
+    # Its dot at 35.9 is the last one above the pile; parked below-right of it, the
+    # label frees the row it was blocking, which is where GPT-6.1 Terra (medium)
+    # then places itself without a pin.
+    ("high_intelligence", "GPT-6.2 Sol (low)"): (14, -6, "left", "top"),
+    # East of its dot at 37.1. Left unpinned it drops into the pile and its leader
+    # threads GPT-6.2 Sol (low)'s dot, so it reads as that model's.
+    ("high_intelligence", "Muse Ember 1.1"): (10, 0, "left", "center"),
 }
 
 # Colored vector icons that stand in for the ⚡ emoji: matplotlib cannot render
@@ -2304,7 +2345,7 @@ def _make_datacenter_plot(
                     zorder=0,
                 )
             )
-    ax.xaxis.set_major_locator(MultipleLocator(spec.get_xtick_step(fmt)))
+    ax.xaxis.set_major_locator(_PosterLocator(spec.get_xtick_step(fmt)))
     ax.xaxis.set_major_formatter(FormatStrFormatter(spec.xtick_format))
     ax.yaxis.set_major_locator(MultipleLocator(1))
 
