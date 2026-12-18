@@ -304,21 +304,6 @@ hardware_bom = "RTX_5060TI_PC_64GB"
 [[models]]
 kind = "model"
 publisher = "Meta"
-name = "Muse Spark 1.3"
-intelligence = 36.6172039139368
-provider_type = "datacenter"
-aa_page_slug = "muse-spark-1-3"
-aa_record_name = "Muse Spark 1.3 (Max)"
-aa_derived = false
-aa_cost_per_task = [0.2848644588586805, 0.3872337907751061, 1.7136831361769378]
-aa_sticker_price = [1.25, 4.25, 0.15]
-or_slug = "meta/muse-spark-1.3-20260902"
-or_eff_input_price = 0.3991
-or_eff_output_price = 4.25
-
-[[models]]
-kind = "model"
-publisher = "Meta"
 name = "Muse Wonder"
 intelligence = 43.7263377513583
 provider_type = "datacenter"
