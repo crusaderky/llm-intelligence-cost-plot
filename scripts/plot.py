@@ -173,9 +173,10 @@ HIGH_INTELLIGENCE_THRESHOLD = 31
 # Right edge of the low cost plot. AA's Dec 2026 rescale raised the published cost per
 # task by 10-48% (median 1.2031), which pushed four of the 29 cheap models past $0.60;
 # 0.80 = 0.60 x that median restores the old count (29: all 28 survivors plus Hy4, which
-# sat $0.67 before). The next model up is $0.834, so there is headroom either way. The
-# twelve unscored rows whose frozen cost splits were scaled by the same median all stay
-# well under the line (the priciest is MiniMax-M3.1-Flash at $0.61).
+# sat $0.67 before). The refresh and the new models bring the count to 32; the next model
+# up is Claude Haiku 5.5 (low) at $0.808, so there is still headroom. The eleven unscored
+# rows whose frozen cost splits were scaled by the same median all stay well under the
+# line (the priciest is MiniMax-M3.1-Flash at $0.61).
 LOW_COST_THRESHOLD = 0.80
 
 
@@ -332,25 +333,27 @@ CANDIDATES = [
 LABEL_PINS: dict[tuple[str, str], tuple[float, float, str, str]] = {
     # $1.21, index 35.8, in the left-edge pile: its automatic slot is four
     # intelligence units above the dot, its leader threading the Muse/Haiku
-    # labels. North-east puts it in the free row directly over Claude Opus 5.5
+    # labels. North-east puts it in the free row directly over Claude Opus 5.6
     # (low)'s label; the 30px lift (rather than the usual 24) keeps that leader
-    # clear of Claude Opus 5.5 (low)'s dot, which sits one step above and to the
+    # clear of Claude Opus 5.6 (low)'s dot, which sits one step above and to the
     # right of this model's own dot.
     ("high_intelligence", "Claude Haiku 5.5 (xhigh)"): (40, 30, "left", "bottom"),
-    # AA's Dec 2026 repricing raised the cheap models' prices, so the $0-$1 strip
-    # between the 31-point floor and 34 now carries five labels (Mistral 5 Nano,
-    # Hy4, GPT-6.1 Terra (medium), Claude Opus 5.5 (low), GLM-5.3) and the search
-    # ran out of rows: Hy4 landed on top of Mistral 5 Nano. Three pins, each one
-    # its dot's own height, unpack the whole pile -- every label in the corner now
-    # sits next to its own dot, leaders and all.
+    # The $0-$1 strip between the 31-point floor and 37 carries a dozen labels;
+    # Hy4 unpinned lands on Mistral 5 Nano. Its own dot's height keeps the pair
+    # legible.
     ("high_intelligence", "Hy4"): (12, 0, "left", "center"),
-    # Its dot at 35.9 is the last one above the pile; parked below-right of it, the
-    # label frees the row it was blocking, which is where GPT-6.1 Terra (medium)
-    # then places itself without a pin.
-    ("high_intelligence", "GPT-6.2 Sol (low)"): (14, -6, "left", "top"),
+    # Pinned far to the right of its dot at 35.9, just below the Step 5 label: left
+    # automatic it shares a row with DeepSeek V4.1 Flash 1214 and Mistral 5 Flash,
+    # all three dots piled within $0.4. The long leader is what pairs them.
+    ("high_intelligence", "GPT-6.2 Sol (low)"): (170, 15, "left", "bottom"),
     # East of its dot at 37.1. Left unpinned it drops into the pile and its leader
     # threads GPT-6.2 Sol (low)'s dot, so it reads as that model's.
-    ("high_intelligence", "Muse Ember 1.1"): (10, 0, "left", "center"),
+    ("high_intelligence", "Muse Ember 1.1 (max)"): (10, 0, "left", "center"),
+    # The new Ember rung and GPT-6.1 Terra (medium) both want the 33.5 row;
+    # dropping it below-right of its dot leaves that row to Terra.
+    ("high_intelligence", "Muse Ember 1.1 (high)"): (10, -15, "left", "top"),
+    # Right of its dot at 32, clear of the Hy4 label above it.
+    ("high_intelligence", "Mistral 5 Nano"): (10, 0, "left", "center"),
 }
 
 # Colored vector icons that stand in for the ⚡ emoji: matplotlib cannot render
@@ -2656,7 +2659,7 @@ def make_bar_plot(spec, models):
     main has already collapsed the effort variants of a spec with
     one_per_model (see _one_per_model), so one bar is one model; each effort
     level burns a different mix of input and output tokens, so a family's Δ
-    really does spread (Sonnet 5.5 is +42% at medium and +86% at max) and the
+    really does spread (Sonnet 5.6 is +78% at medium and +205% at max) and the
     bar reports the smartest variant's. The tag is stripped from the label here
     too, for the same one-name-one-model reason.
     """

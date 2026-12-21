@@ -1,6 +1,6 @@
 # LLMs: Intelligence vs. cost
 
-**Last updated:** 2026-12-18
+**Last updated:** 2026-12-21
 
 [ArtificialAnalysis](https://artificialanalysis.ai) is a website that benchmarks the
 intelligence of various LLM models. They publish a headline _Intelligence Index_, which
@@ -68,19 +68,9 @@ cost per task moved up by 10-48%.
 Models in grey with a strikethrough are not offered to the public yet: no datacenter
 endpoint on the price plots, no downloadable weights on the hardware plot.
 
-Models whose positions rely on data ArtificialAnalysis has not published are drawn as
-hollow circles; their scores or token mixes are extrapolated or estimated (the details
-are in the list of differences below). The December 2026 index refresh also stopped
-scoring twelve records this page plots — MiniCPM5-15B-A2.5B, LFM3-1.7B, Qwen3.8-27B,
-both Qwen3.8-Flash rows, the Qwen4-35B-A3B (high) rung, GLM-5.3, Gemini 3.8 Flash,
-Step 5 Preview, MiMo-V2.6-Flash, MiniMax-M3.1-Flash and Ling 3.2 Flash — while still
-listing the models themselves. Those twelve keep their last published values, but left
-as they were they would have sat on the superseded scale, ~8% too intelligent and ~17%
-too cheap next to everything AA did rescore. So each was carried over by the median
-shift of the 66 records AA did republish: intelligence x 0.919885107294, and the cost
-split (hence the token mix and the price per task) x 1.203095945644. Both factors are
-recorded in data.toml next to the numbers they produced, and the OpenRouter prices were
-refreshed as usual, so what is estimated here is the task's size, not its rate.
+Models whose positions rely on data ArtificialAnalysis has not published are
+drawn as hollow circles; their scores or token mixes are extrapolated or
+estimated (the details are in the list of differences below).
 
 <a href="https://raw.githubusercontent.com/crusaderky/llm-intelligence-cost-plot/main/plots/high_intelligence.svg"><img src="plots/high_intelligence.png" alt="Intelligence vs. Price per Task (High Intelligence)"></a>
 
@@ -131,7 +121,7 @@ their up-front hardware cost grows very rapidly. See component-level breakdown i
 | 12 GB unified | [Google Pixel 9](Hardware_BOM.md#mobile-phone--12-gb-unified) | $400 | Majorana-1<br>MiniCPM5-15B-A2.5B |
 | 16 GB unified | [Ryzen AI 300/400 laptop (Strix/Gorgon Point)](Hardware_BOM.md#ryzen-ai-300400-laptop-strixgorgon-point--16-gb-unified) | $700 | Inkling 2 Mini (SQ-10 on [Strata](https://github.com/Niko1221/Strata)) |
 | 32 GB unified | [Ryzen AI 300/400 laptop (Strix/Gorgon Point)](Hardware_BOM.md#ryzen-ai-300400-laptop-strixgorgon-point--32-gb-unified) | $1,170 | Qwen4-35B-A3B (IQ4_XS on [Strata](https://github.com/Niko1221/Strata))<br>Inkling 2 Mini (IQ3-S on [Strata](https://github.com/Niko1221/Strata)) |
-| 24 GB VRAM + 32 GB host | [PC with RTX 3090](Hardware_BOM.md#pc-with-rtx-3090--24-gb-vram--32-gb-host) | $2,528 (used) | Qwen-3.8-27B (IQ4) |
+| 24 GB VRAM + 32 GB host | [PC with RTX 3090](Hardware_BOM.md#pc-with-rtx-3090--24-gb-vram--32-gb-host) | $2,528 (used) | Qwen-3.8-27B (IQ4)<br>Muse Glimmer 1.5 |
 | 16 GB VRAM + 64 GB host | [PC with RTX 5060 Ti](Hardware_BOM.md#pc-with-rtx-5060-ti--16-gb-vram--64-gb-host) | $1,940 (used) | Qwen3.8-Flash (Q3 on [Strata](https://github.com/Niko1221/Strata))<br>Hy4-flash (2.76 bpw on [Project Maya](https://github.com/mw00/project-maya))<br>Mistral 5 Nano |
 | 24 GB VRAM + 128 GB host | [PC with RTX 3090](Hardware_BOM.md#pc-with-rtx-3090--24-gb-vram--128-gb-host) | $3,129 (used) | DeepSeek V4.1 Flash (IQ1 on [Project Maya](https://github.com/mw00/project-maya) / [Xolotl](https://github.com/Indras-Mirror/Xolotl))<br>Any model from the 128 GB unified row below |
 | 48 GB VRAM + 256 GB host | [Epyc DDR4 PC with 2x RTX 3090](Hardware_BOM.md#epyc-ddr4-pc--48-gb-vram--256-gb-host) | $7,318 (used) | Step 5 (Q3)<br>DeepSeek V4.1 Flash (Q2 on [Project Maya](https://github.com/mw00/project-maya) / [Xolotl](https://github.com/Indras-Mirror/Xolotl))<br>Ling 3.2 Flash (IQ3)<br>MiniMax M3.1 Flash (Q3)|
@@ -157,20 +147,21 @@ even for large
 corporations](https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-cost-crisis-hits-tech-giants-as-employee-tokenmaxxing-backfires-agentic-ai-eats-up-to-1000x-more-tokens-than-standard-ai-sparks-corporate-pullback-at-microsoft-meta-and-amazon),
 while the latter can be as cheap as a mobile phone subscription.
 
-How much extra intelligence emptying the wallet purchases obeys the law of diminishing
-returns: while a top-tier engineer or scientist is probably going to be able to
-appreciate how much better Claude Fable 5.2 at max effort (intelligence score 62,
-$60.04/task) is compared to GPT-6.2 Sol at xhigh effort (intelligence 52, $0.97/task —
-62x cheaper), most people will have a hard time doing so. Going further down, Hy4-flash
-(intelligence 22, $0.070/task — _over 860 times cheaper than Fable_) is visibly less
-capable when you give it very sophisticated tasks, like one-shotting a whole coding
-project on its own, but it remains _enough_ for 90% of what people actually need. Even
-the highly specialized engineers and scientists mentioned above don't actually need the
-extra intelligence for a lot of what they do. Finally, an enthusiast gamer can run
-Mistral 5 Nano (intelligence 33) or Qwen3.8-Flash (intelligence 26) or Hy4-flash on a
-computer they already own, for the cost of electricity (~$0.07/task). MiniCPM5-15B-A2.5B
-(intelligence 10) needs only a $400 Pixel 9 for local weights and costs about
-$0.015/task in electricity on the measurement rig.
+How much extra intelligence emptying the wallet purchases obeys the law of
+diminishing returns: while a top-tier engineer or scientist is probably going to
+be able to appreciate how much better Claude Opus 5.6 at max effort
+(intelligence score 65, $25.33/task) is compared to GPT-6.2 Sol at xhigh effort
+(intelligence 52, $1.01/task — 25x cheaper), most people will have a hard time
+doing so. Going further down, Hy4-flash (intelligence 22, $0.069/task — _over
+360 times cheaper than Opus_) is visibly less capable when you give it very
+sophisticated tasks, like one-shotting a whole coding project on its own, but it
+remains _enough_ for 90% of what people actually need. Even the highly
+specialized engineers and scientists mentioned above don't actually need the
+extra intelligence for a lot of what they do. Finally, an enthusiast gamer can
+run Mistral 5 Nano (intelligence 33), Muse Glimmer 1.5 (intelligence 31) or
+Qwen3.8-Flash (intelligence 26) on a computer they already own, for the cost of
+electricity. MiniCPM5-15B-A2.5B (intelligence
+10) runs on a $400 mobile phone.
 
 ## APPENDIX 1: All the differences between AA's plots and mine
 
@@ -191,14 +182,11 @@ $0.015/task in electricity on the measurement rig.
 - Majorana-1 (an extreme Inkling 2 Mini quant) is not scored by AA. Using intelligence
   score and tokens per task from Inkling, since _allegedly_ quantization doesn't hurt
   performance.
-- MiniCPM5-15B-A2.5B was scored by AA, and AA never published a cost split for these
-  free open weights; its 640k input tokens/task are the median of the AA-published mixes
-  of the three comparators on its model card. AA stopped scoring it outright in the
-  December 2026 refresh, so score and mix are its last published numbers, carried onto
-  the current index by the median shift of the records AA did republish (see above).
-- Ling 3.2 Flash was scored by AA (likewise frozen and carried over by the median
-  shift), but AA never published a cost split; its input and cache token mix is carried
-  over from Ling 3.1 Flash 1019.
+- The AA Intelligence Index 5.1 stopped scoring several records —
+  MiniCPM5-15B-A2.5B, LFM3-1.7B, Qwen3.8-27B, both Qwen3.8-Flash rows, GLM-5.3,
+  Gemini 3.8 Flash, Step 5 Preview, MiMo-V2.6-Flash and MiniMax-M3.1-Flash. These
+  models keep their last published value, rescaled by the median shift from the
+  5.0 to 5.1 index.
 
 ## APPENDIX 2: Cost calculation for datacenter models
 
@@ -217,8 +205,8 @@ input tokens  = AA $/task[input] + AA $/task[cached input], each divided by its 
 output tokens = AA $/task[output] / AA sticker output price
 ```
 
-An agentic task caches aggressively, so most input tokens are cache hits. Opus 5.5 at
-max effort, for example, spends 30.0M cached input tokens against 541k uncached ones.
+An agentic task caches aggressively, so most input tokens are cache hits. Opus 5.6 at
+max effort, for example, spends 24.3M cached input tokens against 672k uncached ones.
 
 **Step 2 — OpenRouter's real prices.** The spot price of the cheapest provider is far
 too volatile to plot (it moves wildly within hours), and the cheapest provider is
