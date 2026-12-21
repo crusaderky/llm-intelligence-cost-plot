@@ -240,7 +240,7 @@ kind = "model"
 publisher = "DeepSeek"
 name = "DeepSeek V4.1 Flash 1214 (UD-IQ1_M)"
 # Intelligence: MXFP4 * 85.7 / 87.8 (per Unsloth tests)
-intelligence = 39.670340171335155
+intelligence = 36.7686701340013
 provider_type = "local"
 aa_page_slug = "deepseek-v4-1-flash"
 aa_record_name = "DeepSeek V4.1 Flash 1214 (Max)"
