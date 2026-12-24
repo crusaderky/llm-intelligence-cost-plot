@@ -1,6 +1,6 @@
 # LLMs: Intelligence vs. cost
 
-**Last updated:** 2026-12-21
+**Last updated:** 2026-12-24
 
 [ArtificialAnalysis](https://artificialanalysis.ai) is a website that benchmarks the
 intelligence of various LLM models. They publish a headline _Intelligence Index_, which
@@ -61,9 +61,7 @@ A good rule of thumb for reading the intelligence axis: a one-point difference i
 unlikely to be noticeable by most, while a 5-point gap is substantial. It's important to
 point out that an intelligence score of 31, which is the rock bottom in this first plot,
 is roughly what the smartest models in the world in April 2026, GPT-5.5 and Opus 4.7,
-could deliver. That comparison is approximate: AA republished its index in December
-2026, and every score it still publishes moved down by 4-18% at the same time as its
-cost per task moved up by 10-48%.
+could deliver.
 
 Models in grey with a strikethrough are not offered to the public yet: no datacenter
 endpoint on the price plots, no downloadable weights on the hardware plot.
@@ -101,10 +99,11 @@ absent as they have no sticker price to compare with.
 
 ## Running locally
 
-Up to a certain point, one can argue that the cost of hardware is zero. Qwen3.8-Flash,
-Hy4-flash and Mistral 5 Nano need, as a minimum, 16 GB VRAM and 64 GB host RAM to run
-locally, which doubles as a very desirable general purpose/gaming PC costing ~$1,900
-with used GPU and memory; less when the whole machine is bought used.
+Up to a certain point, one can argue that the cost of hardware is zero.
+Hy4.1-flash, Qwen3.8-Flash, and Mistral 5 Nano need, as a minimum, 16 GB VRAM
+and 64 GB host RAM to run locally, which doubles as a very desirable general
+purpose/gaming PC costing ~$1,900 with used GPU and memory; less when the whole
+machine is bought used.
 
 However, not including the cost of hardware stops being defensible once you upgrade
 beyond 64 GB RAM, as almost nobody needs that much RAM if not for AI. Once you factor in
@@ -122,7 +121,7 @@ their up-front hardware cost grows very rapidly. See component-level breakdown i
 | 16 GB unified | [Ryzen AI 300/400 laptop (Strix/Gorgon Point)](Hardware_BOM.md#ryzen-ai-300400-laptop-strixgorgon-point--16-gb-unified) | $700 | Inkling 2 Mini (SQ-10 on [Strata](https://github.com/Niko1221/Strata)) |
 | 32 GB unified | [Ryzen AI 300/400 laptop (Strix/Gorgon Point)](Hardware_BOM.md#ryzen-ai-300400-laptop-strixgorgon-point--32-gb-unified) | $1,170 | Qwen4-35B-A3B (IQ4_XS on [Strata](https://github.com/Niko1221/Strata))<br>Inkling 2 Mini (IQ3-S on [Strata](https://github.com/Niko1221/Strata)) |
 | 24 GB VRAM + 32 GB host | [PC with RTX 3090](Hardware_BOM.md#pc-with-rtx-3090--24-gb-vram--32-gb-host) | $2,528 (used) | Qwen-3.8-27B (IQ4)<br>Muse Glimmer 1.5 |
-| 16 GB VRAM + 64 GB host | [PC with RTX 5060 Ti](Hardware_BOM.md#pc-with-rtx-5060-ti--16-gb-vram--64-gb-host) | $1,940 (used) | Qwen3.8-Flash (Q3 on [Strata](https://github.com/Niko1221/Strata))<br>Hy4-flash (2.76 bpw on [Project Maya](https://github.com/mw00/project-maya))<br>Mistral 5 Nano |
+| 16 GB VRAM + 64 GB host | [PC with RTX 5060 Ti](Hardware_BOM.md#pc-with-rtx-5060-ti--16-gb-vram--64-gb-host) | $1,940 (used) | Qwen3.8-Flash (Q3 on [Strata](https://github.com/Niko1221/Strata))<br>Hy4.1-flash (2.76 bpw on [Project Maya](https://github.com/mw00/project-maya))<br>Mistral 5 Nano |
 | 24 GB VRAM + 128 GB host | [PC with RTX 3090](Hardware_BOM.md#pc-with-rtx-3090--24-gb-vram--128-gb-host) | $3,129 (used) | DeepSeek V4.1 Flash (IQ1 on [Project Maya](https://github.com/mw00/project-maya) / [Xolotl](https://github.com/Indras-Mirror/Xolotl))<br>Any model from the 128 GB unified row below |
 | 48 GB VRAM + 256 GB host | [Epyc DDR4 PC with 2x RTX 3090](Hardware_BOM.md#epyc-ddr4-pc--48-gb-vram--256-gb-host) | $7,318 (used) | Step 5 (Q3)<br>DeepSeek V4.1 Flash (Q2 on [Project Maya](https://github.com/mw00/project-maya) / [Xolotl](https://github.com/Indras-Mirror/Xolotl))<br>Ling 3.2 Flash (IQ3)<br>MiniMax M3.1 Flash (Q3)|
 | 96 GB unified | [Mac Studio M5 Ultra 96 GB](Hardware_BOM.md#mac-studio-m5-ultra--96-gb-unified) | $5,499 | Qwen3.8-Flash (Q4 on [DwarfStar](https://dwarfstar.sh/)) |
@@ -130,8 +129,8 @@ their up-front hardware cost grows very rapidly. See component-level breakdown i
 | 192 GB unified | [Gorgon Halo](Hardware_BOM.md#gorgon-halo--192-gb-unified) | $6,199 | DeepSeek V4.1 Flash (IQ2)<br>Ernie-5.5-flash-preview (IQ3)<br>MiniMax M3.1 Flash (IQ3)<br>Mistral 5 Flash |
 | 256 GB unified | [2x Strix Halo](Hardware_BOM.md#2x-strix-halo--256-gb-unified) | $6,213 | DeepSeek V4.1 Flash (Q2 on [StrixFold](https://github.com/Shoestring-dev/StrixFold)) / [Gufo](https://github.com/gufo-org/gufo/) |
 | 256 GB unified | [Mac Studio M5 Ultra 256 GB](Hardware_BOM.md#mac-studio-m5-ultra--256-gb-unified)<br>[2x DGX Spark](Hardware_BOM.md#2x-dgx-spark--256-gb-unified) | $10,799<br>$12,214 | Same as the 256 GB Epyc build above |
-| 384 GB unified | [3x DGX Spark](Hardware_BOM.md#3x-dgx-spark--384-gb-unified) | $18,321 | Hy4 (IQ3)<br>GLM-5.3/5.4 (IQ4)<br>DeepSeek V4.1 Flash (MXFP4)<br>Ling 3.2 Flash (NVFP4)<br>MiMo-v2.6-Pro (3.0 bpw) |
-| 512 GB unified | [4x DGX Spark](Hardware_BOM.md#4x-dgx-spark--512-gb-unified) | $24,428 | Amazon Ergo (3.3bpw)<br>Step 5 (NVFP4)<br>Hy4 (Q4)<br>GLM-5.3/5.4 (NVFP4) |
+| 384 GB unified | [3x DGX Spark](Hardware_BOM.md#3x-dgx-spark--384-gb-unified) | $18,321 | Hy4 (IQ3)<br>GLM-5.4 (IQ4)<br>DeepSeek V4.1 Flash (MXFP4)<br>Ling 3.2 Flash (NVFP4)<br>MiMo-v2.6-Pro (3.0 bpw) |
+| 512 GB unified | [4x DGX Spark](Hardware_BOM.md#4x-dgx-spark--512-gb-unified) | $24,428 | Amazon Ergo (3.3bpw)<br>Step 5 (NVFP4)<br>Hy4 (Q4)<br>GLM-5.4 (NVFP4) |
 | 1 TB unified | [8x DGX Spark + QSFP-DD switch](Hardware_BOM.md#8x-dgx-spark--qsfp-dd-switch--1-tb-unified) | $49,647 | MiniMax-M4 (3.0 bpw)<br>Kimi K3.1 Pro (3.0 bpw) |
 
 In this plot, the X axis is the upfront expense. Running electricity prices are
@@ -150,18 +149,18 @@ while the latter can be as cheap as a mobile phone subscription.
 How much extra intelligence emptying the wallet purchases obeys the law of
 diminishing returns: while a top-tier engineer or scientist is probably going to
 be able to appreciate how much better Claude Opus 5.6 at max effort
-(intelligence score 65, $25.33/task) is compared to GPT-6.2 Sol at xhigh effort
-(intelligence 52, $1.01/task — 25x cheaper), most people will have a hard time
-doing so. Going further down, Hy4-flash (intelligence 22, $0.069/task — _over
+(intelligence score 65, $21.81/task) is compared to GPT-6.2 Sol at xhigh effort
+(intelligence 52, $1.03/task — 21x cheaper), most people will have a hard time
+doing so. Going further down, Hy4.1-flash (intelligence 36, $0.059/task — _over
 360 times cheaper than Opus_) is visibly less capable when you give it very
 sophisticated tasks, like one-shotting a whole coding project on its own, but it
 remains _enough_ for 90% of what people actually need. Even the highly
 specialized engineers and scientists mentioned above don't actually need the
 extra intelligence for a lot of what they do. Finally, an enthusiast gamer can
-run Mistral 5 Nano (intelligence 33), Muse Glimmer 1.5 (intelligence 31) or
+run Mistral 5 Nano (intelligence 34), Muse Glimmer 1.5 (intelligence 31) or
 Qwen3.8-Flash (intelligence 26) on a computer they already own, for the cost of
 electricity. MiniCPM5-15B-A2.5B (intelligence
-10) runs on a $400 mobile phone.
+10\) runs on a $400 mobile phone.
 
 ## APPENDIX 1: All the differences between AA's plots and mine
 
@@ -176,17 +175,20 @@ electricity. MiniCPM5-15B-A2.5B (intelligence
   effort levels.
 - Extrapolated heavily quantized DeepSeek that fits on a 128GB PC from [Unsloth
   benchmarks](https://unsloth.ai/docs/models/deepseek-v4.1-flash).
+- Hy4.1-flash is not on AA yet. Its intelligence and price are regressed from
+  Tencent's WorkIndex 2.0 chart score against DeepSeek V4.1 Flash 1214,
+  Hy4-flash, and Hy4.
 - Extrapolated intelligence for Gemini 3.5 Flash using benchmarks of Gemini 3.5
   Flash-Lite and Gemini 3.8 Flash; arbitrarily assumed same tok/task as Gemini 3.8
   Flash.
 - Majorana-1 (an extreme Inkling 2 Mini quant) is not scored by AA. Using intelligence
   score and tokens per task from Inkling, since _allegedly_ quantization doesn't hurt
   performance.
-- The AA Intelligence Index 5.1 stopped scoring several records —
-  MiniCPM5-15B-A2.5B, LFM3-1.7B, Qwen3.8-27B, both Qwen3.8-Flash rows, GLM-5.3,
-  Gemini 3.8 Flash, Step 5 Preview, MiMo-V2.6-Flash and MiniMax-M3.1-Flash. These
+- The AA Intelligence Index 5.1.1 stopped scoring several records —
+  MiniCPM5-15B-A2.5B, LFM3-1.7B, Qwen3.8-27B, both Qwen3.8-Flash rows, Gemini
+  3.8 Flash, Step 5 Preview, MiMo-V2.6-Flash and MiniMax-M3.1-Flash. These
   models keep their last published value, rescaled by the median shift from the
-  5.0 to 5.1 index.
+  5.0 to 5.1.1 index.
 
 ## APPENDIX 2: Cost calculation for datacenter models
 

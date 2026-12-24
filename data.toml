@@ -82,12 +82,12 @@ QSFP_DD_BREAKOUT_CABLE = 90  # 400G to 2x200G
 kind = "model"
 publisher = "OpenBMB"
 name = "MiniCPM5-15B-A2.5B"
-intelligence = 9.985059621479051  # frozen AA score x 0.919885107294: median Dec-2026 shift of the records AA still scores
+intelligence = 9.985059621479051  # frozen AA score x 0.919885107294: median 5.0->5.1 shift of the records AA still scores
 provider_type = "local"
 aa_page_slug = "minicpm5-15b-a2-5b"
 aa_record_name = "MiniCPM5-15B-A2.5B"
 aa_derived = false
-aa_cost_per_task = [0.7699814052121601, 0.1006281479896098, 0.0]  # frozen AA split x 1.203095945644: median Dec-2026 shift of the records AA still scores
+aa_cost_per_task = [0.7699814052121601, 0.1006281479896098, 0.0]  # frozen AA split x 1.203095945644: median 5.0->5.1 shift of the records AA still scores
 aa_sticker_price = [1.0, 1.0, 1.0]
 local_speed = [5631, 170]
 hardware_bom = "MOBILE_PHONE_12GB"
@@ -97,12 +97,12 @@ estimated = true  # AA no longer scores it (Dec 2026 rebuild); values frozen at 
 kind = "model"
 publisher = "Liquid AI"
 name = "LFM3-1.7B"
-intelligence = 5.513698578000052  # frozen AA score x 0.919885107294: median Dec-2026 shift of the records AA still scores
+intelligence = 5.513698578000052  # frozen AA score x 0.919885107294: median 5.0->5.1 shift of the records AA still scores
 provider_type = "local"
 aa_page_slug = "lfm3-1-7b"
 aa_record_name = "LFM3-1.7B"
 aa_derived = false
-aa_cost_per_task = [0.03304990173554324, 0.023492517414124357, 0.15182089260435477]  # frozen AA split x 1.203095945644: median Dec-2026 shift of the records AA still scores
+aa_cost_per_task = [0.03304990173554324, 0.023492517414124357, 0.15182089260435477]  # frozen AA split x 1.203095945644: median 5.0->5.1 shift of the records AA still scores
 aa_sticker_price = [0.08, 0.2, 0.02]
 local_speed = [14000, 250]
 hardware_bom = "MOBILE_PHONE_4GB"
@@ -112,12 +112,12 @@ estimated = true  # AA no longer scores it (Dec 2026 rebuild); values frozen at 
 kind = "model"
 publisher = "Alibaba"
 name = "Qwen4-35B-A3B (xhigh)"
-intelligence = 23.9178322499536
+intelligence = 23.9683373004586
 provider_type = "local"
 aa_page_slug = "qwen4-35b-a3b"
 aa_record_name = "Qwen4 35B A3B (Xhigh)"
 aa_derived = false
-aa_cost_per_task = [0.5316376751858636, 0.10032386711564503, 0.07629328527578867]
+aa_cost_per_task = [0.5143227307511232, 0.10019452003512555, 0.0736682383270062]
 aa_sticker_price = [0.06, 0.36, 0.003]
 local_speed = [4465, 253]  # Strata on RTX 3090
 hardware_bom = "STRIX_POINT_32GB"
@@ -126,12 +126,12 @@ hardware_bom = "STRIX_POINT_32GB"
 kind = "model"
 publisher = "Alibaba"
 name = "Qwen3.8-27B"
-intelligence = 18.496015421569606  # frozen AA score x 0.919885107294: median Dec-2026 shift of the records AA still scores
+intelligence = 18.496015421569606  # frozen AA score x 0.919885107294: median 5.0->5.1 shift of the records AA still scores
 provider_type = "local"
 aa_page_slug = "qwen3-8-27b"
 aa_record_name = "Qwen3.8 27B (Xhigh)"
 aa_derived = false
-aa_cost_per_task = [2.4312603487297215, 0.3970802207666602, 1.421343704015596]  # frozen AA split x 1.203095945644: median Dec-2026 shift of the records AA still scores
+aa_cost_per_task = [2.4312603487297215, 0.3970802207666602, 1.421343704015596]  # frozen AA split x 1.203095945644: median 5.0->5.1 shift of the records AA still scores
 aa_sticker_price = [0.5, 3.0, 0.1]
 local_speed = [1300, 66]
 hardware_bom = "RTX_3090_PC_32GB"
@@ -142,12 +142,12 @@ estimated = true  # AA no longer scores it (Dec 2026 rebuild); values frozen at 
 kind = "model"
 publisher = "Alibaba"
 name = "Qwen3.8-Flash"
-intelligence = 26.19280170530682  # frozen AA score x 0.919885107294: median Dec-2026 shift of the records AA still scores
+intelligence = 26.19280170530682  # frozen AA score x 0.919885107294: median 5.0->5.1 shift of the records AA still scores
 provider_type = "local"
 aa_page_slug = "qwen3-8-flash-next"
 aa_record_name = "Qwen3.8-Flash-Next"
 aa_derived = false
-aa_cost_per_task = [0.09007144818220905, 0.08363727178448772, 0.5139259139700605]  # frozen AA split x 1.203095945644: median Dec-2026 shift of the records AA still scores
+aa_cost_per_task = [0.09007144818220905, 0.08363727178448772, 0.5139259139700605]  # frozen AA split x 1.203095945644: median 5.0->5.1 shift of the records AA still scores
 aa_sticker_price = [0.15, 0.47, 0.016]
 local_speed = [1480, 55]
 hardware_bom = "RTX_5060TI_PC_64GB"
@@ -158,16 +158,16 @@ estimated = true  # AA no longer scores it (Dec 2026 rebuild); values frozen at 
 kind = "model"
 publisher = "Alibaba"
 name = "Qwen3.8-Flash"
-intelligence = 26.19280170530682  # frozen AA score x 0.919885107294: median Dec-2026 shift of the records AA still scores
+intelligence = 26.19280170530682  # frozen AA score x 0.919885107294: median 5.0->5.1 shift of the records AA still scores
 provider_type = "datacenter"
 aa_page_slug = "qwen3-8-flash-next"
 aa_record_name = "Qwen3.8-Flash-Next"
 aa_derived = false
-aa_cost_per_task = [0.09007144818220905, 0.08363727178448772, 0.5139259139700605]  # frozen AA split x 1.203095945644: median Dec-2026 shift of the records AA still scores
+aa_cost_per_task = [0.09007144818220905, 0.08363727178448772, 0.5139259139700605]  # frozen AA split x 1.203095945644: median 5.0->5.1 shift of the records AA still scores
 aa_sticker_price = [0.15, 0.47, 0.016]
 or_slug = "qwen/qwen3.8-flash-20260826"
-or_eff_input_price = 0.07214
-or_eff_output_price = 0.47
+or_eff_input_price = 0.05145
+or_eff_output_price = 0.4695
 estimated = true  # AA no longer scores it (Dec 2026 rebuild); values frozen at 2026-12-17
 
 
@@ -175,16 +175,16 @@ estimated = true  # AA no longer scores it (Dec 2026 rebuild); values frozen at 
 kind = "model"
 publisher = "Alibaba"
 name = "Qwen4 Max"
-intelligence = 39.2375112348723
+intelligence = 39.4395314368925
 provider_type = "datacenter"
 aa_page_slug = "qwen4-max"
 aa_record_name = "Qwen4 Max"
 aa_derived = false
-aa_cost_per_task = [1.9043589302479822, 0.5404650359234683, 1.2705232681210017]
+aa_cost_per_task = [1.8739818404207291, 0.5371994468974942, 1.2385745102714554]
 aa_sticker_price = [1.5, 4.5, 0.075]
 or_slug = "qwen/qwen4-max-20261115"
-or_eff_input_price = 0.2165
-or_eff_output_price = 4.28
+or_eff_input_price = 0.2399
+or_eff_output_price = 4.285
 
 [[models]]
 kind = "model"
@@ -195,7 +195,7 @@ provider_type = "local"
 aa_page_slug = "inkling-2-mini"
 aa_record_name = "Inkling 2 Mini"
 aa_derived = false
-aa_cost_per_task = [0.10951781886652469, 0.11055385185107117, 0.4887254645900727]
+aa_cost_per_task = [0.1131620298635181, 0.11073654754371186, 0.4959473096955682]
 aa_sticker_price = [0.15, 0.5, 0.015]
 local_speed = [2027, 92]  # Strata on RTX 3090
 hardware_bom = "STRIX_POINT_16GB"
@@ -212,7 +212,7 @@ aa_page_slug = "inkling-2-mini"
 aa_record_name = "Inkling 2 Mini"
 aa_derived = false
 estimated = true
-aa_cost_per_task = [0.10951781886652469, 0.11055385185107117, 0.4887254645900727]
+aa_cost_per_task = [0.1131620298635181, 0.11073654754371186, 0.4959473096955682]
 aa_sticker_price = [0.15, 0.5, 0.015]
 local_speed = [1319, 77]  # llama.cpp fork on RTX 3090
 hardware_bom = "MOBILE_PHONE_12GB"
@@ -222,16 +222,16 @@ hardware_bom = "MOBILE_PHONE_12GB"
 kind = "model"
 publisher = "DeepSeek"
 name = "DeepSeek V4.1 Flash 1214"
-intelligence = 37.669652716048
+intelligence = 39.5650351114304
 provider_type = "datacenter"
 aa_page_slug = "deepseek-v4-1-flash"
 aa_record_name = "DeepSeek V4.1 Flash 1214 (Max)"
 aa_derived = false
-aa_cost_per_task = [0.40630021575363034, 0.2824351749166212, 0.2859912545604216]
+aa_cost_per_task = [0.491685524008765, 0.35090388291662117, 0.3298143478281761]
 aa_sticker_price = [0.3, 1.2, 0.006]
 or_slug = "deepseek/deepseek-v4.1-flash-20261214"
-or_eff_input_price = 0.01017
-or_eff_output_price = 0.4731
+or_eff_input_price = 0.01003
+or_eff_output_price = 0.4561
 hardware_bom = "2*STRIX_HALO+USB_CABLE"  # Q2
 
 [[models]]
@@ -240,13 +240,13 @@ kind = "model"
 publisher = "DeepSeek"
 name = "DeepSeek V4.1 Flash 1214 (UD-IQ1_M)"
 # Intelligence: MXFP4 * 85.7 / 87.8 (per Unsloth tests)
-intelligence = 36.7686701340013
+intelligence = 38.61871878188594
 provider_type = "local"
 aa_page_slug = "deepseek-v4-1-flash"
 aa_record_name = "DeepSeek V4.1 Flash 1214 (Max)"
 aa_derived = true
 # Output tokens per task: MXFP4 * 2.8 / 1.5 (per Unsloth tests)
-aa_cost_per_task = [0.35698079849720443, 0.46569358714388254, 0.2510181192566399]
+aa_cost_per_task = [0.491685524008765, 0.6550205814443595, 0.3298143478281761]
 aa_sticker_price = [0.3, 1.2, 0.006]
 local_speed = [320, 21]  # From Strata docs for a quant of similar size
 hardware_bom = "RTX_3090_PC_128GB"
@@ -265,87 +265,96 @@ aa_derived = false
 aa_cost_per_task = [0.5712660984513964, 0.21424431417497858, 0.40283739112247263]
 aa_sticker_price = [0.834, 2.501, 0.042]
 or_slug = "tencent/hy4-20261104"
-or_eff_input_price = 0.07197
-or_eff_output_price = 2.329
+or_eff_input_price = 0.07182
+or_eff_output_price = 2.306
 hardware_bom = "DGX_SPARK*3+QSFP112_CABLE*3"
 
+# Guesstimate - not on AA yet. Intelligence from Tencent's WorkIndex 2.0 chart
+# (https://huggingface.co/tencent/Hy4.1-flash): chart score 58.53 regressed linearly
+# on AA Intelligence Index through DeepSeek V4.1 Flash 1214 (60.40 -> 39.565) and
+# Hy4-flash (50.64 -> 22.251) gives 36.24. Cost split: Hy4-flash's AA split scaled to
+# $0.08274/task, the log-log regression of AA task cost on the chart's cost through
+# Hy4 ($0.95336 -> $1.18835) and Hy4-flash ($0.03986 -> $0.06746). Sticker prices are
+# Hy4-flash's (Hy4.1-flash is priced the same).
 [[models]]
 kind = "model"
 publisher = "Tencent"
-name = "Hy4-flash"
-intelligence = 22.2505986690725
+name = "Hy4.1-flash"
+intelligence = 36.24198151531328  # computed from: chart regression on DeepSeek V4.1 Flash 1214 and Hy4-flash
 provider_type = "datacenter"
-aa_page_slug = "tencent-hy4-flash"
-aa_record_name = "Tencent Hy4 Flash"
-aa_derived = false
-aa_cost_per_task = [0.03337795020484044, 0.01326045893542592, 0.020822264376854062]
+aa_page_slug = ""
+aa_record_name = ""
+aa_derived = true
+aa_cost_per_task = [0.04093687680768723, 0.016263484441719964, 0.025537771685235328]  # computed from: Hy4-flash AA split x 1.226464673727945
 aa_sticker_price = [0.07, 0.281, 0.003]
-or_slug = "tencent/hy4-flash"
-or_eff_input_price = 0.007525
-or_eff_output_price = 0.2696
+or_slug = "tencent/hy4.1-flash"
+or_eff_input_price = 0.005133
+or_eff_output_price = 0.2161
+estimated = true
 
 # Local version (appears on datacenter plots as electricity)
 [[models]]
 kind = "model"
 publisher = "Tencent"
-name = "Hy4-flash"
-intelligence = 22.2505986690725
+name = "Hy4.1-flash"
+intelligence = 36.24198151531328
 provider_type = "local"
-aa_page_slug = "tencent-hy4-flash"
-aa_record_name = "Tencent Hy4 Flash"
-aa_derived = false
-aa_cost_per_task = [0.03337795020484044, 0.01326045893542592, 0.020822264376854062]
+aa_page_slug = ""
+aa_record_name = ""
+aa_derived = true
+aa_cost_per_task = [0.04093687680768723, 0.016263484441719964, 0.025537771685235328]
 aa_sticker_price = [0.07, 0.281, 0.003]
 local_speed = [354, 23]
 hardware_bom = "RTX_5060TI_PC_64GB"
+estimated = true
 
 [[models]]
 kind = "model"
 publisher = "Meta"
 name = "Muse Wonder"
-intelligence = 39.8816962357532
+intelligence = 40.3102676643246
 provider_type = "datacenter"
 aa_page_slug = "muse-wonder"
 aa_record_name = "Muse Wonder (Max)"
 aa_derived = false
-aa_cost_per_task = [1.3968456791291228, 2.1636418182130095, 4.2655902694696834]
+aa_cost_per_task = [1.5261814641298115, 2.33363782903552, 4.4587502630941085]
 aa_sticker_price = [4.0, 20.0, 0.2]
 or_slug = "meta/muse-wonder-20261012"
-or_eff_input_price = 0.4796
+or_eff_input_price = 0.4888
 or_eff_output_price = 20.0
 
 [[models]]
 kind = "model"
 publisher = "Meta"
 name = "Muse Ember 1.1 (max)"
-intelligence = 37.0874483926278
+intelligence = 37.3731626783421
 provider_type = "datacenter"
 aa_page_slug = "muse-ember-1-1"
 aa_record_name = "Muse Ember 1.1 (Max)"
 aa_derived = false
-aa_cost_per_task = [0.02015407818745015, 0.037990106470146334, 0.030026914923120936]
+aa_cost_per_task = [0.02221334138677444, 0.04013778744741907, 0.030839921906386993]
 aa_sticker_price = [0.07, 0.35, 0.002]
 or_slug = "meta/muse-ember-1.1"
-or_eff_input_price = 0.00517
+or_eff_input_price = 0.006031
 or_eff_output_price = 0.3497
 
 [[models]]
 kind = "effort"
 name = "Muse Ember 1.1 (xhigh)"
-intelligence = 35.4377932903747
+intelligence = 35.7025840551655
 aa_page_slug = "muse-ember-1-1"
 aa_record_name = "Muse Ember 1.1 (Xhigh)"
 aa_derived = false
-aa_cost_per_task = [0.01690955929551893, 0.03338996406669839, 0.02298409294193498]
+aa_cost_per_task = [0.018909534379612875, 0.036222168968213536, 0.024865621725636188]
 
 [[models]]
 kind = "effort"
 name = "Muse Ember 1.1 (high)"
-intelligence = 33.5740437145038
+intelligence = 33.7883294287895
 aa_page_slug = "muse-ember-1-1"
 aa_record_name = "Muse Ember 1.1 (High)"
 aa_derived = false
-aa_cost_per_task = [0.014665591504673316, 0.028608728359088315, 0.019722480931317482]
+aa_cost_per_task = [0.015673170209285416, 0.02951450360908832, 0.020805788138198694]
 
 [[models]]
 # AA publishes intelligence and output tokens/task but no cost split.
@@ -375,8 +384,8 @@ aa_derived = false
 aa_cost_per_task = [0.04654820810996924, 0.0668047316283855, 0.6947113790586354]
 aa_sticker_price = [0.15, 0.5, 0.03]
 or_slug = "z-ai/glm-5.3-flash-20260826"
-or_eff_input_price = 0.04503
-or_eff_output_price = 0.4331
+or_eff_input_price = 0.04361
+or_eff_output_price = 0.399
 hardware_bom = "STRIX_HALO"  # IQ3_XXS
 
 [[models]]
@@ -384,30 +393,13 @@ hardware_bom = "STRIX_HALO"  # IQ3_XXS
 kind = "effort"
 name = "GLM-5.3-Flash (high)"
 # Rescaled: GLM-5.3-Flash (max) * 28.01 / 28.99
-intelligence = 26.863985353443702
+intelligence = 25.020958830011836
 aa_page_slug = "glm-5-3-flash"
 aa_record_name = "GLM-5.3-Flash"
 aa_derived = true
 # Rescaled: GLM-5.3-Flash (max) * 0.51
-aa_cost_per_task = [0.0203146991815239, 0.03422225597269121, 0.24295132028650313]
+aa_cost_per_task = [0.023739586136084314, 0.03407041313047661, 0.3543028033199041]
 estimated = true
-
-[[models]]
-kind = "model"
-publisher = "Z AI"
-name = "GLM-5.3"
-intelligence = 29.024556866071894  # frozen AA score x 0.919885107294: median Dec-2026 shift of the records AA still scores
-provider_type = "datacenter"
-aa_page_slug = "glm-5-3"
-aa_record_name = "GLM-5.3 (Max)"
-aa_derived = false
-aa_cost_per_task = [0.42295613883750355, 0.6298695988981903, 4.973800195251589]  # frozen AA split x 1.203095945644: median Dec-2026 shift of the records AA still scores
-aa_sticker_price = [1.4, 4.4, 0.26]
-or_slug = "z-ai/glm-5.3-20260816"
-or_eff_input_price = 0.2486
-or_eff_output_price = 3.319
-hardware_bom = "DGX_SPARK*3+QSFP112_CABLE*3"  # Q3_K_XL
-estimated = true  # AA no longer scores it (Dec 2026 rebuild); values frozen at 2026-12-17
 
 
 [[models]]
@@ -419,28 +411,27 @@ provider_type = "datacenter"
 aa_page_slug = "glm-5-4"
 aa_record_name = "GLM-5.4 (Max)"
 aa_derived = false
-aa_cost_per_task = [0.4392557091354635, 0.38355294709776966, 5.8015616653775455]
+aa_cost_per_task = [0.43813346847816353, 0.38234646709776965, 5.752932573299615]
 aa_sticker_price = [1.4, 4.4, 0.26]
 or_slug = "z-ai/glm-5.4"
-or_eff_input_price = 0.3558
-or_eff_output_price = 4.557
-hardware_bom = "DGX_SPARK*3+QSFP112_CABLE*3"  # same rig as GLM-5.3; weights pending
-available_local = false
+or_eff_input_price = 0.3439
+or_eff_output_price = 4.486
+hardware_bom = "DGX_SPARK*3+QSFP112_CABLE*3"  # IQ4
 
 [[models]]
 kind = "model"
 publisher = "Moonshot AI"
 name = "Kimi K3.1 Pro"
-intelligence = 43.0565261944611
+intelligence = 43.1575362954712
 provider_type = "datacenter"
 aa_page_slug = "kimi-k3-1-pro"
-aa_record_name = "Kimi K3.1 Pro"
+aa_record_name = "Kimi K3.1 Pro (Max)"
 aa_derived = false
-aa_cost_per_task = [1.0617581856115632, 0.8118377816758796, 2.720042461372036]
+aa_cost_per_task = [1.055394650388672, 0.7982577210698191, 2.6992637900458405]
 aa_sticker_price = [2.0, 10.0, 0.2]
 or_slug = "moonshotai/kimi-k3.1-pro-20261023"
-or_eff_input_price = 0.3477
-or_eff_output_price = 9.337
+or_eff_input_price = 0.363
+or_eff_output_price = 8.883
 hardware_bom = "DGX_SPARK*8+QSFP_DD_SWITCH+QSFP_DD_BREAKOUT_CABLE*4"
 
 [[models]]
@@ -457,24 +448,24 @@ aa_derived = true
 aa_cost_per_task = [14.06, 0.888, 0.72]
 aa_sticker_price = [1.5, 9.0, 0.15]
 or_slug = "google/gemini-3.5-flash-20260519"
-or_eff_input_price = 1.195
-or_eff_output_price = 9.295
+or_eff_input_price = 1.204
+or_eff_output_price = 9.352
 estimated = true
 
 [[models]]
 kind = "model"
 publisher = "Google"
 name = "Gemini 3.8 Flash"
-intelligence = 28.23614643096097  # frozen AA score x 0.919885107294: median Dec-2026 shift of the records AA still scores
+intelligence = 28.23614643096097  # frozen AA score x 0.919885107294: median 5.0->5.1 shift of the records AA still scores
 provider_type = "datacenter"
 aa_page_slug = "gemini-3-8-flash"
 aa_record_name = "Gemini 3.8 Flash (High)"
 aa_derived = false
-aa_cost_per_task = [2.1168581635330543, 0.44637648085718995, 1.072187914817705]  # frozen AA split x 1.203095945644: median Dec-2026 shift of the records AA still scores
+aa_cost_per_task = [2.1168581635330543, 0.44637648085718995, 1.072187914817705]  # frozen AA split x 1.203095945644: median 5.0->5.1 shift of the records AA still scores
 aa_sticker_price = [0.75, 3.75, 0.075]
 or_slug = "google/gemini-3.8-flash-20260902"
-or_eff_input_price = 0.3251
-or_eff_output_price = 3.979
+or_eff_input_price = 0.3424
+or_eff_output_price = 3.959
 estimated = true  # AA no longer scores it (Dec 2026 rebuild); values frozen at 2026-12-17
 
 
@@ -490,8 +481,8 @@ aa_derived = false
 aa_cost_per_task = [0.4912649765878586, 0.3842205530544178, 0.14094979211639214]
 aa_sticker_price = [3.0, 15.0, 0.15]
 or_slug = "google/gemini-4-neon-20261118"
-or_eff_input_price = 0.4454
-or_eff_output_price = 14.71
+or_eff_input_price = 0.44
+or_eff_output_price = 14.82
 
 [[models]]
 kind = "effort"
@@ -509,16 +500,16 @@ intelligence = 56.8318463351923
 aa_page_slug = "gemini-4-neon-high"
 aa_record_name = "Gemini 4 Neon (High)"
 aa_derived = false
-aa_cost_per_task = [1.7795676380382528, 1.5424233168712953, 1.066690040262981]
+aa_cost_per_task = [1.7684593853810344, 1.5372197097284381, 1.0580062605386993]
 
 [[models]]
 kind = "effort"
 name = "Gemini 4 Neon (xhigh)"
-intelligence = 59.1047350754494
+intelligence = 59.3904493611637
 aa_page_slug = "gemini-4-neon"
 aa_record_name = "Gemini 4 Neon (Xhigh)"
 aa_derived = false
-aa_cost_per_task = [3.144630685541995, 2.368674779999473, 2.0076888384689022]
+aa_cost_per_task = [3.160117230143802, 2.3700426192851873, 2.0139331869530976]
 
 [[models]]
 kind = "model"
@@ -532,8 +523,8 @@ aa_derived = false
 aa_cost_per_task = [0.05196094351447231, 0.08128513995640473, 0.016677263723856806]
 aa_sticker_price = [1.5, 7.5, 0.075]
 or_slug = "google/gemini-helium"
-or_eff_input_price = 0.3229
-or_eff_output_price = 6.839
+or_eff_input_price = 0.3136
+or_eff_output_price = 6.704
 
 [[models]]
 kind = "effort"
@@ -556,52 +547,52 @@ aa_cost_per_task = [0.3305948713166755, 0.33207441148003386, 0.2463628663157892]
 [[models]]
 kind = "effort"
 name = "Gemini Helium (high)"
-intelligence = 49.8110294411515
+intelligence = 50.0758202059422
 aa_page_slug = "gemini-helium"
 aa_record_name = "Gemini Helium (High)"
 aa_derived = false
-aa_cost_per_task = [0.8437951346971853, 0.7274066270611472, 0.709041428336419]
+aa_cost_per_task = [0.8326067064668606, 0.72266799491829, 0.6958994735450131]
 
 [[models]]
 kind = "effort"
 name = "Gemini Helium (xhigh)"
-intelligence = 54.7610961734445
+intelligence = 55.3116012239496
 aa_page_slug = "gemini-helium"
 aa_record_name = "Gemini Helium (Xhigh)"
 aa_derived = false
-aa_cost_per_task = [1.3937710546179956, 1.243691679225941, 1.1622760521686417]
+aa_cost_per_task = [1.3962075903660134, 1.2453562186739928, 1.1568332945046174]
 
 [[models]]
 kind = "model"
 publisher = "SpaceXAI"
 name = "Grok 4.7"
-intelligence = 34.0058304066585
+intelligence = 34.3925547933829
 provider_type = "datacenter"
 aa_page_slug = "grok-4-7"
 aa_record_name = "Grok 4.7 (Xhigh)"
 aa_derived = false
-aa_cost_per_task = [4.922747245037639, 0.9225731464106449, 9.040748740358383]
+aa_cost_per_task = [5.3454411396845725, 0.9897909910859697, 9.738970753330848]
 aa_sticker_price = [2.0, 6.0, 0.5]
 or_slug = "x-ai/grok-4.7-20260916"
-or_eff_input_price = 0.8685
-or_eff_output_price = 6.358
+or_eff_input_price = 0.8662
+or_eff_output_price = 6.355
 
 [[models]]
 # Not yet available as local weights
 kind = "model"
 publisher = "StepFun"
 name = "Step 5"
-intelligence = 36.4501055933518
+intelligence = 36.5511156943619
 provider_type = "datacenter"
 aa_page_slug = "step-5"
 aa_record_name = "Step 5"
 aa_derived = false
-aa_cost_per_task = [0.4205001788184339, 0.1675839798392058, 1.3413949220917578]
+aa_cost_per_task = [0.4157889963638882, 0.16953888316388113, 1.3116897638372125]
 aa_sticker_price = [1.0, 2.7, 0.1]
 or_slug = "stepfun/step-5"
 hardware_bom = "EPYC_DDR4_PC_256GB"
 available_local = false
-or_eff_input_price = 0.1604
+or_eff_input_price = 0.1583
 or_eff_output_price = 2.7
 
 [[models]]
@@ -609,12 +600,12 @@ or_eff_output_price = 2.7
 kind = "model"
 publisher = "StepFun"
 name = "Step 5 Preview"
-intelligence = 26.23159673773108  # frozen AA score x 0.919885107294: median Dec-2026 shift of the records AA still scores
+intelligence = 26.23159673773108  # frozen AA score x 0.919885107294: median 5.0->5.1 shift of the records AA still scores
 provider_type = "datacenter"
 aa_page_slug = "step-5-preview"
 aa_record_name = "Step 5 Preview"
 aa_derived = false
-aa_cost_per_task = [2.736299195359812, 0.3686006496445972, 1.6323948259388696]  # frozen AA split x 1.203095945644: median Dec-2026 shift of the records AA still scores
+aa_cost_per_task = [2.736299195359812, 0.3686006496445972, 1.6323948259388696]  # frozen AA split x 1.203095945644: median 5.0->5.1 shift of the records AA still scores
 aa_sticker_price = [1.0, 2.7, 0.1]
 hardware_bom = "EPYC_DDR4_PC_256GB"
 hardware_only = true
@@ -624,16 +615,16 @@ estimated = true  # AA no longer scores it (Dec 2026 rebuild); values frozen at 
 kind = "model"
 publisher = "Xiaomi"
 name = "MiMo-V2.6-Flash"
-intelligence = 24.67932916294074  # frozen AA score x 0.919885107294: median Dec-2026 shift of the records AA still scores
+intelligence = 24.67932916294074  # frozen AA score x 0.919885107294: median 5.0->5.1 shift of the records AA still scores
 provider_type = "datacenter"
 aa_page_slug = "mimo-v2-6-flash"
 aa_record_name = "MiMo-V2.6-Flash"
 aa_derived = false
-aa_cost_per_task = [0.051959219789073974, 0.04440114994966144, 0.05827339676319212]  # frozen AA split x 1.203095945644: median Dec-2026 shift of the records AA still scores
+aa_cost_per_task = [0.051959219789073974, 0.04440114994966144, 0.05827339676319212]  # frozen AA split x 1.203095945644: median 5.0->5.1 shift of the records AA still scores
 aa_sticker_price = [0.14, 0.28, 0.0028]
 or_slug = "xiaomi/mimo-v2.6-flash-20260921"
-or_eff_input_price = 0.01094
-or_eff_output_price = 0.2802
+or_eff_input_price = 0.01382
+or_eff_output_price = 0.2789
 hardware_bom = "STRIX_HALO"  # 3.0bpw
 estimated = true  # AA no longer scores it (Dec 2026 rebuild); values frozen at 2026-12-17
 
@@ -642,32 +633,32 @@ estimated = true  # AA no longer scores it (Dec 2026 rebuild); values frozen at 
 kind = "model"
 publisher = "Xiaomi"
 name = "MiMo-V2.6-Pro"
-intelligence = 27.4263502861891
+intelligence = 27.4768553366941
 provider_type = "datacenter"
 aa_page_slug = "mimo-v2-6-pro"
 aa_record_name = "MiMo-V2.6-Pro"
 aa_derived = false
-aa_cost_per_task = [0.13743744887435455, 0.12693552941919298, 0.058543993275413105]
+aa_cost_per_task = [0.13735483122025127, 0.12671140497179037, 0.05838065957933332]
 aa_sticker_price = [0.435, 0.87, 0.0036]
 or_slug = "xiaomi/mimo-v2.6-pro-20260921"
-or_eff_input_price = 0.07292
-or_eff_output_price = 1.009
+or_eff_input_price = 0.06631
+or_eff_output_price = 0.9375
 hardware_bom = "DGX_SPARK*3+QSFP112_CABLE*3"  # 3.0bpw
 
 [[models]]
 kind = "model"
 publisher = "MiniMax"
 name = "MiniMax-M3.1-Flash"
-intelligence = 26.731420987670088  # frozen AA score x 0.919885107294: median Dec-2026 shift of the records AA still scores
+intelligence = 26.731420987670088  # frozen AA score x 0.919885107294: median 5.0->5.1 shift of the records AA still scores
 provider_type = "datacenter"
 aa_page_slug = "minimax-m3-1-flash"
 aa_record_name = "MiniMax-M3.1-Flash"
 aa_derived = false
-aa_cost_per_task = [0.13603957226808366, 0.09988889253506199, 0.356033554905774]  # frozen AA split x 1.203095945644: median Dec-2026 shift of the records AA still scores
+aa_cost_per_task = [0.13603957226808366, 0.09988889253506199, 0.356033554905774]  # frozen AA split x 1.203095945644: median 5.0->5.1 shift of the records AA still scores
 aa_sticker_price = [0.15, 0.6, 0.015]
 or_slug = "minimax/minimax-m3.1-flash-20261019"
-or_eff_input_price = 0.02134
-or_eff_output_price = 0.4819
+or_eff_input_price = 0.02205
+or_eff_output_price = 0.4839
 hardware_bom = "GORGON_HALO"
 estimated = true  # AA no longer scores it (Dec 2026 rebuild); values frozen at 2026-12-17
 
@@ -676,15 +667,15 @@ estimated = true  # AA no longer scores it (Dec 2026 rebuild); values frozen at 
 kind = "model"
 publisher = "MiniMax"
 name = "MiniMax-M4"
-intelligence = 42.7126721186827
+intelligence = 43.3937687997794
 provider_type = "datacenter"
 aa_page_slug = "minimax-m4"
 aa_record_name = "MiniMax-M4 (Max)"
 aa_derived = false
-aa_cost_per_task = [0.18287615756217412, 0.5407830870155974, 1.1833384441911154]
+aa_cost_per_task = [0.17461285560546416, 0.5637741681714415, 1.0597890275536694]
 aa_sticker_price = [0.8, 3.1, 0.05]
 or_slug = "minimax/minimax-m4-20261203"
-or_eff_input_price = 0.09398
+or_eff_input_price = 0.08431
 or_eff_output_price = 3.1
 hardware_bom = "DGX_SPARK*8+QSFP_DD_SWITCH+QSFP_DD_BREAKOUT_CABLE*4"  # same rig as Kimi K3.1 Pro
 available_local = false  # weights not released yet
@@ -701,8 +692,8 @@ aa_derived = false
 aa_cost_per_task = [0.0017681642233494364, 0.0017674712647269399, 0.0012983887940210747]
 aa_sticker_price = [0.1, 0.5, 0.01]
 or_slug = "openai/gpt-6-luna-20260922"
-or_eff_input_price = 0.04348
-or_eff_output_price = 0.4815
+or_eff_input_price = 0.04467
+or_eff_output_price = 0.4789
 
 [[models]]
 kind = "effort"
@@ -738,7 +729,7 @@ intelligence = 24.3862418614957
 aa_page_slug = "gpt-6-luna"
 aa_record_name = "GPT-6 Luna (Max)"
 aa_derived = false
-aa_cost_per_task = [0.03891199000177375, 0.04775920707703593, 0.1829000098223162]
+aa_cost_per_task = [0.03929504196862805, 0.047856202434178784, 0.18684096072925355]
 
 [[models]]
 kind = "model"
@@ -752,8 +743,8 @@ aa_derived = false
 aa_cost_per_task = [0.03206932397739767, 0.02787766527082177, 0.018323988992231435]
 aa_sticker_price = [1.0, 5.0, 0.05]
 or_slug = "openai/gpt-6.1-terra-20261026"
-or_eff_input_price = 0.2623
-or_eff_output_price = 5.105
+or_eff_input_price = 0.276
+or_eff_output_price = 4.975
 
 [[models]]
 kind = "effort"
@@ -785,11 +776,11 @@ aa_cost_per_task = [0.13402837205035825, 0.15108625827122876, 0.1740724498753070
 [[models]]
 kind = "effort"
 name = "GPT-6.1 Terra (max)"
-intelligence = 46.9858536044553
+intelligence = 47.0572821758839
 aa_page_slug = "gpt-6-1-terra"
 aa_record_name = "GPT-6.1 Terra (Max)"
 aa_derived = false
-aa_cost_per_task = [0.2628003248566751, 0.3320212395471565, 0.487539401004599]
+aa_cost_per_task = [0.2618756353202134, 0.3316033824042994, 0.4835546239432003]
 
 [[models]]
 kind = "model"
@@ -803,8 +794,8 @@ aa_derived = false
 aa_cost_per_task = [0.08006888827000579, 0.08091791056771007, 0.05913074450167863]
 aa_sticker_price = [2.0, 10.0, 0.1]
 or_slug = "openai/gpt-6.2-sol-20261117"
-or_eff_input_price = 0.3195
-or_eff_output_price = 10.47
+or_eff_input_price = 0.3328
+or_eff_output_price = 10.34
 
 [[models]]
 kind = "effort"
@@ -854,8 +845,8 @@ aa_derived = false
 aa_cost_per_task = [0.16772555627889082, 0.1569179295685056, 0.08307145451209683]
 aa_sticker_price = [8.0, 40.0, 0.4]
 or_slug = "openai/gpt-6.3-astra"
-or_eff_input_price = 1.289
-or_eff_output_price = 45.25
+or_eff_input_price = 1.431
+or_eff_output_price = 44.87
 
 [[models]]
 kind = "effort"
@@ -873,7 +864,7 @@ intelligence = 57.6399601431962
 aa_page_slug = "gpt-6-3-astra-high"
 aa_record_name = "GPT-6.3 Astra (High)"
 aa_derived = false
-aa_cost_per_task = [0.8463776461109, 0.6824474251443372, 0.8627977704163264]
+aa_cost_per_task = [0.8468170450030652, 0.6825334822871943, 0.864017309603497]
 
 [[models]]
 kind = "effort"
@@ -882,7 +873,7 @@ intelligence = 58.9294033955331
 aa_page_slug = "gpt-6-3-astra-xhigh"
 aa_record_name = "GPT-6.3 Astra (Xhigh)"
 aa_derived = false
-aa_cost_per_task = [1.1271467214147892, 0.9572857175941096, 1.282234439687369]
+aa_cost_per_task = [1.1290798392216737, 0.9577826461655381, 1.288663712117951]
 
 [[models]]
 kind = "effort"
@@ -891,7 +882,7 @@ intelligence = 61.4582919833131
 aa_page_slug = "gpt-6-3-astra"
 aa_record_name = "GPT-6.3 Astra (Max)"
 aa_derived = false
-aa_cost_per_task = [2.231383726194577, 2.1392366972267736, 3.6941044253647024]
+aa_cost_per_task = [2.360290794925335, 2.1832627383523144, 4.161574367247507]
 
 [[models]]
 kind = "model"
@@ -905,17 +896,17 @@ aa_derived = false
 aa_cost_per_task = [1.1896228315167146, 1.8208123354902592, 0.7296335498227222]
 aa_sticker_price = [8.0, 40.0, 0.2]
 or_slug = "anthropic/claude-fable-5.2-20261109"
-or_eff_input_price = 0.9247
-or_eff_output_price = 41.67
+or_eff_input_price = 0.9763
+or_eff_output_price = 42.94
 
 [[models]]
 kind = "effort"
 name = "Claude Fable 5.2 (medium)"
-intelligence = 53.5376399869308
+intelligence = 53.638650087941
 aa_page_slug = "claude-fable-5-2-medium"
 aa_record_name = "Claude Fable 5.2 (Medium, Default Fallback)"
 aa_derived = false
-aa_cost_per_task = [1.4236009102849725, 2.187226819594825, 1.0007834287774098]
+aa_cost_per_task = [1.4168682378249415, 2.1752087059563854, 0.9828845439608718]
 
 [[models]]
 kind = "effort"
@@ -929,20 +920,20 @@ aa_cost_per_task = [3.0906553023827796, 4.839450746127705, 3.0729530684005937]
 [[models]]
 kind = "effort"
 name = "Claude Fable 5.2 (xhigh)"
-intelligence = 58.9850085111108
+intelligence = 59.0355135616159
 aa_page_slug = "claude-fable-5-2-xhigh"
 aa_record_name = "Claude Fable 5.2 (Xhigh, Default Fallback)"
 aa_derived = false
-aa_cost_per_task = [4.904781595970828, 7.892830050769651, 5.462349688354343]
+aa_cost_per_task = [4.89657307147964, 7.884861482321112, 5.441353823316309]
 
 [[models]]
 kind = "effort"
 name = "Claude Fable 5.2 (max)"
-intelligence = 61.6210085199667
+intelligence = 61.8857992847575
 aa_page_slug = "claude-fable-5-2"
 aa_record_name = "Claude Fable 5.2 (Max, Default Fallback)"
 aa_derived = false
-aa_cost_per_task = [8.788212846733114, 13.278547789616328, 10.56285027037789]
+aa_cost_per_task = [8.821420876612368, 13.288312460792849, 10.560993735559228]
 
 [[models]]
 kind = "model"
@@ -953,10 +944,10 @@ provider_type = "datacenter"
 aa_page_slug = "claude-sonnet-5-6"
 aa_record_name = "Claude Sonnet 5.6 (Low, Default Fallback)"
 aa_derived = false
-aa_cost_per_task = [0.20913388414472409, 0.24620209612239616, 0.10084536680790417]
+aa_cost_per_task = [0.20913388414472409, 0.24620209612239613, 0.10084536680790417]
 aa_sticker_price = [2.0, 10.0, 0.1]
 or_slug = "anthropic/claude-sonnet-5.6"
-or_eff_input_price = 0.5507
+or_eff_input_price = 0.5003
 or_eff_output_price = 10.03
 
 [[models]]
@@ -966,7 +957,7 @@ intelligence = 49.0657375386896
 aa_page_slug = "claude-sonnet-5-6"
 aa_record_name = "Claude Sonnet 5.6 (Medium, Default Fallback)"
 aa_derived = false
-aa_cost_per_task = [0.2602224308063909, 0.3205907492363747, 0.16015113013284601]
+aa_cost_per_task = [0.2602224308063909, 0.32059074923637476, 0.160151130132846]
 
 [[models]]
 kind = "effort"
@@ -975,7 +966,7 @@ intelligence = 54.2498241094267
 aa_page_slug = "claude-sonnet-5-6"
 aa_record_name = "Claude Sonnet 5.6 (High, Default Fallback)"
 aa_derived = false
-aa_cost_per_task = [0.44151647165306157, 0.5673251725156694, 0.4157240649935388]
+aa_cost_per_task = [0.44151647165306157, 0.5673251725156695, 0.41572406499353887]
 
 [[models]]
 kind = "effort"
@@ -984,16 +975,16 @@ intelligence = 57.3980468690018
 aa_page_slug = "claude-sonnet-5-6"
 aa_record_name = "Claude Sonnet 5.6 (Xhigh, Default Fallback)"
 aa_derived = false
-aa_cost_per_task = [0.7776072741807304, 1.0019574800431053, 1.0494522100570796]
+aa_cost_per_task = [0.7820871229156862, 1.0034462514716767, 1.0561751919648241]
 
 [[models]]
 kind = "effort"
 name = "Claude Sonnet 5.6 (max)"
-intelligence = 59.1400012794192
+intelligence = 59.3083817933741
 aa_page_slug = "claude-sonnet-5-6"
 aa_record_name = "Claude Sonnet 5.6 (Max, Default Fallback)"
 aa_derived = false
-aa_cost_per_task = [1.96761307900857, 2.210981032836034, 3.707600720649574]
+aa_cost_per_task = [2.00658246288877, 2.231876332836034, 3.7233781822229375]
 
 [[models]]
 kind = "model"
@@ -1007,7 +998,7 @@ aa_derived = false
 aa_cost_per_task = [0.5534930068490466, 0.6234889806452051, 0.26617191377113913]
 aa_sticker_price = [4.0, 20.0, 0.2]
 or_slug = "anthropic/claude-opus-5.6"
-or_eff_input_price = 0.7747
+or_eff_input_price = 0.7189
 or_eff_output_price = 20.01
 
 [[models]]
@@ -1026,25 +1017,25 @@ intelligence = 61.2017898455013
 aa_page_slug = "claude-opus-5-6"
 aa_record_name = "Claude Opus 5.6 (High, Default Fallback)"
 aa_derived = false
-aa_cost_per_task = [0.7383979553579699, 0.9089355623976823, 0.5511192997148388]
+aa_cost_per_task = [0.7383979553579699, 0.9089355623976823, 0.5511192997148386]
 
 [[models]]
 kind = "effort"
 name = "Claude Opus 5.6 (xhigh)"
-intelligence = 61.9853089762242
+intelligence = 62.0567375476528
 aa_page_slug = "claude-opus-5-6"
 aa_record_name = "Claude Opus 5.6 (Xhigh, Default Fallback)"
 aa_derived = false
-aa_cost_per_task = [1.009178467153973, 1.3831686832397474, 1.0847138426840202]
+aa_cost_per_task = [1.008173667653369, 1.3833070571477475, 1.0850286577888046]
 
 [[models]]
 kind = "effort"
 name = "Claude Opus 5.6 (max)"
-intelligence = 64.8220829086377
+intelligence = 65.2297308162856
 aa_page_slug = "claude-opus-5-6"
 aa_record_name = "Claude Opus 5.6 (Max, Default Fallback)"
 aa_derived = false
-aa_cost_per_task = [2.6888241512490563, 4.011057305715507, 4.857943102904802]
+aa_cost_per_task = [2.70311771453866, 4.017591483434568, 4.814972785357934]
 
 [[models]]
 kind = "model"
@@ -1058,8 +1049,8 @@ aa_derived = false
 aa_cost_per_task = [0.032079394584505136, 0.05035440596574629, 0.1019897320118987]
 aa_sticker_price = [0.1, 0.5, 0.01]
 or_slug = "anthropic/claude-haiku-5.5-20261007"
-or_eff_input_price = 0.0714
-or_eff_output_price = 0.5677
+or_eff_input_price = 0.07212
+or_eff_output_price = 0.5684
 
 [[models]]
 kind = "effort"
@@ -1091,26 +1082,26 @@ aa_cost_per_task = [0.2093598445501553, 0.32374723751817447, 0.7957622158948854]
 [[models]]
 kind = "effort"
 name = "Claude Haiku 5.5 (max)"
-intelligence = 34.0514162343535
+intelligence = 34.1524263353636
 aa_page_slug = "claude-haiku-5-5"
 aa_record_name = "Claude Haiku 5.5 (Max)"
 aa_derived = false
-aa_cost_per_task = [0.3563890061863314, 0.5839406036755606, 1.3403015747960394]
+aa_cost_per_task = [0.35576368826073557, 0.583577861251318, 1.3357567729422082]
 
 [[models]]
 kind = "model"
 publisher = "InclusionAI"
 name = "Ling 3.2 Flash"
-intelligence = 29.4666538313415
+intelligence = 29.5380824027701
 provider_type = "datacenter"
 aa_page_slug = "ling-3-2-flash"
 aa_record_name = "Ling 3.2 Flash"
 aa_derived = false
-aa_cost_per_task = [0.170195410386655, 0.059162799810427345, 0.8185637441851451]
-aa_sticker_price = [0.075, 0.22, 0.015]
+aa_cost_per_task = [0.6619175824430682, 0.240188224679021, 3.158791689875576]
+aa_sticker_price = [0.3, 0.9, 0.06]
 hardware_bom = "EPYC_DDR4_PC_256GB"  # IQ3_XXS
 or_slug = "inclusionai/ling-3.2-flash-20261113"
-or_eff_input_price = 0.1135
+or_eff_input_price = 0.1107
 or_eff_output_price = 0.8995
 
 
@@ -1123,10 +1114,10 @@ provider_type = "datacenter"
 aa_page_slug = "ernie-5-5-flash"
 aa_record_name = "ERNIE 5.5 Flash Preview"
 aa_derived = false
-aa_cost_per_task = [0.5895722249061179, 0.16853673557754523, 0.5353154303397789]
+aa_cost_per_task = [0.5280730372813421, 0.1496276568033028, 0.4761482803240747]
 aa_sticker_price = [0.28, 1.13, 0.028]
 or_slug = "baidu/ernie-5.5-flash-preview-20261110"
-or_eff_input_price = 0.06374
+or_eff_input_price = 0.06154
 or_eff_output_price = 1.129
 hardware_bom = "GORGON_HALO"  # 3.64 bpw
 
@@ -1134,46 +1125,46 @@ hardware_bom = "GORGON_HALO"  # 3.64 bpw
 kind = "model"
 publisher = "Mistral"
 name = "Mistral 5 Nano"
-intelligence = 33.2797757887012
+intelligence = 33.5236430325685
 provider_type = "datacenter"
 aa_page_slug = "mistral-5-0-nano"
 aa_record_name = "Mistral 5 Nano (Max)"
 aa_derived = false
-aa_cost_per_task = [0.12871427785046774, 0.04097844066550561, 0.4072077996967467]
+aa_cost_per_task = [0.12683092074666488, 0.04083532605511599, 0.39905740388064104]
 aa_sticker_price = [0.105, 0.3, 0.0125]
 or_slug = "mistralai/mistral-5-nano"
-or_eff_input_price = 0.00808
-or_eff_output_price = 0.1426
+or_eff_input_price = 0.008196
+or_eff_output_price = 0.1416
 hardware_bom = "RTX_5060TI_PC_64GB"
 
 [[models]]
 kind = "model"
 publisher = "Mistral"
 name = "Mistral 5 Flash"
-intelligence = 36.6653457101621
+intelligence = 36.7367742815907
 provider_type = "datacenter"
 aa_page_slug = "mistral-5-0-flash"
 aa_record_name = "Mistral 5 Flash (Max)"
 aa_derived = false
-aa_cost_per_task = [0.2228848234353901, 0.08127477630929514, 0.686783846976178]
+aa_cost_per_task = [0.21799049563034112, 0.08081504255604839, 0.6671019019632509]
 aa_sticker_price = [0.21, 0.6, 0.025]
 or_slug = "mistralai/mistral-5-flash"
-or_eff_input_price = 0.01672
-or_eff_output_price = 0.2903
+or_eff_input_price = 0.0183
+or_eff_output_price = 0.2966
 hardware_bom = "GORGON_HALO"
 
 [[models]]
 kind = "model"
 publisher = "Amazon"
 name = "Amazon Ergo"
-intelligence = 34.830384422829
+intelligence = 35.0742516666963
 provider_type = "datacenter"
 aa_page_slug = "amazon-ergo"
 aa_record_name = "Amazon Ergo"
 aa_derived = false
-aa_cost_per_task = [0.6869901090822764, 0.5588922490919136, 0.8763127966736977]
+aa_cost_per_task = [0.6957439563945406, 0.5860625744165889, 0.8721391627901516]
 aa_sticker_price = [1.0, 3.0, 0.03]
 or_slug = "amazon/ergo-1.0-20261201"
-or_eff_input_price = 0.09424
-or_eff_output_price = 2.925
+or_eff_input_price = 0.08762
+or_eff_output_price = 2.974
 hardware_bom = "DGX_SPARK*4+QSFP112_CABLE*4"  # 3.3bpw

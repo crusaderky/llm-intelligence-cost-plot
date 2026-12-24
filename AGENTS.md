@@ -33,7 +33,9 @@ for rows that must not have their AA values refreshed.
 repair rounds and a settle pass). Leave it automatic unless a label genuinely reads as
 another model's — then hand-pin that one label in `LABEL_PINS`, keyed by
 `(plot stem, drawn label text)`, where the text is the name as that view renders it
-_without_ the `⚡`/mask glyph. A pin is hard: that slot is the only one tried, the label
+_without_ the `⚡`/mask glyph; when one model's datacenter and local rows share that text
+in one view, append the icon key (`"bolt"`, `"mask"`, `"beer"`, or `None`) as a third
+tuple element to pin one row only. A pin is hard: that slot is the only one tried, the label
 claims it before the automatic ones arrange around it, the settle pass leaves it alone,
 and a pinned label is exempt from the height-order rule (its leader line is what asserts
 the pairing). Re-check `pixi r plot -- -v` after pinning: it reports residual overlaps,
@@ -123,7 +125,7 @@ ladder is one offer burning a different token mix per rung. A rung that differs 
 anything `effort()` does not swap is no rung: write it as a full `Model` row, as the
 `DeepSeek V4.1 Flash 1214` quantisations are, which change `local_speed` and
 `hardware_bom` too. Two rows sharing one stem — the `Qwen3.8-Flash` and
-`Hy4-flash` local/datacenter pairs — leave the base ambiguous, so a
+`Hy4.1-flash` local/datacenter pairs — leave the base ambiguous, so a
 `ModelEffort` naming that stem raises rather than guessing a twin.
 
 A rung inherits `hardware_bom`, so a local ladder would plot the same rig twice.

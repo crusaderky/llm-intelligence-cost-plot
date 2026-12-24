@@ -162,21 +162,20 @@ ORDER_X_PX = 10
 SETTLE_MAX_PX = 200
 
 # Bottom of the high-intelligence plot, left on AA's published scale rather than
-# followed through its Dec 2026 rescale. 49 models became 46: Ernie-5.5-flash-preview
-# rescored 31.3 -> 28.9, and GLM-5.3 (31.6) and Ling 3.2 Flash (32.7) -- unscored by AA
-# in that refresh, and here rescaled to the current index like every other frozen row
-# -- land at 29.0 and 30.0. Dropping the floor to 28.5, the proportional 31 x 0.9199,
-# would readmit exactly those three and nothing else (the next candidate sits at 28.2),
-# but then the bar is no longer a score AA publishes.
-HIGH_INTELLIGENCE_THRESHOLD = 31
+# followed through its Dec 2026 rescale. In the 5.1 refresh Ernie-5.5-flash-preview
+# rescored 31.3 -> 28.9 and Ling 3.2 Flash sits at 29.5; the next candidate below is
+# Muse Glimmer 1.5 (30.96), so 31 is still the first round published score that keeps
+# the bar meaningful (dropping to 30.5 would add only that local row). GLM-5.3 was
+# dropped from the table when GLM-5.4 got local weights.
 HIGH_INTELLIGENCE_THRESHOLD = 31
 # Right edge of the low cost plot. AA's Dec 2026 rescale raised the published cost per
 # task by 10-48% (median 1.2031), which pushed four of the 29 cheap models past $0.60;
 # 0.80 = 0.60 x that median restores the old count (29: all 28 survivors plus Hy4, which
-# sat $0.67 before). The refresh and the new models bring the count to 32; the next model
-# up is Claude Haiku 5.5 (low) at $0.808, so there is still headroom. The eleven unscored
-# rows whose frozen cost splits were scaled by the same median all stay well under the
-# line (the priciest is MiniMax-M3.1-Flash at $0.61).
+# sat $0.67 before). The refresh and the new models bring the count to 31; the next model
+# up is Claude Sonnet 5.6 (low) at $0.804, so there is still headroom. The nine unscored
+# rows whose frozen cost splits were scaled by the same median, and the two estimated
+# Hy4.1-flash rows, all stay well under the line (the priciest is MiniMax-M3.1-Flash at
+# $0.624).
 LOW_COST_THRESHOLD = 0.80
 
 
@@ -330,7 +329,10 @@ CANDIDATES = [
 # when the automatic choice reads as belonging to the wrong dot — the greedy
 # order is not a human reading of the plot, and a label parked in a spot nobody
 # else wants is better than one whose leader threads a cluster.
-LABEL_PINS: dict[tuple[str, str], tuple[float, float, str, str]] = {
+LABEL_PINS: dict[
+    tuple[str, str] | tuple[str, str, str | None],
+    tuple[float, float, str, str],
+] = {
     # $1.21, index 35.8, in the left-edge pile: its automatic slot is four
     # intelligence units above the dot, its leader threading the Muse/Haiku
     # labels. North-east puts it in the free row directly over Claude Opus 5.6
@@ -342,6 +344,12 @@ LABEL_PINS: dict[tuple[str, str], tuple[float, float, str, str]] = {
     # Hy4 unpinned lands on Mistral 5 Nano. Its own dot's height keeps the pair
     # legible.
     ("high_intelligence", "Hy4"): (12, 0, "left", "center"),
+    # Hy4.1-flash has both a datacenter row and a local (⚡) row at the same
+    # intelligence, and on this wide axis their dots are 3px apart: both labels
+    # tried the same right-hand slot and overlapped. Pin the local row's label
+    # out into the empty space east of the left-edge pile; the datacenter label
+    # stays next to its dot.
+    ("high_intelligence", "Hy4.1-flash", "bolt"): (124, 0, "left", "center"),
     # Pinned far to the right of its dot at 35.9, just below the Step 5 label: left
     # automatic it shares a row with DeepSeek V4.1 Flash 1214 and Mistral 5 Flash,
     # all three dots piled within $0.4. The long leader is what pairs them.
@@ -1337,14 +1345,21 @@ def _pins_for(spec, models):
     The key is the label as the reader sees it: the text this view renders
     (`_clean_label` on the hardware plot), with any glyph marker split off --
     _split_icon's left half, which is also what strips the ⚡ that
-    Model.__post_init__ splices into a local model's name.
+    Model.__post_init__ splices into a local model's name. When one model has
+    both a datacenter row and a local (⚡) row shown in the same view, an
+    optional third element naming the icon disambiguates a pin between them;
+    the bare two-element key still matches any row.
     """
-    return tuple(
-        LABEL_PINS.get(
-            (spec.stem, _split_icon(m, spec.label_of(m), hidden=spec.hidden_icons)[0])
+    pins = []
+    for m in models:
+        label, icon, _right, _strike = _split_icon(
+            m, spec.label_of(m), hidden=spec.hidden_icons
         )
-        for m in models
-    )
+        pin = LABEL_PINS.get((spec.stem, label, icon))
+        if pin is None:
+            pin = LABEL_PINS.get((spec.stem, label))
+        pins.append(pin)
+    return tuple(pins)
 
 
 def _shift(bb, dy):
