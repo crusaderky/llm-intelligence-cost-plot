@@ -130,7 +130,7 @@ their up-front hardware cost grows very rapidly. See component-level breakdown i
 | 256 GB unified | [2x Strix Halo](Hardware_BOM.md#2x-strix-halo--256-gb-unified) | $6,213 | DeepSeek V4.1 Flash (Q2 on [StrixFold](https://github.com/Shoestring-dev/StrixFold)) / [Gufo](https://github.com/gufo-org/gufo/) |
 | 256 GB unified | [Mac Studio M5 Ultra 256 GB](Hardware_BOM.md#mac-studio-m5-ultra--256-gb-unified)<br>[2x DGX Spark](Hardware_BOM.md#2x-dgx-spark--256-gb-unified) | $10,799<br>$12,214 | Same as the 256 GB Epyc build above |
 | 384 GB unified | [3x DGX Spark](Hardware_BOM.md#3x-dgx-spark--384-gb-unified) | $18,321 | Hy4 (IQ3)<br>GLM-5.4 (IQ4)<br>DeepSeek V4.1 Flash (MXFP4)<br>Ling 3.2 Flash (NVFP4)<br>MiMo-v2.6-Pro (3.0 bpw) |
-| 512 GB unified | [4x DGX Spark](Hardware_BOM.md#4x-dgx-spark--512-gb-unified) | $24,428 | Amazon Ergo (3.3bpw)<br>Step 5 (NVFP4)<br>Hy4 (Q4)<br>GLM-5.4 (NVFP4) |
+| 512 GB unified | [4x DGX Spark](Hardware_BOM.md#4x-dgx-spark--512-gb-unified) | $24,428 | Kimi K3.2 Flash (conservative guess)<br>Amazon Ergo (3.3bpw)<br>Step 5 (NVFP4)<br>Hy4 (Q4)<br>GLM-5.4 (NVFP4) |
 | 1 TB unified | [8x DGX Spark + QSFP-DD switch](Hardware_BOM.md#8x-dgx-spark--qsfp-dd-switch--1-tb-unified) | $49,647 | MiniMax-M4 (3.0 bpw)<br>Kimi K3.1 Pro (3.0 bpw) |
 
 In this plot, the X axis is the upfront expense. Running electricity prices are
@@ -178,6 +178,9 @@ electricity. MiniCPM5-15B-A2.5B (intelligence
 - Hy4.1-flash is not on AA yet. Its intelligence and price are regressed from
   Tencent's WorkIndex 2.0 chart score against DeepSeek V4.1 Flash 1214,
   Hy4-flash, and Hy4.
+- Kimi K3.2 Flash is not on OpenRouter yet, so it is struck out as not publicly
+  available and plots at its nominal price. AA publishes its Intelligence Index
+  and output tokens/task, input tokens/task are guesstimated.
 - Extrapolated intelligence for Gemini 3.5 Flash using benchmarks of Gemini 3.5
   Flash-Lite and Gemini 3.8 Flash; arbitrarily assumed same tok/task as Gemini 3.8
   Flash.

@@ -434,6 +434,26 @@ or_eff_input_price = 0.363
 or_eff_output_price = 8.883
 hardware_bom = "DGX_SPARK*8+QSFP_DD_SWITCH+QSFP_DD_BREAKOUT_CABLE*4"
 
+# Not on OpenRouter yet, so it plots at its nominal price. AA publishes the
+# Intelligence Index and output tokens/task (296927.05), but no input or
+# cached-input cost split: scale DeepSeek V4.1 Flash 1214's input and cached
+# input by the ratio of output tokens/task (296927.05 / 292419.90 = 1.015413).
+[[models]]
+kind = "model"
+publisher = "Moonshot AI"
+name = "Kimi K3.2 Flash"
+intelligence = 43.6525028354744
+provider_type = "datacenter"
+aa_page_slug = "kimi-k3-2-flash"
+aa_record_name = "Kimi K3.2 Flash (Max)"
+aa_derived = true
+aa_cost_per_task = [0.499264007249112, 0.3563124602812232, 0.33489786642978797]  # computed from: DeepSeek V4.1 Flash 1214 input/cached input x 296927.0502343527 / 292419.90243051766; output = AA output tok/task x $1.2/M
+aa_sticker_price = [0.3, 1.2, 0.006]
+estimated = true
+available_datacenter = false
+available_local = false
+hardware_bom = "DGX_SPARK*4+QSFP112_CABLE*4"  # Conservative guess
+
 [[models]]
 # Not on AA anymore. Intelligence extrapolated from Gemini 3.8 Flash and Gemini 3.5
 # Flash-Lite. Tokens per task arbitrarily set the same as Gemini 3.8 Flash.

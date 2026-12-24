@@ -362,6 +362,11 @@ LABEL_PINS: dict[
     ("high_intelligence", "Muse Ember 1.1 (high)"): (10, -15, "left", "top"),
     # Right of its dot at 32, clear of the Hy4 label above it.
     ("high_intelligence", "Mistral 5 Nano"): (10, 0, "left", "center"),
+    # Its automatic slot four units up is right under Kimi K3.2 Flash's new dot
+    # at ($1.19, 43.65), so it was pushed into the GPT-6.1 Terra (xhigh) /
+    # GPT-6.3 Astra (low) labels. Up-right clears the leader and lands in the
+    # gap between Terra (xhigh) and Gemini Helium (medium).
+    ("high_intelligence", "DeepSeek V4.1 Flash 1214"): (26, 23, "left", "bottom"),
 }
 
 # Colored vector icons that stand in for the ⚡ emoji: matplotlib cannot render
@@ -2688,12 +2693,17 @@ def make_bar_plot(spec, models):
     # (below).
     labels = []
     icon_rows = []
+    strike_rows = []
     for i, m in enumerate(ordered):
         name = _clean_label(m) if spec.one_per_model else m.name
-        left, icon, right, _strike = _split_icon(m, name, hidden=spec.hidden_icons)
+        left, icon, right, strike = _split_icon(
+            m, name, available=spec.available_of(m), hidden=spec.hidden_icons
+        )
         labels.append((left + " " + right).strip())
         if icon is not None:
             icon_rows.append((i, icon))
+        if strike:
+            strike_rows.append(i)
 
     fig, ax = plt.subplots(figsize=(FIG_W, FIG_H), dpi=DPI)
     ax.barh(ys, xs, height=0.7, color=colors, zorder=3)
@@ -2744,6 +2754,13 @@ def make_bar_plot(spec, models):
             if text.get_text() == "Not publicly available":
                 _strike_text(ax, text, renderer, zorder=6)  # above the legend frame
                 break
+
+    # Unavailable models get the same grey strikethrough on their tick label as
+    # on the scatter plots' auto-placed labels.
+    if strike_rows:
+        tick_labels = ax.get_yticklabels()
+        for i in strike_rows:
+            _strike_text(ax, tick_labels[i], renderer, zorder=6)
 
     # The marker icons for the tick labels: each is a separate vector
     # marker, centred just right of its label text (the y pad above leaves
