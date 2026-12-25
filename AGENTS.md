@@ -114,12 +114,13 @@ with its artificialanalysis.ai color, or loading the file raises.
 A model sold at several thinking levels (low/medium/high/xhigh/max) is one
 `kind = "model"` row — any one rung, tag and all — plus one `kind = "effort"` row per
 other rung, listed directly after it. An effort row carries only `name`, `intelligence`,
-`aa_cost_per_task`, `estimated` and its own AA record fields. `name` is that rung's own
+`aa_cost_per_task`, `estimated_intelligence` / `estimated_cost` and its own AA record
+fields. `name` is that rung's own
 label, `"GPT-6.2 Sol (max)"`:
 `expand_model_efforts` splits it with `_split_effort` and matches the stem against the
 rows above, so the base row is found by name, not by position. Each rung becomes
 `Model.effort()`, which clones the base row swapping the name tag, the intelligence and
-the cost split (and `estimated` when passed) and inherits the rest — publisher, provider
+the cost split (and each estimated flag when passed) and inherits the rest — publisher, provider
 type, AA sticker price, OR permaslug and its effective prices, hardware, flags — because a
 ladder is one offer burning a different token mix per rung. A rung that differs in
 anything `effort()` does not swap is no rung: write it as a full `Model` row, as the
@@ -153,7 +154,12 @@ from the OR prices, never text in a name:
   views that flag governs (all price views use `available_datacenter`, the hardware view
   uses `available_local`, via `PlotSpec.available_of`); excluded from the Pareto frontier
   and given a "Not publicly available" legend entry
-- `estimated=True` → hollow dot (data not published by AA: extrapolated, or hand-entered)
+- `estimated_intelligence=True` / `estimated_cost=True` → hollow dot (that number is not
+  published by AA for this exact model: extrapolated, frozen, or hand-entered). `Model.estimated`
+  is true when either flag is. `PlotSpec.hollow_of` decides which rows draw hollow per
+  view: all price views use `m.estimated`, while `local_hardware` uses only
+  `m.estimated_intelligence` because its x axis is a rig, not a token price. The legend
+  entry follows the same predicate.
 
 Pareto eligibility is per view: `PlotSpec.frontier_eligible_of` defaults to dropping
 free offers and hardware-only rows on price plots, while the hardware plot overrides it

@@ -107,10 +107,10 @@ crosses a rounding boundary.
   split, use OpenRouter's nominal (list) price for the developer's own endpoint as the
   sticker price, guesstimate the token mix / price per task from the closest AA-scored
   sibling, record the calculation as a `# computed from:` comment in `data.toml`, set
-  `estimated = true` / `aa_derived = true`, and tell the user exactly how you made the
+  `estimated_cost = true` / `aa_derived = true`, and tell the user exactly how you made the
   guesstimate before accepting the change. Never leave the old zero prices in place.
 - A free-only row that becomes AA-scored stores AA's published cost split and
-  sticker price even though the $0 OR offer never bills them; clear `estimated`
+  sticker price even though the $0 OR offer never bills them; clear `estimated_cost`
   and let the refresh keep those fields current. `[nan, nan, nan]` is only for
   rows AA does not price.
 - A model AA scores but OR does not list can still be plotted on the hardware view:
@@ -129,7 +129,8 @@ crosses a rounding boundary.
 - `!! no AA index/cost for ...` on stderr means AA has no usable record for that name
   (since the 2026-10 index rebuild it drops the index, task cost and token count for
   models it did not re-benchmark). The row keeps its hand-derived numbers and is marked
-  `aa_derived = true` / `estimated = true`; its OR side still refreshes. Rows whose AA
+  `aa_derived = true` / `estimated_intelligence = true` / `estimated_cost = true`;
+  its OR side still refreshes. Rows whose AA
   record is gone *and* whose name would stem into another record must stay pinned to
   `aa_page_slug = ""`.
 - `!! AA record ... is now ...` updates `aa_record_name` in the file. Check the change is
@@ -138,8 +139,9 @@ crosses a rounding boundary.
   numbers are the datacenter record scaled by Unsloth's recovery and reasoning-length
   ratios. Check that the datacenter row itself did not move, then retype the constants in
   those rows if it did.
-- Rows with `estimated = true` render as hollow dots and sit out the Pareto frontier; a
-  refresh must not flip that flag.
+- Rows with `estimated_intelligence = true` and/or `estimated_cost = true` render as
+  hollow dots on the price plots (on `local_hardware`, only `estimated_intelligence`
+  does); a refresh must not flip those flags.
 - Models OR carries no chart for are reported on stderr as `(no usable OR price)` and
   keep their stored prices.
 - A model AA has retired cannot be refreshed: drop the row rather than freezing its

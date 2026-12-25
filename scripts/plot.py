@@ -171,8 +171,8 @@ HIGH_INTELLIGENCE_THRESHOLD = 31
 # Right edge of the low cost plot. AA's Dec 2026 rescale raised the published cost per
 # task by 10-48% (median 1.2031), which pushed four of the 29 cheap models past $0.60;
 # 0.80 = 0.60 x that median restores the old count (29: all 28 survivors plus Hy4, which
-# sat $0.67 before). The refresh and the new models bring the count to 31; the next model
-# up is Claude Sonnet 5.6 (low) at $0.804, so there is still headroom. The nine unscored
+# sat $0.67 before). The refresh and the new models bring the count to 32; the next model
+# up is Claude Haiku 5.5 (low) at $0.818, so there is still headroom. The nine unscored
 # rows whose frozen cost splits were scaled by the same median, and the two estimated
 # Hy4.1-flash rows, all stay well under the line (the priciest is MiniMax-M3.1-Flash at
 # $0.624).
@@ -491,9 +491,14 @@ class Model:
     # table entry, so the model is left off the hardware-cost plot.
     hardware_bom: str | None = field(default=None, kw_only=True)
     hardware_cost: int | None = field(default=None, init=False)
-    # Not on AA: the point is extrapolated/estimated. Rendered as a hollow
-    # circle, with a matching "Estimated (not on AA)" legend entry.
-    estimated: bool = field(default=False, kw_only=True)
+    # Not published by AA for this exact model: the intelligence score and/or
+    # the cost/token mix is extrapolated, frozen, or hand-entered. A dot with
+    # either flag is hollow on the price views; the hardware view ignores
+    # estimated_cost (its x is a rig, not a token price) and uses only
+    # estimated_intelligence. Rendered with a matching "Estimated (not on AA)"
+    # legend entry.
+    estimated_intelligence: bool = field(default=False, kw_only=True)
+    estimated_cost: bool = field(default=False, kw_only=True)
     # Set to False to indicate that the model is not available from datacenters
     available_datacenter: bool = field(default=True, kw_only=True)
     # Set to False to indicate that model weights can't be downloaded
@@ -529,7 +534,8 @@ class Model:
         new_effort: str,
         intelligence: float,
         aa_cost_per_task: PricedTokens,
-        estimated: bool | None = None,
+        estimated_intelligence: bool | None = None,
+        estimated_cost: bool | None = None,
         *,
         aa_page_slug: str | None = None,
         aa_record_name: str | None = None,
@@ -537,8 +543,8 @@ class Model:
     ) -> Model:
         """The same model at another effort level: a copy of self with self's
         (effort) tag swapped for new_effort, and with intelligence and
-        aa_cost_per_task replaced. estimated is swapped too unless it is None,
-        which keeps self's value.
+        aa_cost_per_task replaced. Each estimated flag is swapped too unless it
+        is None, which keeps self's value.
 
         Everything else is inherited, because it is genuinely the same offer:
         the rungs of a ladder share one publisher, one provider type, one AA
@@ -555,13 +561,25 @@ class Model:
             name=f"{stem} ({new_effort})",
             intelligence=intelligence,
             aa_cost_per_task=aa_cost_per_task,
-            estimated=self.estimated if estimated is None else estimated,
+            estimated_intelligence=(
+                self.estimated_intelligence
+                if estimated_intelligence is None
+                else estimated_intelligence
+            ),
+            estimated_cost=(
+                self.estimated_cost if estimated_cost is None else estimated_cost
+            ),
             aa_page_slug=self.aa_page_slug if aa_page_slug is None else aa_page_slug,
             aa_record_name=(
                 self.aa_record_name if aa_record_name is None else aa_record_name
             ),
             aa_derived=self.aa_derived if aa_derived is None else aa_derived,
         )
+
+    @property
+    def estimated(self) -> bool:
+        """Whether either AA-derived number on this row is estimated."""
+        return self.estimated_intelligence or self.estimated_cost
 
     @property
     def free_on_openrouter(self) -> bool:
@@ -682,14 +700,16 @@ class ModelEffort(NamedTuple):
     it replaces would have carried, minus everything it shares with its base row.
     That base is the row above it whose name matches once `_split_effort` drops
     the tag; `intelligence` and `aa_cost_per_task` are the rung's own and
-    estimated=None inherits the base's -- see Model.effort, which does the
-    cloning. Written bare: a local ladder's rungs get their ⚡ from the base row.
+    estimated_intelligence=None / estimated_cost=None inherit the base's -- see
+    Model.effort, which does the cloning. Written bare: a local ladder's rungs
+    get their ⚡ from the base row.
     """
 
     name: str
     intelligence: float
     aa_cost_per_task: PricedTokens
-    estimated: bool | None = None
+    estimated_intelligence: bool | None = None
+    estimated_cost: bool | None = None
     aa_page_slug: str = ""
     aa_record_name: str = ""
     aa_derived: bool = False
@@ -734,7 +754,8 @@ def expand_model_efforts(specs: Iterable[Model | ModelEffort]) -> list[Model]:
                     tag,
                     spec.intelligence,
                     spec.aa_cost_per_task,
-                    spec.estimated,
+                    spec.estimated_intelligence,
+                    spec.estimated_cost,
                     aa_page_slug=spec.aa_page_slug,
                     aa_record_name=spec.aa_record_name,
                     aa_derived=spec.aa_derived,
@@ -775,7 +796,8 @@ class ModelSpec(AaLookupFields):
     or_eff_output_price: float | None = None
     local_speed: LocalSpeedSpec | None = None
     hardware_bom: str | None = None
-    estimated: bool = False
+    estimated_intelligence: bool = False
+    estimated_cost: bool = False
     available_datacenter: bool = True
     available_local: bool = True
     hardware_only: bool = False
@@ -796,7 +818,8 @@ class ModelSpec(AaLookupFields):
                 None if self.local_speed is None else LocalSpeed(*self.local_speed.root)
             ),
             hardware_bom=self.hardware_bom,
-            estimated=self.estimated,
+            estimated_intelligence=self.estimated_intelligence,
+            estimated_cost=self.estimated_cost,
             available_datacenter=self.available_datacenter,
             available_local=self.available_local,
             hardware_only=self.hardware_only,
@@ -812,14 +835,16 @@ class EffortSpec(AaLookupFields):
     name: str
     intelligence: float
     aa_cost_per_task: PricedTokensSpec
-    estimated: bool | None = None
+    estimated_intelligence: bool | None = None
+    estimated_cost: bool | None = None
 
     def to_model(self) -> ModelEffort:
         return ModelEffort(
             self.name,
             self.intelligence,
             PricedTokens(*self.aa_cost_per_task.root),
-            self.estimated,
+            self.estimated_intelligence,
+            self.estimated_cost,
             self.aa_page_slug,
             self.aa_record_name,
             self.aa_derived,
@@ -947,6 +972,9 @@ class PlotSpec(NamedTuple):
     label_of: Callable[[Model], str] = lambda m: m.name  # a point's display
     # text. The hardware plot drops the effort/hardware suffixes, since its x
     # is the same rig for every effort variant of a model
+    hollow_of: Callable[[Model], bool] = lambda m: m.estimated  # which rows
+    # draw as hollow circles (and get the hollow legend entry). Price views
+    # use either estimated flag; the hardware view ignores estimated_cost
     hidden_icons: frozenset[str] = frozenset()  # icon keys this view drops, from
     # its labels and from its legend. The hardware plot hides "bolt": its filter
     # admits only local models, so the ⚡ marks every point and therefore says
@@ -1100,6 +1128,7 @@ PLOTS = [
         break_xtick_format="${x:,.0f}",
         available_of=lambda m: m.available_local,
         label_of=lambda m: _clean_label(m),
+        hollow_of=lambda m: m.estimated_intelligence,
         # A rig is a rig at every thinking level: GLM-5.3-Flash's Strix Halo is
         # bought once whether it runs (high) or (max), so the ladder is drawn
         # once, at its highest effort, and _clean_label drops the tag.
@@ -2100,12 +2129,13 @@ def _plot_legend(
     bbox_to_anchor=None,
     available_of=lambda m: True,
     hidden=(),
+    hollow_of=lambda m: m.estimated,
 ):
     """Legend for the publishers present in a plot, plus an entry for every
     special marker in use (⚡ local electricity, thief mask for
-    trains_on_your_data, hollow dot for estimated points, strikethrough for
-    a model unavailable under `available_of`). Icon keys in `hidden` get no
-    entry, matching the labels a view suppresses them in.
+    trains_on_your_data, hollow dot for rows under `hollow_of`, strikethrough
+    for a model unavailable under `available_of`). Icon keys in `hidden` get
+    no entry, matching the labels a view suppresses them in.
     Returns (legend, has_unavailable_entry)."""
     present = [p for p in PUBLISHERS if any(m.publisher == p for m in models)]
     handles = [
@@ -2165,7 +2195,7 @@ def _plot_legend(
                 label="Trains on your data",
             )
         )
-    if any(m.estimated for m in models):
+    if any(hollow_of(m) for m in models):
         handles.append(
             Line2D(
                 [0],
@@ -2238,12 +2268,12 @@ def pareto_frontier(
     return frontier_x, frontier_y
 
 
-def _scatter_points(ax, models, x_of):
-    """Draw the models as publisher-colored dots on ax. Estimated points
-    (not on AA) are hollow (white fill) with the publisher-colored border,
+def _scatter_points(ax, models, x_of, hollow_of=lambda m: m.estimated):
+    """Draw the models as publisher-colored dots on ax. Points under
+    `hollow_of` are hollow (white fill) with the publisher-colored border,
     instead of solid."""
-    solid = [i for i, m in enumerate(models) if not m.estimated]
-    hollow = [i for i, m in enumerate(models) if m.estimated]
+    solid = [i for i, m in enumerate(models) if not hollow_of(m)]
+    hollow = [i for i, m in enumerate(models) if hollow_of(m)]
     ax.scatter(
         [x_of(models[i]) for i in solid],
         [models[i].intelligence for i in solid],
@@ -2317,7 +2347,7 @@ def _make_datacenter_plot(
 
     fig, ax = plt.subplots(figsize=(spec.get_fig_w(fmt), FIG_H), dpi=DPI)
 
-    _scatter_points(ax, models, spec.x_of)
+    _scatter_points(ax, models, spec.x_of, spec.hollow_of)
 
     # Faint dotted Pareto frontier. The delta plot's x axis is not a price,
     # so it gets no frontier (spec.frontier is False).
@@ -2399,7 +2429,9 @@ def _make_datacenter_plot(
     ax.tick_params(labelsize=12, colors="#5b6270")
 
     # Legend: one entry per publisher actually present in this plot.
-    legend, have_unavailable = _plot_legend(ax, models, available_of=spec.available_of)
+    legend, have_unavailable = _plot_legend(
+        ax, models, available_of=spec.available_of, hollow_of=spec.hollow_of
+    )
 
     fig.tight_layout()
     fig.canvas.draw()
@@ -2535,8 +2567,8 @@ def make_broken_axis_plot(spec, models, band, y_lim):
                 zorder=2,
             )
 
-    _scatter_points(ax_l, left, spec.x_of)
-    _scatter_points(ax_r, right, spec.x_of)
+    _scatter_points(ax_l, left, spec.x_of, spec.hollow_of)
+    _scatter_points(ax_r, right, spec.x_of, spec.hollow_of)
 
     if band is not None:
         # The green band is a per-task price band, so it lives in the left
@@ -2606,6 +2638,7 @@ def make_broken_axis_plot(spec, models, band, y_lim):
         loc="lower right",
         available_of=spec.available_of,
         hidden=spec.hidden_icons,
+        hollow_of=spec.hollow_of,
     )
     fig.tight_layout()
     # The gap between the panels, after tight_layout rather than in
@@ -2745,6 +2778,7 @@ def make_bar_plot(spec, models):
         bbox_to_anchor=(1.005, 0.5),
         available_of=lambda m: m.available_datacenter,
         hidden=spec.hidden_icons,
+        hollow_of=spec.hollow_of,
     )
     fig.tight_layout()
     fig.canvas.draw()
