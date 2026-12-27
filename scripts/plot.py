@@ -985,8 +985,8 @@ class PlotSpec(NamedTuple):
     break_xtick_format: str | None = None  # tick format for both panels of an
     # x_break view, in str.format style instead of %-style: only str.format can
     # group thousands, which the hardware axis needs for its six-figure prices
-    panel_ratio: float | None = None  # left:right panel width ratio when
-    # x_break is set. None uses RIGHT_PANEL_RATIO
+    panel_ratio: float | None = None  # left:right panel width ratio; required
+    # when x_break is set (see make_broken_axis_plot)
     legend_panel: str = "left"  # which panel of an x_break view draws the
     # legend: the one whose lower-right corner covers no model's dot
 
@@ -1046,7 +1046,8 @@ PLOTS = [
         xtick_step=1.0,
         xtick_format="$%.2f",
         band_side="bottom",
-        x_break=15.00,
+        x_break=10.00,
+        panel_ratio=3.0,
         right_xtick_step=10.0,
         # Its left panel ends at its priciest model, so the corner the legend
         # wants is that model's dot: the legend goes to the right panel, whose
@@ -1125,6 +1126,7 @@ PLOTS = [
         xtick_step=2_000,
         band=False,
         x_break=35_000,
+        panel_ratio=4.5,
         break_xtick_format="${x:,.0f}",
         available_of=lambda m: m.available_local,
         label_of=lambda m: _clean_label(m),
@@ -2484,8 +2486,6 @@ def save_plots(fig, stem: str, fmt: Literal["png", "svg", "both"] = "both") -> N
 
 BREAK_SLASH_PX = 9  # half-length of the diagonal break slashes, in pixels
 BREAK_WSPACE = 0.06  # gap between the two panels, as a fraction of their width
-RIGHT_PANEL_RATIO = 4.5  # default left:right width ratio -- the outlier gets
-# a narrow panel, so its axis is compressed by roughly this factor
 
 
 def make_broken_axis_plot(spec, models, band, y_lim):
@@ -2501,9 +2501,11 @@ def make_broken_axis_plot(spec, models, band, y_lim):
     The hardware view is the extreme case: rigs cost $250 to $24,000, and Kimi K3.1 Pro
     needs 1 TB of unified memory at $64,600 -- twice the next most expensive rig (1T
     models on 3x DGX Spark, $24,000). The high-intelligence price view is the mild one:
-    thirty-four models between $0.14 and $12.21 against three between $16.81 and $30.16.
+    forty-eight models between $0.06 and $9.51 against nine between $10.58 and $71.49.
     """
     assert spec.x_break is not None
+    if spec.panel_ratio is None:
+        raise ValueError(f"{spec.stem}: x_break requires panel_ratio")
     left = [m for m in models if spec.x_of(m) < spec.x_break]
     right = [m for m in models if spec.x_of(m) >= spec.x_break]
     if not left or not right:
@@ -2517,7 +2519,7 @@ def make_broken_axis_plot(spec, models, band, y_lim):
         figsize=(spec.get_fig_w("both"), FIG_H),
         dpi=DPI,
         sharey=True,
-        gridspec_kw={"width_ratios": [spec.panel_ratio or RIGHT_PANEL_RATIO, 1]},
+        gridspec_kw={"width_ratios": [spec.panel_ratio, 1]},
     )
 
     # Axes limits, set before placing labels (placement works in pixels).
