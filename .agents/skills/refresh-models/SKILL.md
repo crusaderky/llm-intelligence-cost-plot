@@ -33,6 +33,14 @@ model". Every row carries both.
 A datacenter model with no OR price chart or no paid OR endpoint keeps AA's own cost per
 task.
 
+## Scope: models only
+
+This skill refreshes model numbers only. It never re-prices `Hardware_BOM.md`,
+`data.toml`'s `[hardware_prices]`, or the hardware prices in `README.md` — those
+are refreshed separately, and only when the user explicitly asks, via the
+`refresh-hardware-bom` skill. "Update all" / "refresh all" means all models,
+not the hardware BOM.
+
 ## Running the refresh
 
 ```bash
@@ -194,6 +202,7 @@ crosses a rounding boundary.
   renormalized, and a model with no paid instance keeps AA's price. Never substitute the
   spot "cheapest provider" price, nor the old per-day quintile/median reduction: it
   priced providers whose traffic is a rounding error.
+- Hardware prices are re-priced separately: see `.agents/skills/refresh-hardware-bom/SKILL.md` and `Hardware_BOM.md`; this refresh must never change `[hardware_prices]`, and must not touch `Hardware_BOM.md` or README's hardware prices unless the user explicitly asked for a hardware re-price.
 - OR spells a dated release two ways: the permaslug dashes the dots
   (`google/gemini-3-8-flash-20260902`), the effective-pricing chart keeps the dots
   (`google/gemini-3.8-flash-20260902`). `or_slug` stores the dotted form and

@@ -161,21 +161,9 @@ ORDER_X_PX = 10
 # reason the repair rounds already found).
 SETTLE_MAX_PX = 200
 
-# Bottom of the high-intelligence plot, left on AA's published scale rather than
-# followed through its Dec 2026 rescale. In the 5.1 refresh Ernie-5.5-flash-preview
-# rescored 31.3 -> 28.9 and Ling 3.2 Flash sits at 29.5; the next candidate below is
-# Muse Glimmer 1.5 (30.96), so 31 is still the first round published score that keeps
-# the bar meaningful (dropping to 30.5 would add only that local row). GLM-5.3 was
-# dropped from the table when GLM-5.4 got local weights.
+# Bottom of the high-intelligence plot
 HIGH_INTELLIGENCE_THRESHOLD = 31
-# Right edge of the low cost plot. AA's Dec 2026 rescale raised the published cost per
-# task by 10-48% (median 1.2031), which pushed four of the 29 cheap models past $0.60;
-# 0.80 = 0.60 x that median restores the old count (29: all 28 survivors plus Hy4, which
-# sat $0.67 before). The refresh and the new models bring the count to 32; the next model
-# up is Claude Haiku 5.5 (low) at $0.818, so there is still headroom. The nine unscored
-# rows whose frozen cost splits were scaled by the same median, and the two estimated
-# Hy4.1-flash rows, all stay well under the line (the priciest is MiniMax-M3.1-Flash at
-# $0.624).
+# Right edge of the low cost plot
 LOW_COST_THRESHOLD = 0.80
 
 
@@ -2542,13 +2530,9 @@ def make_broken_axis_plot(spec, models, band, y_lim):
     ax_l.set_ylim(y_lo, y_hi)
     ax_l.yaxis.set_major_locator(MultipleLocator(1))
 
-    # Faint dotted Pareto frontier, computed over ALL models as on every other
-    # view and clipped by each panel to its own slice of it: the staircase runs
-    # off the left panel's right edge ("continues") and resumes in the right
-    # one. A panel with no frontier point inside it draws nothing at all --
-    # Kimi K3 sits left of nothing, being dominated by MiMo-V2.6-Pro (more
-    # intelligence for 12x less hardware), so the hardware plot's right panel
-    # is a bare dot.
+    # Faint dotted Pareto frontier, computed over ALL models as on every other view and
+    # clipped by each panel to its own slice of it: the staircase runs off the left
+    # panel's right edge ("continues") and resumes in the right one.
     frontier_x, frontier_y = (
         pareto_frontier(MODELS, spec.x_of, spec.available_of, spec.frontier_eligible_of)
         if spec.frontier
