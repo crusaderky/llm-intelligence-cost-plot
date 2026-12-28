@@ -22,21 +22,7 @@ models" table and the integers in `data.toml`'s `[hardware_prices]`.
 | [Google Pixel 9, 12 GB + 128 GB](https://www.amazon.com/Google-Pixel-Unlocked-Smartphone-Advanced/dp/B0DWV9L3ZW) | 1 | $400 | $400 | [Amazon](https://www.amazon.com/Google-Pixel-Unlocked-Smartphone-Advanced/dp/B0DWV9L3ZW) |
 | **Build total** | | | **$400** | |
 
-## Ryzen AI 300/400 laptop (Strix/Gorgon Point) — 16 GB unified
-
-| Component | Qty | Unit price | Total | Purchase price |
-| --- | ---: | ---: | ---: | --- |
-| [HP OmniBook 5, Ryzen AI 7 350, 16 GB, 512 GB](https://www.amazon.com/HP-OmniBook-Laptop-1920x1200-Non-Touch/dp/B0FWFLYPGY) | 1 | $700 | $700 | [Amazon](https://www.amazon.com/HP-OmniBook-Laptop-1920x1200-Non-Touch/dp/B0FWFLYPGY) |
-| **Build total** | | | **$700** | |
-
-## Ryzen AI 300/400 laptop (Strix/Gorgon Point) — 32 GB unified
-
-| Component | Qty | Unit price | Total | Purchase price |
-| --- | ---: | ---: | ---: | --- |
-| [ASUS Vivobook S16, Ryzen AI 7 445, 32 GB, 1 TB](https://www.amazon.com/ASUS-Vivobook-S16-Laptop-M3607GA-DS79/dp/B0GWFX7BY3) | 1 | $1,170 | $1,170 | [Amazon](https://www.amazon.com/ASUS-Vivobook-S16-Laptop-M3607GA-DS79/dp/B0GWFX7BY3) |
-| **Build total** | | | **$1,170** | |
-
-## PC with RTX 3090 — 24 GB VRAM + 32 GB host
+## PC with RTX 5060 Ti — 16 GB VRAM + 32 GB host
 
 | Component | Qty | Unit price | Total | Purchase price |
 | --- | ---: | ---: | ---: | --- |
@@ -45,10 +31,10 @@ models" table and the integers in `data.toml`'s `[hardware_prices]`.
 | [Thermalright Peerless Assassin 120 SE](https://www.amazon.com/Thermalright-Peerless-SE-Aluminium-Technology/dp/B09LGY38L4) | 1 | $35 | $35 | [Amazon](https://www.amazon.com/Thermalright-Peerless-SE-Aluminium-Technology/dp/B09LGY38L4) |
 | [32 GB (2x16 GB) DDR4-3200, used](https://www.pcprice.watch/search/DDR4_32GB_2X16/US/RAM) | 1 | $169 | $169 | [pcprice.watch sold median](https://www.pcprice.watch/search/DDR4_32GB_2X16/US/RAM) |
 | [Crucial P310 2 TB M.2 NVMe SSD](https://www.amazon.com/Crucial-P310-2280-PCIe-Gen4/dp/B0DC8RVRBZ) | 1 | $314 | $314 | [Amazon](https://www.amazon.com/Crucial-P310-2280-PCIe-Gen4/dp/B0DC8RVRBZ) |
-| [RTX 3090 24 GB, used](https://www.pcprice.watch/search/RTX3090/US/GPU) | 1 | $1,602 | $1,602 | [pcprice.watch sold median](https://www.pcprice.watch/search/RTX3090/US/GPU) |
+| [RTX 5060 Ti 16 GB, used](https://www.pcprice.watch/search/RTX5060TI16GB/US/GPU) | 1 | $798 | $798 | [pcprice.watch sold median](https://www.pcprice.watch/search/RTX5060TI16GB/US/GPU) |
 | [Montech X5 ATX mid-tower](https://www.amazon.com/MONTECH-Mid-Tower-Airflow-Pre-Installed-Included/dp/B0F9B5QG9M) | 1 | $65 | $65 | [Amazon](https://www.amazon.com/MONTECH-Mid-Tower-Airflow-Pre-Installed-Included/dp/B0F9B5QG9M) |
 | [Corsair RM750e 750 W Gold](https://www.amazon.com/CORSAIR-RM750e-Modular-Low-Noise-12V-2x6/dp/B0DPR6X7JX) | 1 | $90 | $90 | [Amazon](https://www.amazon.com/CORSAIR-RM750e-Modular-Low-Noise-12V-2x6/dp/B0DPR6X7JX) |
-| **Build total** | | | **$2,528** | |
+| **Build total** | | | **$1,724** | |
 
 ## PC with RTX 5060 Ti — 16 GB VRAM + 64 GB host
 

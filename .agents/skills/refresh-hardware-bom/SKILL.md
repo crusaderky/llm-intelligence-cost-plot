@@ -63,8 +63,7 @@ README table and the BOM only — no model plots on them, so they have no TOML k
    | --- | --- |
    | `MOBILE_PHONE_4GB` | Mobile phone — 4 GB unified |
    | `MOBILE_PHONE_12GB` | e.g. Google Pixel 9 — 12 GB unified |
-   | `STRIX_POINT_16GB` / `STRIX_POINT_32GB` | Ryzen AI 300/400 laptop (Strix/Gorgon Point) — 16/32 GB unified |
-   | `RTX_3090_PC_32GB` | PC with RTX 3090 — 24 GB VRAM + 32 GB host |
+   | `RTX_5060TI_PC_32GB` | PC with RTX 5060 Ti — 16 GB VRAM + 32 GB host |
    | `RTX_5060TI_PC_64GB` | PC with RTX 5060 Ti — 16 GB VRAM + 64 GB host |
    | `RTX_3090_PC_128GB` / `RTX_3090_PC_192GB` | PC with RTX 3090 — 128/192 GB host |
    | `STRIX_HALO` / `GORGON_HALO` | Bosgame M5 / M5 Max mini PC |

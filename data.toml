@@ -39,9 +39,7 @@
 [hardware_prices]
 MOBILE_PHONE_4GB = 140  # 4 GB unified
 MOBILE_PHONE_12GB = 400  # Pixel 9, 12 GB unified
-STRIX_POINT_16GB = 700  # 16 GB unified
-STRIX_POINT_32GB = 1170  # 32 GB unified
-RTX_3090_PC_32GB = 2528  # 24 GB VRAM + 32 GB host RAM
+RTX_5060TI_PC_32GB = 1724  # 16 GB VRAM + 32 GB host RAM
 RTX_5060TI_PC_64GB = 1940  # 16 GB VRAM + 64 GB host RAM
 RTX_3090_PC_128GB = 3129  # 24 GB VRAM + 128 GB host RAM
 EPYC_DDR4_PC_256GB = 7318  # 48 GB VRAM + 256 GB host RAM
@@ -122,7 +120,7 @@ aa_derived = false
 aa_cost_per_task = [0.043170967249165915, 0.10019452003512555, 0.09722582650210407]
 aa_sticker_price = [0.06, 0.36, 0.003]
 local_speed = [4465, 253]  # Strata on RTX 3090
-hardware_bom = "STRIX_POINT_32GB"
+hardware_bom = "RTX_5060TI_PC_32GB"
 
 [[models]]
 kind = "model"
@@ -186,7 +184,7 @@ aa_derived = false
 aa_cost_per_task = [0.1131620298635181, 0.11073654754371186, 0.4959473096955682]
 aa_sticker_price = [0.15, 0.5, 0.015]
 local_speed = [2027, 92]  # Strata on RTX 3090
-hardware_bom = "STRIX_POINT_16GB"
+hardware_bom = "RTX_5060TI_PC_32GB"
 
 # 1.72 bpw quant of Inkling. Not on AA. Using data from Inkling since,
 # allegedly, there is no performance degradation.
@@ -344,7 +342,7 @@ aa_derived = false
 aa_cost_per_task = [0.75, 0.074547, 0.0]  # Estimated input tokens
 aa_sticker_price = [1.0, 1.0, 1.0]
 local_speed = [1588, 101]
-hardware_bom = "RTX_3090_PC_32GB"
+hardware_bom = "RTX_5060TI_PC_32GB"
 
 [[models]]
 kind = "model"
