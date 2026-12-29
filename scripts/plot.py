@@ -162,9 +162,9 @@ ORDER_X_PX = 10
 SETTLE_MAX_PX = 200
 
 # Bottom of the high-intelligence plot
-HIGH_INTELLIGENCE_THRESHOLD = 31
+HIGH_INTELLIGENCE_THRESHOLD = 35
 # Right edge of the low cost plot
-LOW_COST_THRESHOLD = 0.80
+LOW_COST_THRESHOLD = 0.75
 
 
 # Candidate label positions: (dx, dy) in points, plus alignment.
@@ -768,7 +768,7 @@ class AaLookupFields(BaseModel):
 
     aa_page_slug: str
     aa_record_name: str
-    aa_derived: bool
+    aa_derived: bool = False
 
 
 class ModelSpec(AaLookupFields):
@@ -1036,7 +1036,7 @@ PLOTS = [
         band_side="bottom",
         x_break=10.00,
         panel_ratio=3.0,
-        right_xtick_step=10.0,
+        right_xtick_step=20.0,
         # Its left panel ends at its priciest model, so the corner the legend
         # wants is that model's dot: the legend goes to the right panel, whose
         # bottom half is empty.

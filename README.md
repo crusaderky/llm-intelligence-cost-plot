@@ -1,6 +1,6 @@
 # LLMs: Intelligence vs. cost
 
-**Last updated:** 2026-12-28
+**Last updated:** 2026-12-29
 
 [ArtificialAnalysis](https://artificialanalysis.ai) is a website that benchmarks the
 intelligence of various LLM models. They publish a headline _Intelligence Index_, which
@@ -59,9 +59,8 @@ models.
 
 A good rule of thumb for reading the intelligence axis: a one-point difference is
 unlikely to be noticeable by most, while a 5-point gap is substantial. It's important to
-point out that an intelligence score of 31, which is the rock bottom in this first plot,
-is roughly what the smartest models in the world in April 2026, GPT-5.5 and Opus 4.7,
-could deliver.
+point out that an intelligence score of 35, which is the rock bottom in this first plot,
+is roughly what the smartest model in the world could deliver in June 2026 (Fable 5).
 
 Models in grey with a strikethrough are not offered to the public yet: no datacenter
 endpoint on the price plots, no downloadable weights on the hardware plot.
@@ -149,10 +148,10 @@ while the latter can be as cheap as a mobile phone subscription.
 How much extra intelligence emptying the wallet purchases obeys the law of
 diminishing returns: while a top-tier engineer or scientist is probably going to
 be able to appreciate how much better Claude Opus 5.6 at max effort
-(intelligence score 65, $24.01/task) is compared to GPT-6.2 Sol at xhigh effort
-(intelligence 52, $1.07/task — 23x cheaper), most people will have a hard time
-doing so. Going further down, Hy4.1-flash (intelligence 36, $0.058/task — _over
-410 times cheaper than Opus_) is visibly less capable when you give it very
+(intelligence score 65, $24.19/task) is compared to GPT-6.2 Sol at xhigh effort
+(intelligence 52, $1.12/task — 21.5x cheaper), most people will have a hard time
+doing so. Going further down, Hy4.1-flash (intelligence 36, $0.056/task — _over
+430 times cheaper than Opus_) is visibly less capable when you give it very
 sophisticated tasks, like one-shotting a whole coding project on its own, but it
 remains _enough_ for 90% of what people actually need. Even the highly
 specialized engineers and scientists mentioned above don't actually need the
@@ -178,10 +177,6 @@ electricity. MiniCPM5-15B-A2.5B (intelligence
 - Hy4.1-flash is not on AA yet. Its intelligence and price are regressed from
   Tencent's WorkIndex 2.0 chart score against DeepSeek V4.1 Flash 1214,
   Hy4-flash, and Hy4.
-- AA published intelligence score and output tokens per task for Kimi K3.2 Flash
-  and Ling 3.3 Flash, but not their input tokens per task, which were
-  guesstimated by comparing the two models vs. DeepSeek and Ling 3.2 Flash
-  respectively.
 - Extrapolated intelligence for Gemini 3.5 Flash using benchmarks of Gemini 3.5
   Flash-Lite and Gemini 3.8 Flash; arbitrarily assumed same tok/task as Gemini 3.8
   Flash.
