@@ -73,13 +73,12 @@ models" table and the integers in `data.toml`'s `[hardware_prices]`.
 | [AMD Epyc 7443 24/48, used](https://www.ebay.com/itm/287316727881) | 1 | $199 | $199 | [eBay](https://www.ebay.com/itm/287316727881) |
 | [Gigabyte MZ32-AR0 SP3, used](https://www.ebay.com/itm/800702830509) | 1 | $516 | $516 | [eBay](https://www.ebay.com/itm/800702830509) |
 | [SK hynix 32 GB DDR4-3200 ECC RDIMM, used](https://www.ebay.com/itm/267853152867) | 8 | $217 | $1,736 | [eBay](https://www.ebay.com/itm/267853152867) |
-| [Crucial P310 1 TB M.2 NVMe](https://www.amazon.com/Crucial-P310-2280-PCIe-Gen4/dp/B0DC8VPSHV) | 4 | $190 | $760 | [Amazon](https://www.amazon.com/Crucial-P310-2280-PCIe-Gen4/dp/B0DC8VPSHV) |
-| [GLOTRENDS PA54 quad M.2 NVMe to PCIe 5.0 x16](https://www.amazon.com/GLOTRENDS-PA54-Platform-Bifurcation-Motherboard/dp/B0FCYR9CKQ) | 1 | $80 | $80 | [Amazon](https://www.amazon.com/GLOTRENDS-PA54-Platform-Bifurcation-Motherboard/dp/B0FCYR9CKQ) |
+| [Crucial P310 2 TB M.2 NVMe SSD](https://www.amazon.com/Crucial-P310-2280-PCIe-Gen4/dp/B0DC8RVRBZ) | 1 | $314 | $314 | [Amazon](https://www.amazon.com/Crucial-P310-2280-PCIe-Gen4/dp/B0DC8RVRBZ) |
 | [RTX 3090 24 GB, used](https://www.pcprice.watch/search/RTX3090/US/GPU) | 2 | $1,602 | $3,204 | [pcprice.watch sold median](https://www.pcprice.watch/search/RTX3090/US/GPU) |
 | [EZDIY-FAB PCIe 4.0 x16 riser, 30 cm](https://www.amazon.com/EZDIY-FAB-Soft-PCIE-1230-Straight/dp/B09NNDC3VL) | 2 | $30 | $60 | [Amazon](https://www.amazon.com/EZDIY-FAB-Soft-PCIE-1230-Straight/dp/B09NNDC3VL) |
 | [be quiet! Dark Power Pro 13 1600 W](https://www.amazon.com/quiet-Titanium-Regulation-Individually-BN501/dp/B0C6FY4JXF) | 1 | $466 | $466 | [Amazon](https://www.amazon.com/quiet-Titanium-Regulation-Individually-BN501/dp/B0C6FY4JXF) |
 | [Phanteks Enthoo Pro 2 Server Edition, SSI-EEB](https://www.amazon.com/Phanteks-PH-ES620PC_BK02-Enthoo-Pro-Server/dp/B0CBPL895B) | 1 | $180 | $180 | [Amazon](https://www.amazon.com/Phanteks-PH-ES620PC_BK02-Enthoo-Pro-Server/dp/B0CBPL895B) |
-| **Build total** | | | **$7,318** | |
+| **Build total** | | | **$6,792** | |
 
 ## Mac Studio M5 Ultra — 96 GB unified
 
@@ -128,8 +127,8 @@ models" table and the integers in `data.toml`'s `[hardware_prices]`.
 | Component | Qty | Unit price | Total | Purchase price |
 | --- | ---: | ---: | ---: | --- |
 | [Bosgame M5, Ryzen AI Max+ 395, 128 GB, 2 TB](https://www.bosgamepc.com/products/bosgame-m5-ai-mini-desktop-ryzen-ai-max-395) | 2 | $3,099 | $6,198 | [Bosgame](https://www.bosgamepc.com/products/bosgame-m5-ai-mini-desktop-ryzen-ai-max-395) |
-| [USB4 40Gbps cable](https://www.amazon.com/UGREEN-40Gbps-Compatible-Monitors-MacBook/dp/B0DZP21RXY/ref=sr_1_3?sr=8-3) | 1 | $15 | $15 | [Amazon](https://www.amazon.com/UGREEN-40Gbps-Compatible-Monitors-MacBook/dp/B0DZP21RXY/ref=sr_1_3?sr=8-3) |
-| **Build total** | | | **$6,213** | |
+| [USB4 40Gbps cable](https://www.amazon.com/UGREEN-40Gbps-Compatible-Monitors-MacBook/dp/B0DZP21RXY/ref=sr_1_3?sr=8-3) | 2 | $15 | $30 | [Amazon](https://www.amazon.com/UGREEN-40Gbps-Compatible-Monitors-MacBook/dp/B0DZP21RXY/ref=sr_1_3?sr=8-3) |
+| **Build total** | | | **$6,228** | |
 
 ## Mac Studio M5 Ultra — 256 GB unified
 

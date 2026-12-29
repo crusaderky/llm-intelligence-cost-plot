@@ -42,7 +42,7 @@ MOBILE_PHONE_12GB = 400  # Pixel 9, 12 GB unified
 RTX_5060TI_PC_32GB = 1724  # 16 GB VRAM + 32 GB host RAM
 RTX_5060TI_PC_64GB = 1940  # 16 GB VRAM + 64 GB host RAM
 RTX_3090_PC_128GB = 3129  # 24 GB VRAM + 128 GB host RAM
-EPYC_DDR4_PC_256GB = 7318  # 48 GB VRAM + 256 GB host RAM
+EPYC_DDR4_PC_256GB = 6792  # 48 GB VRAM + 256 GB host RAM
 STRIX_HALO = 3099  # Bosgame, 128 GB unified
 DGX_SPARK = 5999  # Asus Ascent GX10, 128 GB unified
 GORGON_HALO = 6199  # Bosgame, 192 GB unified
@@ -208,7 +208,7 @@ aa_sticker_price = [0.3, 1.2, 0.006]
 or_slug = "deepseek/deepseek-v4.1-flash-20261214"
 or_eff_input_price = 0.007919
 or_eff_output_price = 0.3895
-hardware_bom = "2*STRIX_HALO+USB_CABLE"  # Q2
+hardware_bom = "2*STRIX_HALO+2*USB_CABLE"  # Q2
 
 [[models]]
 # Degraded local quant
