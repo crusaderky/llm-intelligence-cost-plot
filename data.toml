@@ -37,19 +37,19 @@
 # `hardware_bom` is a sympy expression over these keys, e.g.
 # "DGX_SPARK*3+QSFP112_CABLE*3" for three Sparks cabled together.
 [hardware_prices]
-MOBILE_PHONE_4GB = 140  # 4 GB unified
-MOBILE_PHONE_12GB = 400  # Pixel 9, 12 GB unified
-RTX_5060TI_PC_32GB = 1724  # 16 GB VRAM + 32 GB host RAM
-RTX_5060TI_PC_64GB = 1940  # 16 GB VRAM + 64 GB host RAM
-RTX_3090_PC_128GB = 3129  # 24 GB VRAM + 128 GB host RAM
-EPYC_DDR4_PC_256GB = 6792  # 48 GB VRAM + 256 GB host RAM
-STRIX_HALO = 3099  # Bosgame, 128 GB unified
-DGX_SPARK = 5999  # Asus Ascent GX10, 128 GB unified
+MOBILE_PHONE_4GB = 153  # 4 GB unified
+MOBILE_PHONE_12GB = 371  # Pixel 9, 12 GB unified
+RTX_5060TI_PC_32GB = 1738  # 16 GB VRAM + 32 GB host RAM
+RTX_5060TI_PC_64GB = 1951  # 16 GB VRAM + 64 GB host RAM
+RTX_3090_PC_128GB = 3261  # 24 GB VRAM + 128 GB host RAM
+EPYC_DDR4_PC_256GB = 7070  # 48 GB VRAM + 256 GB host RAM
+STRIX_HALO = 3199  # Bosgame, 128 GB unified
+DGX_SPARK = 6799  # Asus Ascent GX10, 128 GB unified
 GORGON_HALO = 6199  # Bosgame, 192 GB unified
 USB_CABLE = 15
-QSFP112_CABLE = 108  # 400G direct attach for 2~4x DGX Spark
+QSFP112_CABLE = 125  # 400G direct attach for 2~4x DGX Spark
 QSFP_DD_SWITCH = 1295  # 4-port 400G for 8x DGX Spark
-QSFP_DD_BREAKOUT_CABLE = 90  # 400G to 2x200G
+QSFP_DD_BREAKOUT_CABLE = 132  # 400G to 2x200G
 
 # Price per task is derived by Model.price_per_task(). Stored inputs:
 # - intelligence + aa_cost_per_task + aa_sticker_price: artificialanalysis.ai (AA model

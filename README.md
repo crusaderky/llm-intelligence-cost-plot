@@ -103,7 +103,7 @@ absent as they have no sticker price to compare with.
 Up to a certain point, one can argue that the cost of hardware is zero.
 Hy4.1-flash, Qwen3.8-Flash, and Mistral 5 Nano need, as a minimum, 16 GB VRAM
 and 64 GB host RAM to run locally, which doubles as a very desirable general
-purpose/gaming PC costing ~$1,900 with used GPU and memory; less when the whole
+purpose/gaming PC costing ~$1,950 with used GPU and memory; less when the whole
 machine is bought used.
 
 However, not including the cost of hardware stops being defensible once you upgrade
@@ -117,20 +117,20 @@ their up-front hardware cost grows very rapidly. See component-level breakdown i
 
 | RAM | Hardware | Price | Models |
 | --- | --- | --- | --- |
-| 4 GB unified | [Entry-level mobile phone](Hardware_BOM.md#mobile-phone--4-gb-unified) | $140 | LFM3-1.7B |
-| 12 GB unified | [Google Pixel 9](Hardware_BOM.md#mobile-phone--12-gb-unified) | $400 | Majorana-1<br>MiniCPM5-15B-A2.5B |
-| 16 GB VRAM + 32 GB host | [PC with RTX 5060 Ti](Hardware_BOM.md#pc-with-rtx-5060-ti--16-gb-vram--32-gb-host) | $1,724 (used) | Muse Glimmer 1.5 (IQ2)<br>Qwen4-35B-A3B (IQ4_XS on [Strata](https://github.com/Niko1221/Strata))<br>Inkling 2 Mini (IQ3-S on [Strata](https://github.com/Niko1221/Strata)) |
-| 16 GB VRAM + 64 GB host | [PC with RTX 5060 Ti](Hardware_BOM.md#pc-with-rtx-5060-ti--16-gb-vram--64-gb-host) | $1,940 (used) | Qwen3.8-Flash (Q3 on [Strata](https://github.com/Niko1221/Strata))<br>Hy4.1-flash (2.76 bpw on [Project Maya](https://github.com/mw00/project-maya))<br>Mistral 5 Nano (Q3) |
-| 24 GB VRAM + 128 GB host | [PC with RTX 3090](Hardware_BOM.md#pc-with-rtx-3090--24-gb-vram--128-gb-host) | $3,129 (used) | DeepSeek V4.1 Flash (IQ1 on [Project Maya](https://github.com/mw00/project-maya) / [Xolotl](https://github.com/Indras-Mirror/Xolotl))<br>Any model from the 128 GB unified row below |
-| 48 GB VRAM + 256 GB host | [Epyc DDR4 PC with 2x RTX 3090](Hardware_BOM.md#epyc-ddr4-pc--48-gb-vram--256-gb-host) | $6,792 (used) | Step 5 (Q3)<br>DeepSeek V4.1 Flash (Q2 on [Project Maya](https://github.com/mw00/project-maya) / [Xolotl](https://github.com/Indras-Mirror/Xolotl))<br>Ling 3.3 Flash (IQ3) |
+| 4 GB unified | [Entry-level mobile phone](Hardware_BOM.md#mobile-phone--4-gb-unified) | $153 | LFM3-1.7B |
+| 12 GB unified | [Google Pixel 9](Hardware_BOM.md#mobile-phone--12-gb-unified) | $371 | Majorana-1<br>MiniCPM5-15B-A2.5B |
+| 16 GB VRAM + 32 GB host | [PC with RTX 5060 Ti](Hardware_BOM.md#pc-with-rtx-5060-ti--16-gb-vram--32-gb-host) | $1,738 (used) | Muse Glimmer 1.5 (IQ2)<br>Qwen4-35B-A3B (IQ4_XS on [Strata](https://github.com/Niko1221/Strata))<br>Inkling 2 Mini (IQ3-S on [Strata](https://github.com/Niko1221/Strata)) |
+| 16 GB VRAM + 64 GB host | [PC with RTX 5060 Ti](Hardware_BOM.md#pc-with-rtx-5060-ti--16-gb-vram--64-gb-host) | $1,951 (used) | Qwen3.8-Flash (Q3 on [Strata](https://github.com/Niko1221/Strata))<br>Hy4.1-flash (2.76 bpw on [Project Maya](https://github.com/mw00/project-maya))<br>Mistral 5 Nano (Q3) |
+| 24 GB VRAM + 128 GB host | [PC with RTX 3090](Hardware_BOM.md#pc-with-rtx-3090--24-gb-vram--128-gb-host) | $3,261 (used) | DeepSeek V4.1 Flash (IQ1 on [Project Maya](https://github.com/mw00/project-maya) / [Xolotl](https://github.com/Indras-Mirror/Xolotl))<br>Any model from the 128 GB unified row below |
+| 48 GB VRAM + 256 GB host | [Epyc DDR4 PC with 2x RTX 3090](Hardware_BOM.md#epyc-ddr4-pc--48-gb-vram--256-gb-host) | $7,070 (used) | Step 5 (Q3)<br>DeepSeek V4.1 Flash (Q2 on [Project Maya](https://github.com/mw00/project-maya) / [Xolotl](https://github.com/Indras-Mirror/Xolotl))<br>Ling 3.3 Flash (IQ3) |
 | 96 GB unified | [Mac Studio M5 Ultra 96 GB](Hardware_BOM.md#mac-studio-m5-ultra--96-gb-unified) | $5,499 | Qwen3.8-Flash (Q4 on [DwarfStar](https://dwarfstar.sh/)) |
-| 128 GB unified | [Strix Halo](Hardware_BOM.md#strix-halo--128-gb-unified)<br>[Mac Studio M5 Max 128 GB](Hardware_BOM.md#mac-studio-m5-max--128-gb-unified)<br>[DGX/RTX Spark mini PC](Hardware_BOM.md#dgx-spark--128-gb-unified)<br>[MacBook Pro M5 Max 128 GB](Hardware_BOM.md#macbook-pro-m5-max--128-gb-unified) | $3,099<br>$5,399<br>$5,999<br>$6,999 | GLM-5.3-Flash (IQ3)<br>Qwen3.8-Flash (Q4 on llama.cpp / [Halogen](https://github.com/peonist-ai/halogen-flash-server) / [Gufo](https://github.com/gufo-org/gufo/) / [DwarfStar](https://dwarfstar.sh/)) |
+| 128 GB unified | [Strix Halo](Hardware_BOM.md#strix-halo--128-gb-unified)<br>[Mac Studio M5 Max 128 GB](Hardware_BOM.md#mac-studio-m5-max--128-gb-unified)<br>[DGX/RTX Spark mini PC](Hardware_BOM.md#dgx-spark--128-gb-unified)<br>[MacBook Pro M5 Max 128 GB](Hardware_BOM.md#macbook-pro-m5-max--128-gb-unified) | $3,199<br>$5,399<br>$6,799<br>$6,999 | GLM-5.3-Flash (IQ3)<br>Qwen3.8-Flash (Q4 on llama.cpp / [Halogen](https://github.com/peonist-ai/halogen-flash-server) / [Gufo](https://github.com/gufo-org/gufo/) / [DwarfStar](https://dwarfstar.sh/)) |
 | 192 GB unified | [Gorgon Halo](Hardware_BOM.md#gorgon-halo--192-gb-unified) | $6,199 | DeepSeek V4.1 Flash (IQ2)<br>Ernie-5.5-flash-preview (IQ3)<br>Mistral 5 Flash |
-| 256 GB unified | [2x Strix Halo](Hardware_BOM.md#2x-strix-halo--256-gb-unified) | $6,228 | DeepSeek V4.1 Flash (Q2 on [StrixFold](https://github.com/Shoestring-dev/StrixFold)) / [Gufo](https://github.com/gufo-org/gufo/) |
-| 256 GB unified | [Mac Studio M5 Ultra 256 GB](Hardware_BOM.md#mac-studio-m5-ultra--256-gb-unified)<br>[2x DGX Spark](Hardware_BOM.md#2x-dgx-spark--256-gb-unified) | $10,799<br>$12,214 | Same as the 256 GB Epyc build above |
-| 384 GB unified | [3x DGX Spark](Hardware_BOM.md#3x-dgx-spark--384-gb-unified) | $18,321 | Hy4 (IQ3)<br>GLM-5.4 (IQ4)<br>DeepSeek V4.1 Flash (MXFP4)<br>Ling 3.3 Flash (NVFP4) |
-| 512 GB unified | [4x DGX Spark](Hardware_BOM.md#4x-dgx-spark--512-gb-unified) | $24,428 | Kimi K3.2 Flash (conservative guess)<br>Amazon Ergo (3.3bpw)<br>Step 5 (NVFP4)<br>Hy4 (Q4)<br>GLM-5.4 (NVFP4) |
-| 1 TB unified | [8x DGX Spark + QSFP-DD switch](Hardware_BOM.md#8x-dgx-spark--qsfp-dd-switch--1-tb-unified) | $49,647 | MiniMax-M4 (3.0 bpw)<br>Kimi K3.1 Pro (3.0 bpw) |
+| 256 GB unified | [2x Strix Halo](Hardware_BOM.md#2x-strix-halo--256-gb-unified) | $6,428 | DeepSeek V4.1 Flash (Q2 on [StrixFold](https://github.com/Shoestring-dev/StrixFold)) / [Gufo](https://github.com/gufo-org/gufo/) |
+| 256 GB unified | [Mac Studio M5 Ultra 256 GB](Hardware_BOM.md#mac-studio-m5-ultra--256-gb-unified)<br>[2x DGX Spark](Hardware_BOM.md#2x-dgx-spark--256-gb-unified) | $10,799<br>$13,848 | Same as the 256 GB Epyc build above |
+| 384 GB unified | [3x DGX Spark](Hardware_BOM.md#3x-dgx-spark--384-gb-unified) | $20,772 | Hy4 (IQ3)<br>GLM-5.4 (IQ4)<br>DeepSeek V4.1 Flash (MXFP4)<br>Ling 3.3 Flash (NVFP4) |
+| 512 GB unified | [4x DGX Spark](Hardware_BOM.md#4x-dgx-spark--512-gb-unified) | $27,696 | Kimi K3.2 Flash (conservative guess)<br>Amazon Ergo (3.3bpw)<br>Step 5 (NVFP4)<br>Hy4 (Q4)<br>GLM-5.4 (NVFP4) |
+| 1 TB unified | [8x DGX Spark + QSFP-DD switch](Hardware_BOM.md#8x-dgx-spark--qsfp-dd-switch--1-tb-unified) | $56,215 | MiniMax-M4 (3.0 bpw)<br>Kimi K3.1 Pro (3.0 bpw) |
 
 In this plot, the X axis is the upfront expense. Running electricity prices are
 negligible in comparison.
@@ -238,7 +238,7 @@ calculated as follows:
   Cache hits are free on your own machine, so they are excluded.
 - Crudely observe prefill and decode speed (tok/s) on local hardware. All measurements
   were taken on the same RTX 3090 video card from 2020, which today is relatively
-  affordable at ~$1,600 (used).
+  affordable at ~$1,700 (used).
 - Measure peak power draw on said hardware when running inference
 - Price electricity at $0.2049/kWh, which is the US residential electricity price,
   weighted average by population, as of May 2026.
