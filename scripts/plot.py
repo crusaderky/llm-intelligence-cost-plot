@@ -919,6 +919,7 @@ class PlotSpec(NamedTuple):
     zero_line: bool = False
     x_min: float = -math.inf  # hard lower bound on a signed x axis
     bar: bool = False  # draw horizontal bars (sorted by intelligence) not dots
+    bar_sort_alpha: bool = False  # bar views sort by label instead of intelligence
     one_per_model: bool = False  # collapse a model's effort variants to one row
     # (see _one_per_model): the bar plot needs it because a permaslug carries
     # every thinking level and the variants OR prices none of share only a name,
@@ -1099,6 +1100,7 @@ PLOTS = [
         zero_line=True,
         x_min=-100,
         bar=True,
+        bar_sort_alpha=True,
         one_per_model=True,
     ),
     # Larger local models: x is the one-off hardware bill, not a per-task
@@ -2688,6 +2690,10 @@ def make_broken_axis_plot(spec, models, band, y_lim):
     save_plots(fig, spec.stem)
 
 
+def _bar_label(spec, m):
+    return _clean_label(m) if spec.one_per_model else m.name
+
+
 def make_bar_plot(spec, models):
     """Horizontal bar version of a PlotSpec: one bar per model, x = x_of(m),
     ordered by intelligence (dumbest at the bottom). The model names are the
@@ -2703,7 +2709,14 @@ def make_bar_plot(spec, models):
     bar reports the smartest variant's. The tag is stripped from the label here
     too, for the same one-name-one-model reason.
     """
-    ordered = sorted(models, key=lambda m: m.intelligence)
+    if spec.bar_sort_alpha:
+        # Descending, so the alphabetically first name ends up at the top of
+        # the plot (matplotlib's y axis runs upward).
+        ordered = sorted(
+            models, key=lambda m: _bar_label(spec, m).lower(), reverse=True
+        )
+    else:
+        ordered = sorted(models, key=lambda m: m.intelligence)
     ys = list(range(len(ordered)))
     xs = [spec.x_of(m) for m in ordered]
     colors = [PUBLISHERS[m.publisher] for m in ordered]
@@ -2715,7 +2728,7 @@ def make_bar_plot(spec, models):
     icon_rows = []
     strike_rows = []
     for i, m in enumerate(ordered):
-        name = _clean_label(m) if spec.one_per_model else m.name
+        name = _bar_label(spec, m)
         left, icon, right, strike = _split_icon(
             m, name, available=spec.available_of(m), hidden=spec.hidden_icons
         )
