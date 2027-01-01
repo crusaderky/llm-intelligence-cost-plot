@@ -447,7 +447,7 @@ def main() -> None:
         slug = row["aa_page_slug"]
         rec_name = row["aa_record_name"]
 
-        if slug and not row["aa_derived"]:
+        if slug and not row.get("aa_derived", False):
             key = (slug, rec_name)
             if key not in aa_cache:
                 aa_cache[key] = aa_query.get_page_record(
